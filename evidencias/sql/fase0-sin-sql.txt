@@ -1,0 +1,1 @@
+El experimento de la fase 2 está en fase2-01-datos.sql, fase2-02-consulta.sql y fase2-03-indice.sql.

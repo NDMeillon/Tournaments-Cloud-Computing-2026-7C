@@ -1,0 +1,71 @@
+TIMESTAMP=2026-11-18T18:21:51-08:00
+===== hpa before =====
+----- wait 1 -----
+NAME              REFERENCE                    TARGETS   MINPODS   MAXPODS   REPLICAS   AGE
+tournaments-api   Deployment/tournaments-api   2%/40%    1         3         1          96s
+tournaments-api-7cffcd6dd8-bkrgr   1/1   Running   3 (4m ago)   5d22h
+----- wait 2 -----
+NAME              REFERENCE                    TARGETS   MINPODS   MAXPODS   REPLICAS   AGE
+tournaments-api   Deployment/tournaments-api   45%/40%   1         3         1          107s
+tournaments-api-7cffcd6dd8-94zwg   0/1   ContainerCreating   0               1s
+tournaments-api-7cffcd6dd8-bkrgr   1/1   Running             3 (4m11s ago)   5d22h
+----- wait 3 -----
+NAME              REFERENCE                    TARGETS   MINPODS   MAXPODS   REPLICAS   AGE
+tournaments-api   Deployment/tournaments-api   45%/40%   1         3         1          118s
+tournaments-api-7cffcd6dd8-94zwg   0/1   Running   0               13s
+tournaments-api-7cffcd6dd8-bkrgr   1/1   Running   3 (4m23s ago)   5d22h
+----- wait 4 -----
+NAME              REFERENCE                    TARGETS   MINPODS   MAXPODS   REPLICAS   AGE
+tournaments-api   Deployment/tournaments-api   8%/40%    1         3         2          2m10s
+tournaments-api-7cffcd6dd8-94zwg   1/1   Running   0               24s
+tournaments-api-7cffcd6dd8-bkrgr   1/1   Running   3 (4m34s ago)   5d22h
+----- wait 5 -----
+NAME              REFERENCE                    TARGETS   MINPODS   MAXPODS   REPLICAS   AGE
+tournaments-api   Deployment/tournaments-api   2%/40%    1         3         2          2m20s
+tournaments-api-7cffcd6dd8-94zwg   1/1   Running   0               35s
+tournaments-api-7cffcd6dd8-bkrgr   1/1   Running   3 (4m45s ago)   5d22h
+----- wait 6 -----
+NAME              REFERENCE                    TARGETS   MINPODS   MAXPODS   REPLICAS   AGE
+tournaments-api   Deployment/tournaments-api   19%/40%   1         3         2          2m31s
+tournaments-api-7cffcd6dd8-94zwg   1/1   Running   0               46s
+tournaments-api-7cffcd6dd8-bkrgr   1/1   Running   3 (4m56s ago)   5d22h
+===== port-forward =====
+HTTP/1.1 200 OK
+Content-Length: 16
+Content-Type: text/plain; charset=utf-8
+Date: Thu, 19 Nov 2026 02:22:58 GMT
+Server: Kestrel
+
+
+EXIT_PRECHECK=0
+===== sampler =====
+SAMPLER=4864 PF=4828
+===== load =====
+EXIT_LOAD=0
+===== after load, keep sampling =====
+EXIT_SAMPLER=0
+===== describe hpa =====
+Name:                                                  tournaments-api
+Namespace:                                             tournaments
+Labels:                                                <none>
+Annotations:                                           <none>
+CreationTimestamp:                                     Wed, 18 Nov 2026 18:20:15 -0800
+Reference:                                             Deployment/tournaments-api
+Metrics:                                               ( current / target )
+  resource cpu on pods  (as a percentage of request):  1% (1m) / 40%
+Min replicas:                                          1
+Max replicas:                                          3
+Deployment pods:                                       3 current / 3 desired
+Conditions:
+  Type            Status  Reason               Message
+  ----            ------  ------               -------
+  AbleToScale     True    ScaleDownStabilized  recent recommendations were higher than current one, applying the highest recent recommendation
+  ScalingActive   True    ValidMetricFound     the HPA was able to successfully calculate a replica count from cpu resource utilization (percentage of request)
+  ScalingLimited  True    TooManyReplicas      the desired replica count is more than the maximum replica count
+Events:
+  Type    Reason             Age    From                       Message
+  ----    ------             ----   ----                       -------
+  Normal  SuccessfulRescale  5m57s  horizontal-pod-autoscaler  New size: 2; reason: cpu resource utilization (percentage of request) above target
+  Normal  SuccessfulRescale  4m42s  horizontal-pod-autoscaler  New size: 3; reason: cpu resource utilization (percentage of request) above target
+EXIT_DESCRIBE=0
+DONE

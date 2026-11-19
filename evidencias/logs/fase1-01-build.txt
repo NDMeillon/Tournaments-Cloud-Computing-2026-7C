@@ -1,0 +1,35 @@
+Trying to pull mcr.microsoft.com/dotnet/sdk:10.0...
+Getting image source signatures
+Copying blob sha256:fdbd9a0d3e999cfd51067[1/2] STEP 2/4: WORKDIR /source
+--> ec3591a3b1ae
+[1/2] STEP 3/4: COPY TournamentServices/ ./TournamentServices/
+--> c4201dffde3c
+[1/2] STEP 4/4: RUN dotnet publish TournamentServices/src/TournamentServices.Api/TournamentServices.Api.csproj     -c Release -o /publish --no-self-contained
+  Determining projects to restore...
+  Restored /source/TournamentServices/src/TournamentServices.Domain/TournamentServices.Domain.csproj (in 10.83 sec).
+  Restored /source/TournamentServices/src/TournamentServices.Api/TournamentServices.Api.csproj (in 18.67 sec).
+  Restored /source/TournamentServices/src/TournamentServices.Infrastructure/TournamentServices.Infrastructure.csproj (in 18.69 sec).
+  TournamentServices.Domain -> /source/TournamentServices/src/TournamentServices.Domain/bin/Release/net9.0/TournamentServices.Domain.dll
+  TournamentServices.Infrastructure -> /source/TournamentServices/src/TournamentServices.Infrastructure/bin/Release/net9.0/TournamentServices.Infrastructure.dll
+  TournamentServices.Api -> /source/Trying to pull mcr.microsoft.com/dotnet/aspnet:9.0...
+Getting image source signatures
+Copying blob sha256:e7603960e367aea43233c3effa904cb99ff6cd893cc7b47cd336ea8cc4a6a74e
+Copying blob sha256:39f51f894b994ea5a77d9318[2/2] STEP 2/7: WORKDIR /app
+--> 3b6dffc89b05
+[2/2] STEP 3/7: COPY --from=build /publish/ ./
+--> 615385108b08
+[2/2] STEP 4/7: ENV ASPNETCORE_URLS=http://0.0.0.0:8080
+--> 4cd364635b30
+[2/2] STEP 5/7: EXPOSE 8080
+--> dad0fb312ab6
+[2/2] STEP 6/7: USER $APP_UID
+--> 8cfa5cc9a79a
+[2/2] STEP 7/7: ENTRYPOINT ["dotnet", "TournamentServices.Api.dll"]
+[2/2] COMMIT localhost/tournaments-api:dev
+--> 6e308b54a0ae
+Successfully tagged localhost/tournaments-api:dev
+6e308b54a0aead31a98c2cc4375d21804e6d2fac08242a553c7da08783f38bf1
+EXIT_BUILD=0
+===== podman images =====
+REPOSITORY                 TAG         IMAGE ID      CREATED        SIZE
+localhost/tournaments-api  dev         6e308b54a0ae  3 seconds ago  270 MB

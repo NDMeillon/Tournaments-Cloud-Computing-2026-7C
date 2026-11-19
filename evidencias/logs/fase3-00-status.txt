@@ -1,0 +1,31 @@
+E1118 18:16:10.785306     417 memcache.go:265] couldn't get current server API group list: Get "https://127.0.0.1:46573/api?timeout=32s":EXIT_NODES=1
+===== tournaments =====
+EXIT_RES=1
+===== metrics apiservice =====
+EXIT_METRICS=1
+===== tools =====
+/usr/sbin/python3
+/usr/sbin/curl
+EXIT_TOOLS=1
+/127.0.0.1:46573/api?timeout=32s": dial tcp 127.0.0.1:46573: connect: connection refused
+E1118 18:16:10.787317     417 memcache.go:265] couldn't get current server API group list: Get "https://127.0.0.1:46573/api?timeout=32s": dial tcp 127.0.0.1:46573: connect: connection refused
+E1118 18:16:10.787546     417 memcache.go:265] couldn't get current server API group list: Get "https://127.0.0.1:46573/api?timeout=32s": dial tcp 127.0.0.1:46573: connect: connection refused
+E1118 18:16:10.788958     417 memcache.go:265] couldn't get current server API group list: Get "https://127.0.0.1:46573/api?timeout=32s": dial tcp 127.0.0.1:46573: connect: connection refused
+The connection to the server 127.0.0.1:46573 was refused - did you specify the right host or port?
+E1118 18:16:11.053717     427 memcache.go:265] couldn't get current server API group list: Get "https://127.0.0.1:46573/api?timeout=32s": dial tcp 127.0.0.1:46573: connect: connection refused
+E1118 18:16:11.053945     427 memcache.go:265] couldn't get current server API group list: Get "https://127.0.0.1:46573/api?timeout=32s": dial tcp 127.0.0.1:46573: connect: connection refused
+E1118 18:16:11.055358     427 memcache.go:265] couldn't get current server API group list: Get "https://127.0.0.1:46573/api?timeout=32s": dial tcp 127.0.0.1:46573: connect: connection refused
+E1118 18:16:11.055631     427 memcache.go:265] couldn't get current server API group list: Get "https://127.0.0.1:46573/api?timeout=32s": dial tcp 127.0.0.1:46573: connect: connection refused
+E1118 18:16:11.056947     427 memcache.go:265] couldn't get current server API group list: Get "https://127.0.0.1:46573/api?timeout=32s": dial tcp 127.0.0.1:46573: connect: connection refused
+E1118 18:16:11.057073     427 memcache.go:265] couldn't get current server API group list: Get "https://127.0.0.1:46573/api?timeout=32s": dial tcp 127.0.0.1:46573: connect: connection refused
+E1118 18:16:11.058396     427 memcache.go:265] couldn't get current server API group list: Get "https://127.0.0.1:46573/api?timeout=32s": dial tcp 127.0.0.1:46573: connect: connection refused
+E1118 18:16:11.058632     427 memcache.go:265] couldn't get current server API group list: Get "https://127.0.0.1:46573/api?timeout=32s": dial tcp 127.0.0.1:46573: connect: connection refused
+E1118 18:16:11.060031     427 memcache.go:265] couldn't get current server API group list: Get "https://127.0.0.1:46573/api?timeout=32s": dial tcp 127.0.0.1:46573: connect: connection refused
+E1118 18:16:11.060297     427 memcache.go:265] couldn't get current server API group list: Get "https://127.0.0.1:46573/api?timeout=32s": dial tcp 127.0.0.1:46573: connect: connection refused
+The connection to the server 127.0.0.1:46573 was refused - did you specify the right host or port?
+E1118 18:16:11.363184     436 memcache.go:265] couldn't get current server API group list: Get "https://127.0.0.1:46573/api?timeout=32s": dial tcp 127.0.0.1:46573: connect: connection refused
+E1118 18:16:11.363554     436 memcache.go:265] couldn't get current server API group list: Get "https://127.0.0.1:46573/api?timeout=32s": dial tcp 127.0.0.1:46573: connect: connection refused
+E1118 18:16:11.365114     436 memcache.go:265] couldn't get current server API group list: Get "https://127.0.0.1:46573/api?timeout=32s": dial tcp 127.0.0.1:46573: connect: connection refused
+E1118 18:16:11.365379     436 memcache.go:265] couldn't get current server API group list: Get "https://127.0.0.1:46573/api?timeout=32s": dial tcp 127.0.0.1:46573: connect: connection refused
+E1118 18:16:11.366781     436 memcache.go:265] couldn't get current server API group list: Get "https://127.0.0.1:46573/api?timeout=32s": dial tcp 127.0.0.1:46573: connect: connection refused
+The connection to the server 127.0.0.1:46573 was refused - did you specify the right host or port?

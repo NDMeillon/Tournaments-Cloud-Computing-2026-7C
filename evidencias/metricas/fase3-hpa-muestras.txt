@@ -1,0 +1,173 @@
+===== sample 1 2026-11-18T18:22:59-08:00 =====
+NAME              REFERENCE                    TARGETS   MINPODS   MAXPODS   REPLICAS   AGE
+tournaments-api   Deployment/tournaments-api   19%/40%   1         3         2          2m44s
+NAME                               CPU(cores)   MEMORY(bytes)   
+tournament-db-0                    5m           79Mi            
+tournaments-api-7cffcd6dd8-94zwg   38m          49Mi            
+tournaments-api-7cffcd6dd8-bkrgr   1m           54Mi            
+tournaments-api-7cffcd6dd8-94zwg   1/1   Running   0              59s
+tournaments-api-7cffcd6dd8-bkrgr   1/1   Running   3 (5m9s ago)   5d22h
+===== sample 2 2026-11-18T18:23:15-08:00 =====
+NAME              REFERENCE                    TARGETS   MINPODS   MAXPODS   REPLICAS   AGE
+tournaments-api   Deployment/tournaments-api   9%/40%    1         3         2          3m
+NAME                               CPU(cores)   MEMORY(bytes)   
+tournament-db-0                    4m           79Mi            
+tournaments-api-7cffcd6dd8-94zwg   11m          53Mi            
+tournaments-api-7cffcd6dd8-bkrgr   445m         77Mi            
+tournaments-api-7cffcd6dd8-94zwg   1/1   Running             0               77s
+tournaments-api-7cffcd6dd8-bkrgr   1/1   Running             3 (5m27s ago)   5d22h
+tournaments-api-7cffcd6dd8-hv7r6   0/1   ContainerCreating   0               2s
+===== sample 3 2026-11-18T18:23:34-08:00 =====
+NAME              REFERENCE                    TARGETS    MINPODS   MAXPODS   REPLICAS   AGE
+tournaments-api   Deployment/tournaments-api   259%/40%   1         3         3          3m21s
+NAME                               CPU(cores)   MEMORY(bytes)   
+tournament-db-0                    152m         176Mi           
+tournaments-api-7cffcd6dd8-94zwg   29m          54Mi            
+tournaments-api-7cffcd6dd8-bkrgr   489m         78Mi            
+tournaments-api-7cffcd6dd8-hv7r6   371m         45Mi            
+tournaments-api-7cffcd6dd8-94zwg   1/1   Running   0               101s
+tournaments-api-7cffcd6dd8-bkrgr   1/1   Running   3 (5m51s ago)   5d22h
+tournaments-api-7cffcd6dd8-hv7r6   1/1   Running   0               26s
+===== sample 4 2026-11-18T18:23:57-08:00 =====
+NAME              REFERENCE                    TARGETS    MINPODS   MAXPODS   REPLICAS   AGE
+tournaments-api   Deployment/tournaments-api   264%/40%   1         3         3          3m46s
+NAME                               CPU(cores)   MEMORY(bytes)   
+tournament-db-0                    125m         176Mi           
+tournaments-api-7cffcd6dd8-94zwg   5m           54Mi            
+tournaments-api-7cffcd6dd8-bkrgr   498m         81Mi            
+tournaments-api-7cffcd6dd8-hv7r6   85m          49Mi            
+tournaments-api-7cffcd6dd8-94zwg   1/1   Running   0               2m4s
+tournaments-api-7cffcd6dd8-bkrgr   1/1   Running   3 (6m14s ago)   5d22h
+tournaments-api-7cffcd6dd8-hv7r6   1/1   Running   0               49s
+===== sample 5 2026-11-18T18:24:21-08:00 =====
+NAME              REFERENCE                    TARGETS    MINPODS   MAXPODS   REPLICAS   AGE
+tournaments-api   Deployment/tournaments-api   198%/40%   1         3         3          4m7s
+NAME                               CPU(cores)   MEMORY(bytes)   
+tournament-db-0                    119m         176Mi           
+tournaments-api-7cffcd6dd8-94zwg   75m          54Mi            
+tournaments-api-7cffcd6dd8-bkrgr   492m         84Mi            
+tournaments-api-7cffcd6dd8-hv7r6   28m          54Mi            
+tournaments-api-7cffcd6dd8-94zwg   1/1   Running   0               2m25s
+tournaments-api-7cffcd6dd8-bkrgr   1/1   Running   3 (6m35s ago)   5d22h
+tournaments-api-7cffcd6dd8-hv7r6   1/1   Running   0               70s
+===== sample 6 2026-11-18T18:24:41-08:00 =====
+NAME              REFERENCE                    TARGETS    MINPODS   MAXPODS   REPLICAS   AGE
+tournaments-api   Deployment/tournaments-api   171%/40%   1         3         3          4m27s
+NAME                               CPU(cores)   MEMORY(bytes)   
+tournament-db-0                    123m         176Mi           
+tournaments-api-7cffcd6dd8-94zwg   3m           54Mi            
+tournaments-api-7cffcd6dd8-bkrgr   495m         88Mi            
+tournaments-api-7cffcd6dd8-hv7r6   16m          54Mi            
+tournaments-api-7cffcd6dd8-94zwg   1/1   Running   0               2m44s
+tournaments-api-7cffcd6dd8-bkrgr   1/1   Running   3 (6m54s ago)   5d22h
+tournaments-api-7cffcd6dd8-hv7r6   1/1   Running   0               89s
+===== sample 7 2026-11-18T18:25:00-08:00 =====
+NAME              REFERENCE                    TARGETS    MINPODS   MAXPODS   REPLICAS   AGE
+tournaments-api   Deployment/tournaments-api   175%/40%   1         3         3          4m47s
+NAME                               CPU(cores)   MEMORY(bytes)   
+tournament-db-0                    151m         177Mi           
+tournaments-api-7cffcd6dd8-94zwg   4m           55Mi            
+tournaments-api-7cffcd6dd8-bkrgr   490m         88Mi            
+tournaments-api-7cffcd6dd8-hv7r6   9m           54Mi            
+tournaments-api-7cffcd6dd8-94zwg   1/1   Running   0               3m5s
+tournaments-api-7cffcd6dd8-bkrgr   1/1   Running   3 (7m15s ago)   5d22h
+tournaments-api-7cffcd6dd8-hv7r6   1/1   Running   0               110s
+===== sample 8 2026-11-18T18:25:21-08:00 =====
+NAME              REFERENCE                    TARGETS    MINPODS   MAXPODS   REPLICAS   AGE
+tournaments-api   Deployment/tournaments-api   160%/40%   1         3         3          5m8s
+NAME                               CPU(cores)   MEMORY(bytes)   
+tournament-db-0                    166m         176Mi           
+tournaments-api-7cffcd6dd8-94zwg   4m           55Mi            
+tournaments-api-7cffcd6dd8-bkrgr   476m         88Mi            
+tournaments-api-7cffcd6dd8-hv7r6   2m           54Mi            
+tournaments-api-7cffcd6dd8-94zwg   1/1   Running   0               3m27s
+tournaments-api-7cffcd6dd8-bkrgr   1/1   Running   3 (7m37s ago)   5d22h
+tournaments-api-7cffcd6dd8-hv7r6   1/1   Running   0               2m12s
+===== sample 9 2026-11-18T18:25:44-08:00 =====
+NAME              REFERENCE                    TARGETS    MINPODS   MAXPODS   REPLICAS   AGE
+tournaments-api   Deployment/tournaments-api   180%/40%   1         3         3          5m30s
+NAME                               CPU(cores)   MEMORY(bytes)   
+tournament-db-0                    145m         176Mi           
+tournaments-api-7cffcd6dd8-94zwg   29m          55Mi            
+tournaments-api-7cffcd6dd8-bkrgr   465m         87Mi            
+tournaments-api-7cffcd6dd8-hv7r6   14m          56Mi            
+tournaments-api-7cffcd6dd8-94zwg   1/1   Running   0               3m47s
+tournaments-api-7cffcd6dd8-bkrgr   1/1   Running   3 (7m57s ago)   5d22h
+tournaments-api-7cffcd6dd8-hv7r6   1/1   Running   0               2m32s
+===== sample 10 2026-11-18T18:26:03-08:00 =====
+NAME              REFERENCE                    TARGETS    MINPODS   MAXPODS   REPLICAS   AGE
+tournaments-api   Deployment/tournaments-api   169%/40%   1         3         3          5m48s
+NAME                               CPU(cores)   MEMORY(bytes)   
+tournament-db-0                    173m         176Mi           
+tournaments-api-7cffcd6dd8-94zwg   29m          55Mi            
+tournaments-api-7cffcd6dd8-bkrgr   469m         85Mi            
+tournaments-api-7cffcd6dd8-hv7r6   6m           56Mi            
+tournaments-api-7cffcd6dd8-94zwg   1/1   Running   0               4m3s
+tournaments-api-7cffcd6dd8-bkrgr   1/1   Running   3 (8m13s ago)   5d22h
+tournaments-api-7cffcd6dd8-hv7r6   1/1   Running   0               2m48s
+===== sample 11 2026-11-18T18:26:19-08:00 =====
+NAME              REFERENCE                    TARGETS    MINPODS   MAXPODS   REPLICAS   AGE
+tournaments-api   Deployment/tournaments-api   157%/40%   1         3         3          6m5s
+NAME                               CPU(cores)   MEMORY(bytes)   
+tournament-db-0                    90m          176Mi           
+tournaments-api-7cffcd6dd8-94zwg   2m           55Mi            
+tournaments-api-7cffcd6dd8-bkrgr   469m         85Mi            
+tournaments-api-7cffcd6dd8-hv7r6   1m           56Mi            
+tournaments-api-7cffcd6dd8-94zwg   1/1   Running   0               4m20s
+tournaments-api-7cffcd6dd8-bkrgr   1/1   Running   3 (8m30s ago)   5d22h
+tournaments-api-7cffcd6dd8-hv7r6   1/1   Running   0               3m5s
+===== sample 12 2026-11-18T18:26:36-08:00 =====
+NAME              REFERENCE                    TARGETS   MINPODS   MAXPODS   REPLICAS   AGE
+tournaments-api   Deployment/tournaments-api   17%/40%   1         3         3          6m21s
+NAME                               CPU(cores)   MEMORY(bytes)   
+tournament-db-0                    5m           176Mi           
+tournaments-api-7cffcd6dd8-94zwg   3m           55Mi            
+tournaments-api-7cffcd6dd8-bkrgr   46m          84Mi            
+tournaments-api-7cffcd6dd8-hv7r6   4m           56Mi            
+tournaments-api-7cffcd6dd8-94zwg   1/1   Running   0               4m37s
+tournaments-api-7cffcd6dd8-bkrgr   1/1   Running   3 (8m47s ago)   5d22h
+tournaments-api-7cffcd6dd8-hv7r6   1/1   Running   0               3m22s
+===== sample 13 2026-11-18T18:26:53-08:00 =====
+NAME              REFERENCE                    TARGETS   MINPODS   MAXPODS   REPLICAS   AGE
+tournaments-api   Deployment/tournaments-api   1%/40%    1         3         3          6m38s
+NAME                               CPU(cores)   MEMORY(bytes)   
+tournament-db-0                    4m           176Mi           
+tournaments-api-7cffcd6dd8-94zwg   1m           55Mi            
+tournaments-api-7cffcd6dd8-bkrgr   1m           84Mi            
+tournaments-api-7cffcd6dd8-hv7r6   1m           56Mi            
+tournaments-api-7cffcd6dd8-94zwg   1/1   Running   0              4m53s
+tournaments-api-7cffcd6dd8-bkrgr   1/1   Running   3 (9m3s ago)   5d22h
+tournaments-api-7cffcd6dd8-hv7r6   1/1   Running   0              3m38s
+===== sample 14 2026-11-18T18:27:09-08:00 =====
+NAME              REFERENCE                    TARGETS   MINPODS   MAXPODS   REPLICAS   AGE
+tournaments-api   Deployment/tournaments-api   9%/40%    1         3         3          6m54s
+NAME                               CPU(cores)   MEMORY(bytes)   
+tournament-db-0                    4m           176Mi           
+tournaments-api-7cffcd6dd8-94zwg   4m           56Mi            
+tournaments-api-7cffcd6dd8-bkrgr   1m           84Mi            
+tournaments-api-7cffcd6dd8-hv7r6   23m          56Mi            
+tournaments-api-7cffcd6dd8-94zwg   1/1   Running   0               5m9s
+tournaments-api-7cffcd6dd8-bkrgr   1/1   Running   3 (9m19s ago)   5d22h
+tournaments-api-7cffcd6dd8-hv7r6   1/1   Running   0               3m54s
+===== sample 15 2026-11-18T18:27:25-08:00 =====
+NAME              REFERENCE                    TARGETS   MINPODS   MAXPODS   REPLICAS   AGE
+tournaments-api   Deployment/tournaments-api   8%/40%    1         3         3          7m10s
+NAME                               CPU(cores)   MEMORY(bytes)   
+tournament-db-0                    4m           176Mi           
+tournaments-api-7cffcd6dd8-94zwg   1m           56Mi            
+tournaments-api-7cffcd6dd8-bkrgr   1m           85Mi            
+tournaments-api-7cffcd6dd8-hv7r6   23m          56Mi            
+tournaments-api-7cffcd6dd8-94zwg   1/1   Running   0               5m25s
+tournaments-api-7cffcd6dd8-bkrgr   1/1   Running   3 (9m35s ago)   5d22h
+tournaments-api-7cffcd6dd8-hv7r6   1/1   Running   0               4m10s
+===== sample 16 2026-11-18T18:27:41-08:00 =====
+NAME              REFERENCE                    TARGETS   MINPODS   MAXPODS   REPLICAS   AGE
+tournaments-api   Deployment/tournaments-api   2%/40%    1         3         3          7m26s
+NAME                               CPU(cores)   MEMORY(bytes)   
+tournament-db-0                    4m           174Mi           
+tournaments-api-7cffcd6dd8-94zwg   2m           57Mi            
+tournaments-api-7cffcd6dd8-bkrgr   1m           84Mi            
+tournaments-api-7cffcd6dd8-hv7r6   4m           56Mi            
+tournaments-api-7cffcd6dd8-94zwg   1/1   Running   0               5m42s
+tournaments-api-7cffcd6dd8-bkrgr   1/1   Running   3 (9m52s ago)   5d22h
+tournaments-api-7cffcd6dd8-hv7r6   1/1   Running   0               4m27s

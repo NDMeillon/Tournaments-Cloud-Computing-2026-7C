@@ -1,0 +1,7 @@
+﻿TIMESTAMP=2026-11-12 19:13:43 -08:00
+COMMAND=wsl.exe -l -v
+EXIT_CODE=0
+----- OUTPUT -----
+  NAME              STATE           VERSION
+* FedoraLinux-44    Stopped         2
+  docker-desktop    Stopped         2

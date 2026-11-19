@@ -1,0 +1,6 @@
+﻿TIMESTAMP=2026-11-12 19:13:13 -08:00
+COMMAND=kubectl version --client
+EXIT_CODE=0
+----- OUTPUT -----
+Client Version: v1.36.1
+Kustomize Version: v5.8.1

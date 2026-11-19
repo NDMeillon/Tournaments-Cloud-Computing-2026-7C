@@ -1,0 +1,1 @@
+﻿.gitignore:24:[Ll]ogs/	evidencias/logs/fase0-18-cluster-after-start.txt

@@ -60,3 +60,7 @@ nunit-*.xml
 *.db
 *.db-shm
 *.db-wal
+
+# La regla logs/ de .NET también ignora evidencias/logs.
+!evidencias/logs/
+!evidencias/logs/**

@@ -1,0 +1,10 @@
+﻿TIMESTAMP=2026-11-12 19:12:47 -08:00
+COMMAND= kubectl config current-context 
+EXIT_CODE=1
+----- OUTPUT -----
+kubectl : error: current-context is not set
+At line:21 char:46
++ ... ive "fase0-05-kubectl-context.txt" { kubectl config current-context }
++                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (error: current-context is not set:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError

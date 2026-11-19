@@ -1,0 +1,21 @@
+﻿TIMESTAMP=2026-11-12 19:19:12 -08:00
+COMMAND=dir /b
+EXIT_CODE=0
+----- OUTPUT -----
+.github
+.gitignore
+.vscode
+Containerfile.api
+database
+docker-compose.yml
+docs
+ESTADO.md
+evidencias
+Jenkinsfile
+kind.yml
+kindKitStarter
+kubernetes
+Proyecto_Final_C7.md
+README.md
+scripts
+TournamentServices

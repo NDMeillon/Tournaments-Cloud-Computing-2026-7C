@@ -1,0 +1,64 @@
+TIMESTAMP=2026-11-12T19:34:35-08:00
+===== apply config =====
+configmap/tournaments-app-config configured
+EXIT_APPLY=0
+deployment.apps/tournaments-api restarted
+EXIT_RESTART=0
+Waiting for deployment "tournaments-api" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "tournaments-api" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "tournaments-api" rollout to finish: 1 old replicas are pending termination...
+deployment "tournaments-api" successfully rolled out
+EXIT_ROLL=0
+NAME                               READY   STATUS        RESTARTS      AGE     IP           NODE                 NOMINATED NODE   READINESS GATES
+tournament-db-0                    1/1     Running       0             5m29s   10.244.0.6   kind-control-plane   <none>           <none>
+tournaments-api-644897655f-44zsk   0/1     Terminating   5 (39s ago)   4m49s   <none>       kind-control-plane   <none>           <none>
+tournaments-api-7cffcd6dd8-bkrgr   1/1     Running       0             11s     10.244.0.8   kind-control-plane   <none>           <none>
+===== port-forward =====
+PF_PID=7783
+===== health =====
+HTTP/1.1 200 OK
+Content-Length: 16
+Content-Type: text/plain; charset=utf-8
+Date: Fri, 13 Nov 2026 03:34:48 GMT
+Server: Kestrel
+
+Services running
+EXIT_HEALTH=0
+===== teams =====
+HTTP/1.1 200 OK
+Content-Type: application/json; charset=utf-8
+Date: Fri, 13 Nov 2026 03:34:48 GMT
+Server: Kestrel
+Transfer-Encoding: chunked
+
+[]
+EXIT_TEAMS=0
+===== create tournament =====
+HTTP/1.1 201 Created
+Content-Type: application/json; charset=utf-8
+Date: Fri, 13 Nov 2026 03:34:49 GMT
+Server: Kestrel
+Location: /tournaments/trn-6d97005d
+Transfer-Encoding: chunked
+
+{"id":"trn-6d97005d","name":"Mundial evidencia","format":{"maxTeamsPerGroup":4,"numberOfGroups":2},"groups":[],"matches":[]}
+EXIT_CREATE=0
+===== list tournaments =====
+HTTP/1.1 200 OK
+Content-Type: application/json; charset=utf-8
+Date: Fri, 13 Nov 2026 03:34:49 GMT
+Server: Kestrel
+Transfer-Encoding: chunked
+
+[{"id":"trn-6d97005d","name":"Mundial evidencia","format":{"maxTeamsPerGroup":4,"numberOfGroups":2},"groups":[],"matches":[]}]
+EXIT_LIST=0
+===== row count =====
+ tournaments 
+-------------
+           1
+(1 row)
+
+EXIT_COUNT=0
+===== listen line =====
+      Now listening on: http://0.0.0.0:8080
+EXIT_GREP=0

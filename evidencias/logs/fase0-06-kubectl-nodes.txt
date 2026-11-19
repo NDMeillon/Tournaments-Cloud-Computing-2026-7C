@@ -1,0 +1,27 @@
+﻿TIMESTAMP=2026-11-12 19:12:47 -08:00
+COMMAND= kubectl get nodes -o wide 
+EXIT_CODE=1
+----- OUTPUT -----
+kubectl : E1112 19:12:47.519402    5160 memcache.go:265] "Unhandled Error" err="couldn't get current server API group 
+list: Get \"http://localhost:8080/api?timeout=32s\": dial tcp [::1]:8080: connectex: No connection could be made 
+because the target machine actively refused it."
+At line:22 char:44
++ ... ave-Native "fase0-06-kubectl-nodes.txt" { kubectl get nodes -o wide }
++                                               ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (E1112 19:12:47....ly refused it.":String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+E1112 19:12:47.522534    5160 memcache.go:265] "Unhandled Error" err="couldn't get current server API group list: Get 
+\"http://localhost:8080/api?timeout=32s\": dial tcp [::1]:8080: connectex: No connection could be made because the 
+target machine actively refused it."
+E1112 19:12:47.523055    5160 memcache.go:265] "Unhandled Error" err="couldn't get current server API group list: Get 
+\"http://localhost:8080/api?timeout=32s\": dial tcp [::1]:8080: connectex: No connection could be made because the 
+target machine actively refused it."
+E1112 19:12:47.524082    5160 memcache.go:265] "Unhandled Error" err="couldn't get current server API group list: Get 
+\"http://localhost:8080/api?timeout=32s\": dial tcp [::1]:8080: connectex: No connection could be made because the 
+target machine actively refused it."
+E1112 19:12:47.525111    5160 memcache.go:265] "Unhandled Error" err="couldn't get current server API group list: Get 
+\"http://localhost:8080/api?timeout=32s\": dial tcp [::1]:8080: connectex: No connection could be made because the 
+target machine actively refused it."
+Unable to connect to the server: dial tcp [::1]:8080: connectex: No connection could be made because the target 
+machine actively refused it.

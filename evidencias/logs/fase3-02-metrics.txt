@@ -1,0 +1,39 @@
+TIMESTAMP=2026-11-18T18:18:20-08:00
+===== apply metrics-server v0.7.2 =====
+serviceaccount/metrics-server created
+clusterrole.rbac.authorization.k8s.io/system:aggregated-metrics-reader created
+clusterrole.rbac.authorization.k8s.io/system:metrics-server created
+rolebinding.rbac.authorization.k8s.io/metrics-server-auth-reader created
+clusterrolebinding.rbac.authorization.k8s.io/metrics-server:system:auth-delegator created
+clusterrolebinding.rbac.authorization.k8s.io/system:metrics-server created
+service/metrics-server created
+deployment.apps/metrics-server created
+apiservice.apiregistration.k8s.io/v1beta1.metrics.k8s.io created
+EXIT_APPLY=0
+===== patch insecure tls =====
+deployment.apps/metrics-server patched
+EXIT_PATCH=0
+Waiting for deployment "metrics-server" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "metrics-server" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "metrics-server" rollout to finish: 1 old replicas are pending termination...
+deployment "metrics-server" successfully rolled out
+EXIT_ROLL=0
+apiservice.apiregistration.k8s.io/v1beta1.metrics.k8s.io condition met
+EXIT_WAIT=0
+===== top before hpa =====
+NAME                 CPU(cores)   CPU%   MEMORY(bytes)   MEMORY%   
+kind-control-plane   333m         4%     795Mi           10%       
+EXIT_TOP_NODES=0
+NAME                               CPU(cores)   MEMORY(bytes)   
+tournament-db-0                    14m          75Mi            
+tournaments-api-7cffcd6dd8-bkrgr   10m          52Mi            
+EXIT_TOP_PODS=0
+===== apply hpa =====
+horizontalpodautoscaler.autoscaling/tournaments-api created
+EXIT_HPA=0
+NAME              REFERENCE                    TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+tournaments-api   Deployment/tournaments-api   <unknown>/40%   1         3         0          11s
+EXIT_GET_HPA=0
+registry.k8s.io/metrics-server/metrics-server:v0.7.2
+
+EXIT_IMAGE=0

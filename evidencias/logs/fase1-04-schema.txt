@@ -1,0 +1,22 @@
+TIMESTAMP=2026-11-12T19:33:50-08:00
+===== tables =====
+                    List of relations
+ Schema |         Name          | Type  |     Owner      
+--------+-----------------------+-------+----------------
+ public | __EFMigrationsHistory | table | tournament_svc
+ public | group_teams           | table | tournament_svc
+ public | groups                | table | tournament_svc
+ public | matches               | table | tournament_svc
+ public | teams                 | table | tournament_svc
+ public | tournaments           | table | tournament_svc
+(6 rows)
+
+EXIT_DT=0
+===== migration history =====
+           MigrationId           
+---------------------------------
+ 20261020033449_InitialCreate
+ 20261105025000_WorldCupKnockout
+(2 rows)
+
+EXIT_HIST=0

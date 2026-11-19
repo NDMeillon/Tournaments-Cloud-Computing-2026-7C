@@ -1,0 +1,313 @@
+NOTICE:  table "matches_bench" does not exist, skipping
+EATE SCHEMA
+DROP TABLE
+CREATE TABLE
+INSERT 0 300000
+ANALYZE
+EXIT_SETUP=0
+===== count =====
+  rows  | hits 
+--------+------
+ 300000 |  187
+(1 row)
+
+EXIT_COUNT=0
+===== BEFORE 1 =====
+                                                               QUERY PLAN                                                               
+----------------------------------------------------------------------------------------------------------------------------------------
+ Finalize Aggregate  (cost=5936.45..5936.46 rows=1 width=8) (actual time=10.218..12.292 rows=1 loops=1)
+   Buffers: shared hit=2289
+   ->  Gather  (cost=5936.34..5936.45 rows=1 width=8) (actual time=10.073..12.286 rows=2 loops=1)
+         Workers Planned: 1
+         Workers Launched: 1
+         Buffers: shared hit=2289
+         ->  Partial Aggregate  (cost=4936.34..4936.35 rows=1 width=8) (actual time=8.343..8.344 rows=1 loops=2)
+               Buffers: shared hit=2289
+               ->  Parallel Seq Scan on matches_bench  (cost=0.00..4936.06 rows=111 width=0) (actual time=0.131..8.329 rows=94 loops=2)
+                     Filter: ((tournament_id = 'trn-0'::text) AND (round = 0))
+                     Rows Removed by Filter: 149906
+                     Buffers: shared hit=2289
+ Planning:
+   Buffers: shared hit=77
+ Planning Time: 0.435 ms
+ Execution Time: 12.333 ms
+(16 rows)
+
+EXIT_BEFORE_1=0
+===== BEFORE 2 =====
+                                                               QUERY PLAN                                                                
+-----------------------------------------------------------------------------------------------------------------------------------------
+ Finalize Aggregate  (cost=5936.45..5936.46 rows=1 width=8) (actual time=17.836..20.878 rows=1 loops=1)
+   Buffers: shared hit=2289
+   ->  Gather  (cost=5936.34..5936.45 rows=1 width=8) (actual time=17.640..20.867 rows=2 loops=1)
+         Workers Planned: 1
+         Workers Launched: 1
+         Buffers: shared hit=2289
+         ->  Partial Aggregate  (cost=4936.34..4936.35 rows=1 width=8) (actual time=15.062..15.063 rows=1 loops=2)
+               Buffers: shared hit=2289
+               ->  Parallel Seq Scan on matches_bench  (cost=0.00..4936.06 rows=111 width=0) (actual time=0.104..15.039 rows=94 loops=2)
+                     Filter: ((tournament_id = 'trn-0'::text) AND (round = 0))
+                     Rows Removed by Filter: 149906
+                     Buffers: shared hit=2289
+ Planning:
+   Buffers: shared hit=77
+ Planning Time: 0.614 ms
+ Execution Time: 20.945 ms
+(16 rows)
+
+EXIT_BEFORE_2=0
+===== BEFORE 3 =====
+                                                               QUERY PLAN                                                               
+----------------------------------------------------------------------------------------------------------------------------------------
+ Finalize Aggregate  (cost=5936.45..5936.46 rows=1 width=8) (actual time=11.321..13.764 rows=1 loops=1)
+   Buffers: shared hit=2289
+   ->  Gather  (cost=5936.34..5936.45 rows=1 width=8) (actual time=11.130..13.756 rows=2 loops=1)
+         Workers Planned: 1
+         Workers Launched: 1
+         Buffers: shared hit=2289
+         ->  Partial Aggregate  (cost=4936.34..4936.35 rows=1 width=8) (actual time=9.365..9.366 rows=1 loops=2)
+               Buffers: shared hit=2289
+               ->  Parallel Seq Scan on matches_bench  (cost=0.00..4936.06 rows=111 width=0) (actual time=0.058..9.349 rows=94 loops=2)
+                     Filter: ((tournament_id = 'trn-0'::text) AND (round = 0))
+                     Rows Removed by Filter: 149906
+                     Buffers: shared hit=2289
+ Planning:
+   Buffers: shared hit=77
+ Planning Time: 0.500 ms
+ Execution Time: 13.817 ms
+(16 rows)
+
+EXIT_BEFORE_3=0
+===== BEFORE 4 =====
+                                                               QUERY PLAN                                                               
+----------------------------------------------------------------------------------------------------------------------------------------
+ Finalize Aggregate  (cost=5936.45..5936.46 rows=1 width=8) (actual time=9.836..11.994 rows=1 loops=1)
+   Buffers: shared hit=2289
+   ->  Gather  (cost=5936.34..5936.45 rows=1 width=8) (actual time=9.685..11.977 rows=2 loops=1)
+         Workers Planned: 1
+         Workers Launched: 1
+         Buffers: shared hit=2289
+         ->  Partial Aggregate  (cost=4936.34..4936.35 rows=1 width=8) (actual time=8.203..8.203 rows=1 loops=2)
+               Buffers: shared hit=2289
+               ->  Parallel Seq Scan on matches_bench  (cost=0.00..4936.06 rows=111 width=0) (actual time=0.059..8.191 rows=94 loops=2)
+                     Filter: ((tournament_id = 'trn-0'::text) AND (round = 0))
+                     Rows Removed by Filter: 149906
+                     Buffers: shared hit=2289
+ Planning:
+   Buffers: shared hit=77
+ Planning Time: 0.439 ms
+ Execution Time: 12.037 ms
+(16 rows)
+
+EXIT_BEFORE_4=0
+===== BEFORE 5 =====
+                                                               QUERY PLAN                                                                
+-----------------------------------------------------------------------------------------------------------------------------------------
+ Finalize Aggregate  (cost=5936.45..5936.46 rows=1 width=8) (actual time=17.809..19.920 rows=1 loops=1)
+   Buffers: shared hit=2289
+   ->  Gather  (cost=5936.34..5936.45 rows=1 width=8) (actual time=17.656..19.913 rows=2 loops=1)
+         Workers Planned: 1
+         Workers Launched: 1
+         Buffers: shared hit=2289
+         ->  Partial Aggregate  (cost=4936.34..4936.35 rows=1 width=8) (actual time=15.358..15.359 rows=1 loops=2)
+               Buffers: shared hit=2289
+               ->  Parallel Seq Scan on matches_bench  (cost=0.00..4936.06 rows=111 width=0) (actual time=0.136..15.338 rows=94 loops=2)
+                     Filter: ((tournament_id = 'trn-0'::text) AND (round = 0))
+                     Rows Removed by Filter: 149906
+                     Buffers: shared hit=2289
+ Planning:
+   Buffers: shared hit=77
+ Planning Time: 0.508 ms
+ Execution Time: 19.964 ms
+(16 rows)
+
+EXIT_BEFORE_5=0
+===== BEFORE 6 =====
+                                                               QUERY PLAN                                                               
+----------------------------------------------------------------------------------------------------------------------------------------
+ Finalize Aggregate  (cost=5936.45..5936.46 rows=1 width=8) (actual time=9.625..11.446 rows=1 loops=1)
+   Buffers: shared hit=2289
+   ->  Gather  (cost=5936.34..5936.45 rows=1 width=8) (actual time=9.540..11.441 rows=2 loops=1)
+         Workers Planned: 1
+         Workers Launched: 1
+         Buffers: shared hit=2289
+         ->  Partial Aggregate  (cost=4936.34..4936.35 rows=1 width=8) (actual time=8.021..8.021 rows=1 loops=2)
+               Buffers: shared hit=2289
+               ->  Parallel Seq Scan on matches_bench  (cost=0.00..4936.06 rows=111 width=0) (actual time=0.053..8.002 rows=94 loops=2)
+                     Filter: ((tournament_id = 'trn-0'::text) AND (round = 0))
+                     Rows Removed by Filter: 149906
+                     Buffers: shared hit=2289
+ Planning:
+   Buffers: shared hit=77
+ Planning Time: 0.456 ms
+ Execution Time: 11.487 ms
+(16 rows)
+
+EXIT_BEFORE_6=0
+===== BEFORE 7 =====
+                                                               QUERY PLAN                                                               
+----------------------------------------------------------------------------------------------------------------------------------------
+ Finalize Aggregate  (cost=5936.45..5936.46 rows=1 width=8) (actual time=11.240..13.163 rows=1 loops=1)
+   Buffers: shared hit=2289
+   ->  Gather  (cost=5936.34..5936.45 rows=1 width=8) (actual time=11.078..13.157 rows=2 loops=1)
+         Workers Planned: 1
+         Workers Launched: 1
+         Buffers: shared hit=2289
+         ->  Partial Aggregate  (cost=4936.34..4936.35 rows=1 width=8) (actual time=9.513..9.514 rows=1 loops=2)
+               Buffers: shared hit=2289
+               ->  Parallel Seq Scan on matches_bench  (cost=0.00..4936.06 rows=111 width=0) (actual time=0.061..9.498 rows=94 loops=2)
+                     Filter: ((tournament_id = 'trn-0'::text) AND (round = 0))
+                     Rows Removed by Filter: 149906
+                     Buffers: shared hit=2289
+ Planning:
+   Buffers: shared hit=77
+ Planning Time: 0.448 ms
+ Execution Time: 13.207 ms
+(16 rows)
+
+EXIT_BEFORE_7=0
+===== create index =====
+CREATE INDEX
+ANALYZE
+EXIT_INDEX=0
+===== AFTER 1 =====
+                                                                     QUERY PLAN                                                                      
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+ Aggregate  (cost=586.47..586.48 rows=1 width=8) (actual time=0.701..0.702 rows=1 loops=1)
+   Buffers: shared hit=187 read=3
+   ->  Bitmap Heap Scan on matches_bench  (cost=6.37..585.99 rows=190 width=0) (actual time=0.075..0.684 rows=187 loops=1)
+         Recheck Cond: ((tournament_id = 'trn-0'::text) AND (round = 0))
+         Heap Blocks: exact=187
+         Buffers: shared hit=187 read=3
+         ->  Bitmap Index Scan on matches_bench_tournament_round_idx  (cost=0.00..6.32 rows=190 width=0) (actual time=0.049..0.049 rows=187 loops=1)
+               Index Cond: ((tournament_id = 'trn-0'::text) AND (round = 0))
+               Buffers: shared read=3
+ Planning:
+   Buffers: shared hit=100 read=1
+ Planning Time: 0.805 ms
+ Execution Time: 0.769 ms
+(13 rows)
+
+EXIT_AFTER_1=0
+===== AFTER 2 =====
+                                                                     QUERY PLAN                                                                      
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+ Aggregate  (cost=586.47..586.48 rows=1 width=8) (actual time=0.751..0.752 rows=1 loops=1)
+   Buffers: shared hit=190
+   ->  Bitmap Heap Scan on matches_bench  (cost=6.37..585.99 rows=190 width=0) (actual time=0.053..0.732 rows=187 loops=1)
+         Recheck Cond: ((tournament_id = 'trn-0'::text) AND (round = 0))
+         Heap Blocks: exact=187
+         Buffers: shared hit=190
+         ->  Bitmap Index Scan on matches_bench_tournament_round_idx  (cost=0.00..6.32 rows=190 width=0) (actual time=0.027..0.028 rows=187 loops=1)
+               Index Cond: ((tournament_id = 'trn-0'::text) AND (round = 0))
+               Buffers: shared hit=3
+ Planning:
+   Buffers: shared hit=101
+ Planning Time: 0.756 ms
+ Execution Time: 0.822 ms
+(13 rows)
+
+EXIT_AFTER_2=0
+===== AFTER 3 =====
+                                                                     QUERY PLAN                                                                      
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+ Aggregate  (cost=586.47..586.48 rows=1 width=8) (actual time=0.777..0.778 rows=1 loops=1)
+   Buffers: shared hit=190
+   ->  Bitmap Heap Scan on matches_bench  (cost=6.37..585.99 rows=190 width=0) (actual time=0.044..0.760 rows=187 loops=1)
+         Recheck Cond: ((tournament_id = 'trn-0'::text) AND (round = 0))
+         Heap Blocks: exact=187
+         Buffers: shared hit=190
+         ->  Bitmap Index Scan on matches_bench_tournament_round_idx  (cost=0.00..6.32 rows=190 width=0) (actual time=0.023..0.023 rows=187 loops=1)
+               Index Cond: ((tournament_id = 'trn-0'::text) AND (round = 0))
+               Buffers: shared hit=3
+ Planning:
+   Buffers: shared hit=101
+ Planning Time: 0.702 ms
+ Execution Time: 0.842 ms
+(13 rows)
+
+EXIT_AFTER_3=0
+===== AFTER 4 =====
+                                                                     QUERY PLAN                                                                      
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+ Aggregate  (cost=586.47..586.48 rows=1 width=8) (actual time=0.598..0.599 rows=1 loops=1)
+   Buffers: shared hit=190
+   ->  Bitmap Heap Scan on matches_bench  (cost=6.37..585.99 rows=190 width=0) (actual time=0.042..0.584 rows=187 loops=1)
+         Recheck Cond: ((tournament_id = 'trn-0'::text) AND (round = 0))
+         Heap Blocks: exact=187
+         Buffers: shared hit=190
+         ->  Bitmap Index Scan on matches_bench_tournament_round_idx  (cost=0.00..6.32 rows=190 width=0) (actual time=0.023..0.023 rows=187 loops=1)
+               Index Cond: ((tournament_id = 'trn-0'::text) AND (round = 0))
+               Buffers: shared hit=3
+ Planning:
+   Buffers: shared hit=101
+ Planning Time: 0.608 ms
+ Execution Time: 0.654 ms
+(13 rows)
+
+EXIT_AFTER_4=0
+===== AFTER 5 =====
+                                                                     QUERY PLAN                                                                      
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+ Aggregate  (cost=586.47..586.48 rows=1 width=8) (actual time=0.691..0.693 rows=1 loops=1)
+   Buffers: shared hit=190
+   ->  Bitmap Heap Scan on matches_bench  (cost=6.37..585.99 rows=190 width=0) (actual time=0.039..0.677 rows=187 loops=1)
+         Recheck Cond: ((tournament_id = 'trn-0'::text) AND (round = 0))
+         Heap Blocks: exact=187
+         Buffers: shared hit=190
+         ->  Bitmap Index Scan on matches_bench_tournament_round_idx  (cost=0.00..6.32 rows=190 width=0) (actual time=0.020..0.020 rows=187 loops=1)
+               Index Cond: ((tournament_id = 'trn-0'::text) AND (round = 0))
+               Buffers: shared hit=3
+ Planning:
+   Buffers: shared hit=101
+ Planning Time: 0.617 ms
+ Execution Time: 0.775 ms
+(13 rows)
+
+EXIT_AFTER_5=0
+===== AFTER 6 =====
+                                                                     QUERY PLAN                                                                      
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+ Aggregate  (cost=586.47..586.48 rows=1 width=8) (actual time=0.537..0.538 rows=1 loops=1)
+   Buffers: shared hit=190
+   ->  Bitmap Heap Scan on matches_bench  (cost=6.37..585.99 rows=190 width=0) (actual time=0.038..0.524 rows=187 loops=1)
+         Recheck Cond: ((tournament_id = 'trn-0'::text) AND (round = 0))
+         Heap Blocks: exact=187
+         Buffers: shared hit=190
+         ->  Bitmap Index Scan on matches_bench_tournament_round_idx  (cost=0.00..6.32 rows=190 width=0) (actual time=0.018..0.019 rows=187 loops=1)
+               Index Cond: ((tournament_id = 'trn-0'::text) AND (round = 0))
+               Buffers: shared hit=3
+ Planning:
+   Buffers: shared hit=101
+ Planning Time: 0.619 ms
+ Execution Time: 0.586 ms
+(13 rows)
+
+EXIT_AFTER_6=0
+===== AFTER 7 =====
+                                                                     QUERY PLAN                                                                      
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+ Aggregate  (cost=586.47..586.48 rows=1 width=8) (actual time=0.766..0.767 rows=1 loops=1)
+   Buffers: shared hit=190
+   ->  Bitmap Heap Scan on matches_bench  (cost=6.37..585.99 rows=190 width=0) (actual time=0.051..0.747 rows=187 loops=1)
+         Recheck Cond: ((tournament_id = 'trn-0'::text) AND (round = 0))
+         Heap Blocks: exact=187
+         Buffers: shared hit=190
+         ->  Bitmap Index Scan on matches_bench_tournament_round_idx  (cost=0.00..6.32 rows=190 width=0) (actual time=0.027..0.027 rows=187 loops=1)
+               Index Cond: ((tournament_id = 'trn-0'::text) AND (round = 0))
+               Buffers: shared hit=3
+ Planning:
+   Buffers: shared hit=101
+ Planning Time: 0.571 ms
+ Execution Time: 0.834 ms
+(13 rows)
+
+EXIT_AFTER_7=0
+===== lab indexes =====
+             indexname              
+------------------------------------
+ matches_bench_pkey
+ matches_bench_tournament_round_idx
+(2 rows)
+
+EXIT_IDXLIST=0

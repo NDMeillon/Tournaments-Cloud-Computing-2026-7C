@@ -1,0 +1,28 @@
+TIMESTAMP=2026-11-18T18:17:14-08:00
+===== before =====
+kind-control-plane | Exited (0) 292 years ago
+===== start =====
+kind-control-plane
+EXIT_START=0
+===== nodes attempt 1 =====
+NAME                 STATUS   ROLES           AGE   VERSION
+kind-control-plane   Ready    control-plane   14d   v1.29.2
+EXIT_NODES=0
+===== pods =====
+NAME                                   READY   STATUS    RESTARTS   AGE     IP           NODE                 NOMINATED NODE   READINESS GATES
+pod/tournament-db-0                    1/1     Running   0          5d22h   10.244.0.6   kind-control-plane   <none>           <none>
+pod/tournaments-api-7cffcd6dd8-bkrgr   1/1     Running   0          5d22h   10.244.0.8   kind-control-plane   <none>           <none>
+
+NAME                      TYPE        CLUSTER-IP    EXTERNAL-IP   PORT(S)          AGE     SELECTOR
+service/tournament-db     ClusterIP   10.96.3.7     <none>        5432/TCP         5d22h   app=tournament-db
+service/tournaments-api   NodePort    10.96.8.202   <none>        8080:30080/TCP   5d22h   app=tournaments-api
+
+NAME                              READY   UP-TO-DATE   AVAILABLE   AGE     CONTAINERS   IMAGES                          SELECTOR
+deployment.apps/tournaments-api   1/1     1            1           5d22h   api          localhost/tournaments-api:dev   app=tournaments-api
+
+NAME                             READY   AGE     CONTAINERS   IMAGES
+statefulset.apps/tournament-db   1/1     5d22h   postgres     postgres:16-alpine
+
+NAME                                         STATUS   VOLUME                                     CAPACITY   ACCESS MODES   STORAGECLASS   VOLUMEATTRIBUTESCLASS   AGE     VOLUMEMODE
+persistentvolumeclaim/data-tournament-db-0   Bound    pvc-760ee9d0-45ac-4bad-bd37-53ea3a948fb2   2Gi        RWO            standard       <unset>                 5d22h   Filesystem
+EXIT_PODS=0

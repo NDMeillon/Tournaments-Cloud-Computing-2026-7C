@@ -1,0 +1,127 @@
+{
+  "dashboard": {
+    "uid": "respuesta-indice",
+    "title": "Tiempo de respuesta de la consulta",
+    "timezone": "browser",
+    "schemaVersion": 39,
+    "version": 1,
+    "refresh": "",
+    "time": { "from": "2026-11-19T02:36:38.000Z", "to": "2026-11-19T02:37:05.000Z" },
+    "panels": [
+      {
+        "id": 1,
+        "type": "timeseries",
+        "title": "Mediciones seguidas: primero sin índice, después con índice",
+        "gridPos": { "h": 9, "w": 16, "x": 0, "y": 0 },
+        "datasource": { "type": "grafana-postgresql-datasource", "uid": "tournament-db" },
+        "fieldConfig": {
+          "defaults": {
+            "unit": "ms",
+            "min": 0,
+            "custom": {
+              "drawStyle": "line",
+              "lineWidth": 2,
+              "showPoints": "always",
+              "pointSize": 8,
+              "spanNulls": true,
+              "fillOpacity": 15
+            }
+          },
+          "overrides": []
+        },
+        "targets": [
+          {
+            "refId": "A",
+            "datasource": { "type": "grafana-postgresql-datasource", "uid": "tournament-db" },
+            "editorMode": "code",
+            "format": "time_series",
+            "rawQuery": true,
+            "rawSql": "SELECT measured_at AS \"time\", execution_ms AS \"Tiempo de respuesta\" FROM lab.response_samples ORDER BY 1"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "type": "stat",
+        "title": "La mediana bajó",
+        "gridPos": { "h": 9, "w": 8, "x": 16, "y": 0 },
+        "datasource": { "type": "grafana-postgresql-datasource", "uid": "tournament-db" },
+        "fieldConfig": {
+          "defaults": {
+            "unit": "percent",
+            "decimals": 1,
+            "color": { "mode": "fixed", "fixedColor": "green" }
+          }
+        },
+        "options": {
+          "reduceOptions": { "calcs": ["lastNotNull"], "fields": "", "values": false },
+          "colorMode": "value",
+          "graphMode": "none",
+          "textMode": "value_and_name",
+          "wideLayout": true
+        },
+        "targets": [
+          {
+            "refId": "A",
+            "datasource": { "type": "grafana-postgresql-datasource", "uid": "tournament-db" },
+            "editorMode": "code",
+            "format": "time_series",
+            "rawQuery": true,
+            "rawSql": "SELECT (SELECT max(measured_at) FROM lab.response_samples) AS \"time\", ((1 - med_after / med_before) * 100)::double precision AS \"Reduccion\" FROM (SELECT percentile_cont(0.5) WITHIN GROUP (ORDER BY execution_ms) FILTER (WHERE phase = 'sin_indice') AS med_before, percentile_cont(0.5) WITHIN GROUP (ORDER BY execution_ms) FILTER (WHERE phase = 'con_indice') AS med_after FROM lab.response_samples) s"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "type": "barchart",
+        "title": "Mediana del tiempo de respuesta",
+        "gridPos": { "h": 9, "w": 12, "x": 0, "y": 9 },
+        "datasource": { "type": "grafana-postgresql-datasource", "uid": "tournament-db" },
+        "fieldConfig": {
+          "defaults": {
+            "unit": "ms",
+            "decimals": 3,
+            "custom": { "fillOpacity": 80 }
+          }
+        },
+        "options": {
+          "orientation": "horizontal",
+          "xTickLabelRotation": 0,
+          "showValue": "always",
+          "stacking": "none",
+          "groupWidth": 0.7,
+          "barWidth": 0.8
+        },
+        "targets": [
+          {
+            "refId": "A",
+            "datasource": { "type": "grafana-postgresql-datasource", "uid": "tournament-db" },
+            "editorMode": "code",
+            "format": "table",
+            "rawQuery": true,
+            "rawSql": "SELECT 'Sin índice' AS fase, percentile_cont(0.5) WITHIN GROUP (ORDER BY execution_ms)::double precision AS ms FROM lab.response_samples WHERE phase = 'sin_indice' UNION ALL SELECT 'Con índice', percentile_cont(0.5) WITHIN GROUP (ORDER BY execution_ms)::double precision FROM lab.response_samples WHERE phase = 'con_indice'"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "type": "table",
+        "title": "Las 14 mediciones guardadas en PostgreSQL",
+        "gridPos": { "h": 9, "w": 12, "x": 12, "y": 9 },
+        "datasource": { "type": "grafana-postgresql-datasource", "uid": "tournament-db" },
+        "fieldConfig": { "defaults": { "custom": { "align": "auto" } } },
+        "targets": [
+          {
+            "refId": "A",
+            "datasource": { "type": "grafana-postgresql-datasource", "uid": "tournament-db" },
+            "editorMode": "code",
+            "format": "table",
+            "rawQuery": true,
+            "rawSql": "SELECT to_char(measured_at, 'HH24:MI:SS') AS hora, CASE phase WHEN 'sin_indice' THEN 'Sin índice' ELSE 'Con índice' END AS fase, round(execution_ms::numeric, 3) AS ms, plan_node FROM lab.response_samples ORDER BY measured_at"
+          }
+        ]
+      }
+    ]
+  },
+  "overwrite": true
+}

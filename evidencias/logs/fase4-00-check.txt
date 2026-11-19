@@ -1,0 +1,26 @@
+TIMESTAMP=2026-11-18T18:29:07-08:00
+===== hpa now =====
+NAME              REFERENCE                    TARGETS   MINPODS   MAXPODS   REPLICAS   AGE
+tournaments-api   Deployment/tournaments-api   1%/40%    1         3         3          8m53s
+tournaments-api-7cffcd6dd8-94zwg   1/1   Running   0             7m7s
+tournaments-api-7cffcd6dd8-bkrgr   1/1   Running   3 (11m ago)   5d22h
+tournaments-api-7cffcd6dd8-hv7r6   1/1   Running   0             5m52s
+EXIT_HPA=0
+===== namespaces =====
+NAME                 STATUS   AGE
+default              Active   14d
+kube-node-lease      Active   14d
+kube-public          Active   14d
+kube-system          Active   14d
+local-path-storage   Active   14d
+tournaments          Active   5d22h
+EXIT_NS=0
+===== extra workloads =====
+NONE
+===== jenkins =====
+NO_JENKINS
+===== podman images of interest =====
+NONE
+===== node images =====
+localhost/tournaments-api                       dev                  6e308b54a0aea       270MB
+DONE

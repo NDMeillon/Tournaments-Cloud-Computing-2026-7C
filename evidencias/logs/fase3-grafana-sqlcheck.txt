@@ -1,0 +1,5 @@
+ERROR:  syntax error at EXIT_SQL=1
+
+LINE 1: ...- (SELECT med FROM m WHERE phase = '\''con_indice'\'') / (SE...
+                                                             ^
+command terminated with exit code 1

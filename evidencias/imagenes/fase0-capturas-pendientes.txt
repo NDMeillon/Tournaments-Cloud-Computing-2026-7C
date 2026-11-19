@@ -1,0 +1,1 @@
+Las capturas reales de esta corrida están en fase3-ui-health.png y fase3-swagger.png. No hay captura de Grafana porque ese servicio no está desplegado.

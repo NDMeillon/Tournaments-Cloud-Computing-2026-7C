@@ -1,0 +1,5 @@
+﻿TIMESTAMP=2026-11-12 19:13:12 -08:00
+COMMAND=ver & echo --- & wsl -l -v & echo --- & where kubectl & where docker & where kind & where podman & where uname
+EXIT_CODE=1
+----- OUTPUT -----
+INFO: Could not find files for the given pattern(s).

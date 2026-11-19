@@ -1,0 +1,13 @@
+TIMESTAMP=2026-11-18T18:36:39-08:00
+NAME                 STATUS   ROLES           AGE   VERSION
+kind-control-plane   Ready    control-plane   14d   v1.29.2
+EXIT_NODES=0
+deployment.apps/grafana created
+service/grafana created
+EXIT_APPLY=0
+Waiting for deployment "grafana" rollout to finish: 0 of 1 updated replicas are available...
+deployment "grafana" successfully rolled out
+EXIT_ROLL=0
+NAME                      READY   STATUS    RESTARTS   AGE   IP            NODE                 NOMINATED NODE   READINESS GATES
+grafana-5cd95b6b8-gvpk4   1/1     Running   0          55s   10.244.0.11   kind-control-plane   <none>           <none>
+EXIT_PODS=0

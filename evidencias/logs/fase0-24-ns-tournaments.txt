@@ -1,0 +1,4 @@
+TIMESTAMP=2026-11-12T19:21:16-08:00
+===== kubectl get ns tournaments =====
+Error from server (NotFound): namespaces "tournaments" not found
+EXIT=1

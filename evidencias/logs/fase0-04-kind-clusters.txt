@@ -1,0 +1,6 @@
+﻿TIMESTAMP=2026-11-12 19:13:12 -08:00
+COMMAND=kind get clusters
+EXIT_CODE=1
+----- OUTPUT -----
+'kind' is not recognized as an internal or external command,
+operable program or batch file.

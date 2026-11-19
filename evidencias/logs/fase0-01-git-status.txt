@@ -1,0 +1,5 @@
+﻿TIMESTAMP=2026-11-12 19:12:46 -08:00
+COMMAND= git status --short 
+EXIT_CODE=0
+----- OUTPUT -----
+

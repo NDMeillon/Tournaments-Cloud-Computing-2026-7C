@@ -1,0 +1,38 @@
+﻿TIMESTAMP=2026-11-12T19:14:52-08:00
+===== find kubectl =====
+/home/ale/.local/share/containers/storage/overlay/81fa458422884a7409d0f49cacaa5a9ffd03870dd8557b8648d943d448106b74/diff/usr/local/bin/kubectl
+/home/ale/.local/share/containers/storage/overlay/c4b44e832b859a2f18072f6c3b54e653b2318948a0c8faeb00d99a6c25c66ecd/diff/bin/kubectl
+/home/ale/.local/share/containers/storage/overlay/31bb567dc78eb76e1e12457e4fbc41cf7e687766dcd8255d51cc1d6c563f3923/diff/usr/bin/kubectl
+EXIT_FIND_KUBECTL=1
+===== kubeconfig =====
+total 32
+drwxr-xr-x  2 ale ale  4096 Nov  4 18:12 .
+drwx------ 17 ale ale  4096 Nov  4 18:10 ..
+-rw-r--r--  1 ale ale 22090 Nov  4 18:12 config
+===== podman ps =====
+NAMES       STATUS      IMAGE
+EXIT_PODMAN_PS=0
+===== kind get nodes --name dev =====
+enabling experimental podman provider
+dev-control-plane
+EXIT_NODES_dev=0
+===== kubeconfig server dev =====
+===== kind get nodes --name kind =====
+enabling experimental podman provider
+kind-control-plane
+EXIT_NODES_kind=0
+===== kubeconfig server kind =====
+===== kind get nodes --name prd =====
+enabling experimental podman provider
+prd-control-plane
+EXIT_NODES_prd=0
+===== kubeconfig server prd =====
+===== kind get nodes --name qa =====
+enabling experimental podman provider
+qa-control-plane
+EXIT_NODES_qa=0
+===== kubeconfig server qa =====
+===== rpm kubectl =====
+package kubectl is not installed
+package kubernetes-client is not installed
+===== professor clones =====

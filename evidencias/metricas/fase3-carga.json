@@ -1,0 +1,29 @@
+{
+  "base": "http://127.0.0.1:18080",
+  "by_path": {
+    "/health": {
+      "count": 27448,
+      "errors": 0
+    },
+    "/tournaments": {
+      "count": 27448,
+      "errors": 0
+    }
+  },
+  "duration_s": 180,
+  "error_types": {},
+  "errors": 0,
+  "latency_ms": {
+    "max": 2371.427,
+    "min": 11.354,
+    "p50": 169.311,
+    "p95": 376.438,
+    "p99": 581.954
+  },
+  "requests": 54896,
+  "status_codes": {
+    "200": 54896
+  },
+  "throughput_rps": 304.98,
+  "workers": 64
+}

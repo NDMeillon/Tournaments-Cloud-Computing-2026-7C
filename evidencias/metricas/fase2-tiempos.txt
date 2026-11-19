@@ -1,0 +1,27 @@
+Calculado a partir de evidencias/logs/fase2-01-explain.txt. No son cifras estimadas.
+
+Consulta: SELECT count(*) FROM lab.matches_bench WHERE tournament_id = 'trn-0' AND round = 0
+Datos: 300000 filas, 187 cumplen el filtro.
+Tabla de laboratorio. Las tablas public no se modificaron.
+
+Sin indice secundario, plan: Parallel Seq Scan. Buffers de la raiz: shared hit=2289 en las 7 ejecuciones.
+
+Execution Time ms, sin indice:
+12.333, 20.945, 13.817, 12.037, 19.964, 11.487, 13.207
+Ordenados: 11.487, 12.037, 12.333, 13.207, 13.817, 19.964, 20.945
+Mediana: 13.207 ms
+
+Con indice matches_bench_tournament_round_idx (tournament_id, round), plan: Bitmap Index Scan + Bitmap Heap Scan.
+
+Execution Time ms, con indice:
+0.769, 0.822, 0.842, 0.654, 0.775, 0.586, 0.834
+Ordenados: 0.586, 0.654, 0.769, 0.775, 0.822, 0.834, 0.842
+Mediana: 0.775 ms
+
+Buffers de la raiz con indice:
+ejecucion 1: shared hit=187 read=3
+ejecuciones 2 a 7: shared hit=190
+
+La mediana de ejecucion bajo de 13.207 ms a 0.775 ms: 94.13% menos tiempo, 17.04 veces mas rapida.
+Los shared buffer hits de la raiz pasaron de 2289 a 190 en las ejecuciones ya en cache: 91.70% menos.
+La primera ejecucion indexada todavia leyo 3 paginas del indice desde disco.

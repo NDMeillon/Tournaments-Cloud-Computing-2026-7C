@@ -7,6 +7,7 @@ metadata:
 data:
   # Nombre exacto que lee Program.cs mediante GetConnectionString("DefaultConnection").
   ConnectionStrings__DefaultConnection: "Host=tournament-db.tournaments.svc.cluster.local;Port=5432;Database=tournament_db;Username=tournament_svc;Password=password"
-  # Necesario: appsettings.json contiene Urls=http://localhost:8080;
-  # dentro del Pod el servidor debe escuchar en todas las interfaces.
+  # appsettings.json fija Urls=http://localhost:8080 y esa clave gana
+  # sobre ASPNETCORE_URLS. El probe usa la IP del Pod, no localhost.
+  Urls: "http://0.0.0.0:8080"
   ASPNETCORE_URLS: "http://0.0.0.0:8080"

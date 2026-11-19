@@ -1,0 +1,42 @@
+﻿TIMESTAMP=2026-11-12 19:12:47 -08:00
+COMMAND= kubectl -n tournaments get pods,svc,deploy,statefulset,pvc,hpa 
+EXIT_CODE=1
+----- OUTPUT -----
+kubectl : E1112 19:12:47.741489   26144 memcache.go:265] "Unhandled Error" err="couldn't get current server API group 
+list: Get \"http://localhost:8080/api?timeout=32s\": dial tcp [::1]:8080: connectex: No connection could be made 
+because the target machine actively refused it."
+At line:24 char:52
++ ... rces.txt" { kubectl -n tournaments get pods,svc,deploy,statefulset,pv ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (E1112 19:12:47....ly refused it.":String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+E1112 19:12:47.742702   26144 memcache.go:265] "Unhandled Error" err="couldn't get current server API group list: Get 
+\"http://localhost:8080/api?timeout=32s\": dial tcp [::1]:8080: connectex: No connection could be made because the 
+target machine actively refused it."
+E1112 19:12:47.743774   26144 memcache.go:265] "Unhandled Error" err="couldn't get current server API group list: Get 
+\"http://localhost:8080/api?timeout=32s\": dial tcp [::1]:8080: connectex: No connection could be made because the 
+target machine actively refused it."
+E1112 19:12:47.744879   26144 memcache.go:265] "Unhandled Error" err="couldn't get current server API group list: Get 
+\"http://localhost:8080/api?timeout=32s\": dial tcp [::1]:8080: connectex: No connection could be made because the 
+target machine actively refused it."
+E1112 19:12:47.745420   26144 memcache.go:265] "Unhandled Error" err="couldn't get current server API group list: Get 
+\"http://localhost:8080/api?timeout=32s\": dial tcp [::1]:8080: connectex: No connection could be made because the 
+target machine actively refused it."
+E1112 19:12:47.746993   26144 memcache.go:265] "Unhandled Error" err="couldn't get current server API group list: Get 
+\"http://localhost:8080/api?timeout=32s\": dial tcp [::1]:8080: connectex: No connection could be made because the 
+target machine actively refused it."
+E1112 19:12:47.748049   26144 memcache.go:265] "Unhandled Error" err="couldn't get current server API group list: Get 
+\"http://localhost:8080/api?timeout=32s\": dial tcp [::1]:8080: connectex: No connection could be made because the 
+target machine actively refused it."
+E1112 19:12:47.749104   26144 memcache.go:265] "Unhandled Error" err="couldn't get current server API group list: Get 
+\"http://localhost:8080/api?timeout=32s\": dial tcp [::1]:8080: connectex: No connection could be made because the 
+target machine actively refused it."
+E1112 19:12:47.749635   26144 memcache.go:265] "Unhandled Error" err="couldn't get current server API group list: Get 
+\"http://localhost:8080/api?timeout=32s\": dial tcp [::1]:8080: connectex: No connection could be made because the 
+target machine actively refused it."
+E1112 19:12:47.751798   26144 memcache.go:265] "Unhandled Error" err="couldn't get current server API group list: Get 
+\"http://localhost:8080/api?timeout=32s\": dial tcp [::1]:8080: connectex: No connection could be made because the 
+target machine actively refused it."
+Unable to connect to the server: dial tcp [::1]:8080: connectex: No connection could be made because the target 
+machine actively refused it.

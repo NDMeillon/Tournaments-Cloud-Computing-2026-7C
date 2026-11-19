@@ -1,0 +1,6 @@
+﻿TIMESTAMP=2026-11-12 19:13:12 -08:00
+COMMAND=uname -a
+EXIT_CODE=1
+----- OUTPUT -----
+'uname' is not recognized as an internal or external command,
+operable program or batch file.

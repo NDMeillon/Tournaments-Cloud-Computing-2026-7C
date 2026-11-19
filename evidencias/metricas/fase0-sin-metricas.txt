@@ -1,0 +1,1 @@
+La comparación de índices está en fase2-tiempos.txt. La prueba de carga y las muestras del HPA están en fase3-carga.json y fase3-hpa-muestras.txt.

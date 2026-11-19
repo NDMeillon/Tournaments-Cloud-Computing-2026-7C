@@ -1,0 +1,42 @@
+﻿TIMESTAMP=2026-11-12T19:17:52-08:00
+===== podman ps kind-control-plane =====
+kind-control-plane | Up About a minute
+EXIT_PS=0
+===== kind get kubeconfig server =====
+    server: https://127.0.0.1:46573
+EXIT_SERVER=0
+===== attempt 1 kubectl get nodes =====
+NAME                 STATUS   ROLES           AGE   VERSION   INTERNAL-IP   EXTERNAL-IP   OS-IMAGE                         KERNEL-VERSION                      CONTAINER-RUNTIME
+kind-control-plane   Ready    control-plane   8d    v1.29.2   10.89.2.2     <none>        Debian GNU/Linux 12 (bookworm)   6.18.33.2-microsoft-standard-WSL2   containerd://1.7.13
+EXIT_NODES=0
+===== storageclass =====
+NAME                 PROVISIONER             RECLAIMPOLICY   VOLUMEBINDINGMODE      ALLOWVOLUMEEXPANSION   AGE
+standard (default)   rancher.io/local-path   Delete          WaitForFirstConsumer   false                  8d
+EXIT_STORAGECLASS=0
+===== namespace tournaments =====
+NAME                 STATUS   AGE
+default              Active   8d
+kube-node-lease      Active   8d
+kube-public          Active   8d
+kube-system          Active   8d
+local-path-storage   Active   8d
+EXIT_NS=0
+===== tournaments resources =====
+EXIT_RESOURCES=0
+===== images on node =====
+IMAGE                                           TAG                  IMAGE ID            SIZE
+docker.io/kindest/kindnetd                      v20240202-8f1494ea   4950bb10b3f87       27.8MB
+docker.io/kindest/local-path-helper             v20230510-486859a6   be300acfc8622       3.05MB
+docker.io/kindest/local-path-provisioner        v20240202-8f1494ea   0500518ebaa68       19.4MB
+registry.k8s.io/coredns/coredns                 v1.11.1              cbb01a7bd410d       18.2MB
+registry.k8s.io/etcd                            3.5.10-0             a0eed15eed449       56.6MB
+registry.k8s.io/kube-apiserver-amd64            v1.29.2              a2336270923ab       86.2MB
+registry.k8s.io/kube-apiserver                  v1.29.2              a2336270923ab       86.2MB
+registry.k8s.io/kube-controller-manager-amd64   v1.29.2              21704b3a9676f       80.3MB
+registry.k8s.io/kube-controller-manager         v1.29.2              21704b3a9676f       80.3MB
+registry.k8s.io/kube-proxy-amd64                v1.29.2              95d40da343e92       83.5MB
+registry.k8s.io/kube-proxy                      v1.29.2              95d40da343e92       83.5MB
+registry.k8s.io/kube-scheduler-amd64            v1.29.2              f60003f4b3479       60.6MB
+registry.k8s.io/kube-scheduler                  v1.29.2              f60003f4b3479       60.6MB
+registry.k8s.io/pause                           3.7                  221177c6082a8       311kB
+EXIT_IMAGES=0

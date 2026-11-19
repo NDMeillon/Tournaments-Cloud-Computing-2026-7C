@@ -1,0 +1,21 @@
+SETUP_OK
+ROWS 300000 187
+sin_indice	19.157	Seq Scan	shared_hit=2289
+sin_indice	12.923	Seq Scan	shared_hit=2289
+sin_indice	13.123	Seq Scan	shared_hit=2289
+sin_indice	13.421	Seq Scan	shared_hit=2289
+sin_indice	12.251	Seq Scan	shared_hit=2289
+sin_indice	12.471	Seq Scan	shared_hit=2289
+sin_indice	13.070	Seq Scan	shared_hit=2289
+INDEX_OK
+con_indice	0.754	Bitmap Heap Scan	shared_hit=187
+con_indice	0.660	Bitmap Heap Scan	shared_hit=190
+con_indice	0.753	Bitmap Heap Scan	shared_hit=190
+con_indice	1.368	Bitmap Heap Scan	shared_hit=190
+con_indice	0.875	Bitmap Heap Scan	shared_hit=190
+con_indice	0.808	Bitmap Heap Scan	shared_hit=190
+con_indice	0.740	Bitmap Heap Scan	shared_hit=190
+sin_indice|7|13.070
+con_indice|7|0.754
+MEASURE_DONE
+EXIT_MEASURE=0

@@ -1,0 +1,8 @@
+TIMESTAMP=2026-11-12T19:24:29-08:00
+===== kubectl version =====
+Client Version: v1.29.2
+Kustomize Version: v5.0.4-0.20230601165947-6ce0bf390ce3
+===== kubectl get nodes =====
+NAME                 STATUS   ROLES           AGE   VERSION   INTERNAL-IP   EXTERNAL-IP   OS-IMAGE                         KERNEL-VERSION                      CONTAINER-RUNTIME
+kind-control-plane   Ready    control-plane   8d    v1.29.2   10.89.2.2     <none>        Debian GNU/Linux 12 (bookworm)   6.18.33.2-microsoft-standard-WSL2   containerd://1.7.13
+EXIT_NODES=0

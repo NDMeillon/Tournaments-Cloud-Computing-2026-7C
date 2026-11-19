@@ -1,0 +1,32 @@
+﻿TIMESTAMP=2026-11-12T19:15:45-08:00
+===== podman ps -a kind nodes =====
+dev-control-plane | Exited (0) 292 years ago | docker.io/kindest/node@sha256:51a1434a5397193442f0be2a297b488b6c919ce8a3931be0ce822606ea5ca245
+qa-control-plane | Exited (0) 292 years ago | docker.io/kindest/node@sha256:51a1434a5397193442f0be2a297b488b6c919ce8a3931be0ce822606ea5ca245
+prd-control-plane | Exited (0) 292 years ago | docker.io/kindest/node@sha256:51a1434a5397193442f0be2a297b488b6c919ce8a3931be0ce822606ea5ca245
+kind-control-plane | Exited (0) 292 years ago | docker.io/kindest/node@sha256:51a1434a5397193442f0be2a297b488b6c919ce8a3931be0ce822606ea5ca245
+EXIT_PS=0
+===== kubeconfig contexts and servers =====
+- cluster:
+    server: https://127.0.0.1:38481
+- cluster:
+    server: https://127.0.0.1:37433
+- cluster:
+    server: https://127.0.0.1:36287
+- cluster:
+    server: https://127.0.0.1:46573
+    cluster: kind-dev
+    cluster: kind-qa
+    cluster: kind-prd
+    cluster: kind-kind
+current-context: kind-kind
+- name: kind-dev
+- name: kind-qa
+- name: kind-prd
+- name: kind-kind
+EXIT_GREP=0
+===== kind node inspect kind =====
+exited started=2026-11-04 18:11:17.841625275 -0800 PST finished=0001-01-01 00:00:00 +0000 UTC
+===== kind node inspect dev prd qa =====
+dev-control-plane exited started=2026-10-07 19:17:38.428012427 -0700 PDT finished=0001-01-01 00:00:00 +0000 UTC
+prd-control-plane exited started=2026-10-07 19:20:11.92460695 -0700 PDT finished=0001-01-01 00:00:00 +0000 UTC
+qa-control-plane exited started=2026-10-07 19:18:45.456845085 -0700 PDT finished=0001-01-01 00:00:00 +0000 UTC

@@ -1,0 +1,8 @@
+POST /api/datasources 200
+GET /api/datasources/uid/tournament-db/health 200
+DATASOURCE_HEALTH OK Database Connection OK
+POST /api/dashboards/db 200
+DASHBOARD_URL /d/respuesta-indice/tiempo-de-respuesta-de-la-consulta
+PUT /api/org/preferences 200
+CONFIGURE_DONE
+EXIT_CONFIGURE=0
