@@ -5,6 +5,7 @@ using Microsoft.EntityFrameworkCore;
 using Swashbuckle.AspNetCore;
 using TournamentServices.Api;
 using TournamentServices.Api.Delegates;
+using TournamentServices.Api.Metrics;
 using TournamentServices.Api.Routes;
 using TournamentServices.Infrastructure;
 
@@ -28,8 +29,11 @@ builder.Services.AddValidatorsFromAssemblyContaining<Program>();
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 builder.Services.AddDelegateLayer();
+builder.Services.AddSingleton<HttpMetrics>();
 
 var app = builder.Build();
+
+app.UseMiddleware<HttpMetricsMiddleware>();
 
 var runningUnderEfTools = Assembly.GetEntryAssembly()?.GetName().Name == "ef";
 if (string.IsNullOrWhiteSpace(sqliteConnection) && !runningUnderEfTools)
@@ -51,6 +55,8 @@ app.MapGet("/", (IWebHostEnvironment env) =>
     return Results.Content(File.ReadAllText(path), "text/html; charset=utf-8");
 });
 app.MapGet("/health", () => Results.Text("Services running"));
+app.MapGet("/metrics", (HttpMetrics metrics) =>
+    Results.Text(metrics.Render(), "text/plain; version=0.0.4; charset=utf-8"));
 app.MapTournamentRoutes();
 app.MapTeamRoutes();
 app.MapGroupRoutes();
