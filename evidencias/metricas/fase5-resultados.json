@@ -1,0 +1,31 @@
+{
+  "fecha": "2026-12-05",
+  "maquina": "macOS darwin arm64 + PostgreSQL@16 Homebrew",
+  "explain_selectivo": {
+    "filas": 300000,
+    "objetivo": 15000,
+    "predicado": "TournamentId=lab-sel-trn AND Round=0",
+    "baseline_mediana_ms": 21.156,
+    "optimizado_mediana_ms": 10.249,
+    "reduccion_pct": 51.6
+  },
+  "generate_496": {
+    "baseline_ms": [793.3, 815.4, 1207.5],
+    "optimizado_ms": [111.0, 73.7, 71.6],
+    "baseline_mediana_ms": 815.4,
+    "optimizado_mediana_ms": 73.7,
+    "speedup": 11.1,
+    "reduccion_pct": 91.0
+  },
+  "locust_setup_90s_3users": {
+    "baseline": {"reqs": 3429, "errors": 0, "rps": 39.41, "scenario_p50_ms": 48, "scenario_p95_ms": 64},
+    "optimizado": {"reqs": 3510, "errors": 0, "rps": 39.27, "scenario_p50_ms": 52, "scenario_p95_ms": 59}
+  },
+  "tests": {"dotnet_test": "106/106 passed", "tfm": "net10.0"},
+  "multi_replicas_fase3": {
+    "reqs": 54896,
+    "errors": 0,
+    "rps": 304.98,
+    "hpa": "1→2→3"
+  }
+}

@@ -1,5 +1,6 @@
 kind: Cluster
 apiVersion: kind.x-k8s.io/v1alpha4
+name: kind
 nodes:
 - role: control-plane
   extraPortMappings:
@@ -12,3 +13,6 @@ nodes:
   - containerPort: 9090
     hostPort: 9090
     protocol: TCP
+# Dos workers: el HPA puede repartir pods de la API en nodos distintos.
+- role: worker
+- role: worker

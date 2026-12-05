@@ -2,10 +2,10 @@ using System.Reflection;
 using System.Text.Json.Serialization;
 using FluentValidation;
 using Microsoft.EntityFrameworkCore;
-using Swashbuckle.AspNetCore;
 using TournamentServices.Api;
 using TournamentServices.Api.Delegates;
 using TournamentServices.Api.Metrics;
+using TournamentServices.Api.Options;
 using TournamentServices.Api.Routes;
 using TournamentServices.Infrastructure;
 
@@ -15,6 +15,9 @@ builder.Services.ConfigureHttpJsonOptions(options =>
 {
     options.SerializerOptions.Converters.Add(new JsonStringEnumConverter());
 });
+
+builder.Services.Configure<QueryOptimizationOptions>(
+    builder.Configuration.GetSection(QueryOptimizationOptions.SectionName));
 
 var sqliteConnection = builder.Configuration["SqliteConnection"];
 builder.Services.AddDbContext<TournamentDbContext>(options =>

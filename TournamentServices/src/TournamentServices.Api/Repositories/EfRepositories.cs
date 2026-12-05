@@ -229,6 +229,25 @@ public class EfMatchRepository(TournamentDbContext db) : IMatchRepository
         return rows.Select(EntityMap.ToDto).ToList();
     }
 
+    public async Task<List<MatchDto>> GetByTournamentRoundAsync(string tournamentId, int round, CancellationToken ct = default)
+    {
+        var rows = await Detailed
+            .Where(m => m.TournamentId == tournamentId && m.Round == round)
+            .ToListAsync(ct);
+        return rows.Select(EntityMap.ToDto).ToList();
+    }
+
+    public async Task<List<MatchDto>> GetByTournamentRoundGreaterThanAsync(
+        string tournamentId,
+        int minRound,
+        CancellationToken ct = default)
+    {
+        var rows = await Detailed
+            .Where(m => m.TournamentId == tournamentId && m.Round > minRound)
+            .ToListAsync(ct);
+        return rows.Select(EntityMap.ToDto).ToList();
+    }
+
     public async Task<MatchDto?> GetByIdAsync(string matchId, CancellationToken ct = default)
     {
         var row = await Detailed.FirstOrDefaultAsync(m => m.Id == matchId, ct);
@@ -243,6 +262,22 @@ public class EfMatchRepository(TournamentDbContext db) : IMatchRepository
         await db.Entry(entity).Reference(m => m.HomeTeam).LoadAsync(ct);
         await db.Entry(entity).Reference(m => m.VisitorTeam).LoadAsync(ct);
         return EntityMap.ToDto(entity);
+    }
+
+    public async Task<List<MatchDto>> AddRangeAsync(IReadOnlyList<MatchDto> matches, CancellationToken ct = default)
+    {
+        if (matches.Count == 0)
+            return [];
+
+        var entities = matches.Select(EntityMap.ToEntity).ToList();
+        db.Matches.AddRange(entities);
+        await db.SaveChangesAsync(ct);
+
+        // Recarga con equipos en una sola consulta para no N+1 tras el bulk insert.
+        var ids = entities.Select(e => e.Id).ToHashSet();
+        var rows = await Detailed.Where(m => ids.Contains(m.Id)).ToListAsync(ct);
+        var byId = rows.ToDictionary(m => m.Id);
+        return entities.Select(e => EntityMap.ToDto(byId[e.Id])).ToList();
     }
 
     public async Task<MatchDto?> ReplaceAsync(MatchDto match, CancellationToken ct = default)

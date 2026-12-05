@@ -11,3 +11,5 @@ data:
   # sobre ASPNETCORE_URLS. El probe usa la IP del Pod, no localhost.
   Urls: "http://0.0.0.0:8080"
   ASPNETCORE_URLS: "http://0.0.0.0:8080"
+  # true = filtro Round en SQL + AddRange. false = baseline (filtro en memoria, un INSERT por fila).
+  QueryOptimization__Enabled: "true"

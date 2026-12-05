@@ -35,8 +35,14 @@ public interface IGroupRepository
 public interface IMatchRepository
 {
     Task<List<MatchDto>> GetByTournamentAsync(string tournamentId, CancellationToken ct = default);
+    /// <summary>Partidos de una ronda exacta (p. ej. fase de grupos = 0).</summary>
+    Task<List<MatchDto>> GetByTournamentRoundAsync(string tournamentId, int round, CancellationToken ct = default);
+    /// <summary>Partidos con Round &gt; minRound (p. ej. eliminatoria: minRound = 0).</summary>
+    Task<List<MatchDto>> GetByTournamentRoundGreaterThanAsync(string tournamentId, int minRound, CancellationToken ct = default);
     Task<MatchDto?> GetByIdAsync(string matchId, CancellationToken ct = default);
     Task<MatchDto> AddAsync(MatchDto match, CancellationToken ct = default);
+    /// <summary>Inserta muchos partidos en un solo SaveChanges (modo optimizado).</summary>
+    Task<List<MatchDto>> AddRangeAsync(IReadOnlyList<MatchDto> matches, CancellationToken ct = default);
     Task<MatchDto?> ReplaceAsync(MatchDto match, CancellationToken ct = default);
     Task<bool> RemoveAsync(string matchId, CancellationToken ct = default);
     Task<int> RemoveByTournamentAsync(string tournamentId, CancellationToken ct = default);

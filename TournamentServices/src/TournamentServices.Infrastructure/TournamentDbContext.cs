@@ -91,6 +91,10 @@ public class TournamentDbContext(DbContextOptions<TournamentDbContext> options) 
                 .WithMany()
                 .HasForeignKey(m => m.VisitorTeamId)
                 .OnDelete(DeleteBehavior.Restrict);
+            // Sustituye el índice solo de TournamentId: cubre listados por torneo
+            // y filtros Round = 0 / Round > 0 usados en grupos y eliminatoria.
+            entity.HasIndex(m => new { m.TournamentId, m.Round })
+                .HasDatabaseName("IX_matches_TournamentId_Round");
         });
     }
 }

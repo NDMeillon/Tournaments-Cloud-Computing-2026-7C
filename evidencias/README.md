@@ -9,9 +9,27 @@ No hay contraseñas, tokens ni kubeconfigs en esta carpeta.
 | Carpeta | Contenido |
 | :--- | :--- |
 | `logs/` | Salidas de las fases 0 a 4 |
-| `imagenes/` | `fase3-ui-health.png` y `fase3-swagger.png` |
-| `metricas/` | Tiempos del índice y la prueba de carga |
-| `sql/` | Consulta de laboratorio, antes y después del índice |
+| `imagenes/` | Fase 3 + **Fase 5** (barras, UI, Swagger, Locust, Prometheus/Grafana) |
+| `metricas/` | Fase 2/3 + **Fase 5** (EXPLAIN, generate, Locust, `fase5-resultados.json`) |
+| `sql/` | Laboratorio fase 2 + bench real `matches` fase 5 |
+
+## Fase 5 (baseline vs optimizado — 5 Dic 2026)
+
+| Evidencia | Qué demuestra |
+| :--- | :--- |
+| `sql/fase5-05-matches-selective.sql` / `fase5-06-consulta-selective.sql` | 300k filas, Round selectivo (5 %) |
+| `sql/fase5-03-drop-index.sql` / `fase5-04-create-index.sql` | Alternar índice compuesto |
+| `metricas/fase5-explain-*-selective.txt` | EXPLAIN ×7: mediana **21.16 → 10.25 ms (−51.6 %)** |
+| `metricas/fase5-generate-*.txt` | Generate 496 partidos: mediana **815 → 74 ms (−91 %, 11.1×)** |
+| `metricas/fase5-locust-*.csv` / `.html` | Locust setup 90 s, 0 errores |
+| `metricas/fase5-resultados.json` | Resumen numérico para el reporte |
+| `imagenes/fase5-explain-selective-barras.png` | Barras EXPLAIN |
+| `imagenes/fase5-generate-barras.png` / `fase5-reduccion.png` | Barras generate + callout 91 % |
+| `imagenes/fase5-ui-health.png` / `fase5-swagger.png` | UI y Swagger vivos |
+| `imagenes/fase5-locust-*.png` | Reportes Locust |
+| `imagenes/fase5-grafana-dashboard.png` / `fase5-prometheus-rate.png` | Monitoreo `/metrics` vía Prometheus |
+
+Multi-réplica: ver fase 3 (`fase3-carga.json`, HPA 1→3). `kind.yml` multi-nodo listo; Podman inestable en esta Mac impidió re-correr kind hoy.
 
 ## Fase 3 y capturas
 

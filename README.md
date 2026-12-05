@@ -1,10 +1,10 @@
 # Tournament Services
 
-Simulación del Mundial: grupos, todos contra todos con marcador inicial 0-0, tabla y eliminatoria hasta un campeón. La API es ASP.NET Core (.NET 9), EF Core y PostgreSQL 16. El esquema lo crean las migraciones de EF al arrancar. Los manifiestos que se aplican son los de `kindKitStarter/kubernetes/`.
+Simulación del Mundial: grupos, todos contra todos con marcador inicial 0-0, tabla y eliminatoria hasta un campeón. La API es ASP.NET Core (.NET 10), EF Core y PostgreSQL 16. El esquema lo crean las migraciones de EF al arrancar. Los manifiestos que se aplican son los de `kindKitStarter/kubernetes/`.
 
 ## Correr en local
 
-Hace falta .NET SDK 9 y Docker. Desde la raíz del repositorio:
+Hace falta .NET SDK 10 y Docker. Desde la raíz del repositorio:
 
 ```bash
 docker compose up -d db
@@ -32,7 +32,7 @@ kubectl get nodes
 
 ### Imagen
 
-El `Containerfile` publica la API con el SDK 10 y la corre sobre el runtime de ASP.NET 9. La política de la imagen es `Never`: kind solo usa la copia que se carga en el nodo.
+El `Containerfile` publica y corre la API con .NET 10. La política de la imagen es `Never`: kind solo usa la copia que se carga en el nodo.
 
 ```bash
 podman build -f kindKitStarter/Containerfile \
@@ -127,9 +127,18 @@ dotnet test
 
 Los tests de la API usan SQLite en un archivo temporal. El hook `scripts/pre-commit` corre `dotnet test` en cada commit. Si la API está en marcha, el build puede fallar porque el proceso tiene abiertos los DLL de `bin`. Hay que detenerla antes de commitear. En GitHub, `.github/workflows/tests.yml` vuelve a correr los tests en cada push.
 
+## Baseline vs optimizado (reporte final)
+
+El desglose para el reporte está en [`DESGLOSE_PROYECTO_FINAL.md`](DESGLOSE_PROYECTO_FINAL.md). Resumen:
+
+- Índice compuesto `IX_matches_TournamentId_Round` (migración EF).
+- `QueryOptimization:Enabled` (default `true`): filtro `Round` en SQL + `AddRange`; `false` = baseline.
+- `kind.yml`: 1 control-plane + 2 workers; HPA hasta 4 réplicas.
+- Scripts: `scripts/compare-baseline-optimized.sh`, `scripts/kind-multinode-load.sh`.
+
 ## Jenkins
 
-El `Jenkinsfile` levanta la base con Docker Compose, compila, aplica `dotnet ef database update` contra `localhost:5432`, corre los tests y baja Compose. El agente necesita Docker, el SDK de .NET 9 y el puerto 5432 libre.
+El `Jenkinsfile` levanta la base con Docker Compose, compila, aplica `dotnet ef database update` contra `localhost:5432`, corre los tests y baja Compose. El agente necesita Docker, el SDK de .NET 10 y el puerto 5432 libre.
 
 ## Contrato
 

@@ -1,0 +1,112 @@
+--- run 1 ---
+                                                                    QUERY PLAN                                                                    
+--------------------------------------------------------------------------------------------------------------------------------------------------
+ Bitmap Heap Scan on matches  (cost=524.07..9634.35 rows=37819 width=217) (actual time=2.494..22.683 rows=15000 loops=1)
+   Recheck Cond: ((("TournamentId")::text = 'lab-sel-trn'::text) AND ("Round" = 0))
+   Heap Blocks: exact=4000
+   Buffers: shared read=4016
+   ->  Bitmap Index Scan on "IX_matches_TournamentId_Round"  (cost=0.00..514.62 rows=37819 width=0) (actual time=1.490..1.490 rows=15000 loops=1)
+         Index Cond: ((("TournamentId")::text = 'lab-sel-trn'::text) AND ("Round" = 0))
+         Buffers: shared read=16
+ Planning:
+   Buffers: shared hit=113 read=27 dirtied=2
+ Planning Time: 1.623 ms
+ Execution Time: 23.277 ms
+(11 rows)
+
+--- run 2 ---
+                                                                    QUERY PLAN                                                                    
+--------------------------------------------------------------------------------------------------------------------------------------------------
+ Bitmap Heap Scan on matches  (cost=524.07..9634.35 rows=37819 width=217) (actual time=1.386..9.779 rows=15000 loops=1)
+   Recheck Cond: ((("TournamentId")::text = 'lab-sel-trn'::text) AND ("Round" = 0))
+   Heap Blocks: exact=4000
+   Buffers: shared hit=4016
+   ->  Bitmap Index Scan on "IX_matches_TournamentId_Round"  (cost=0.00..514.62 rows=37819 width=0) (actual time=0.839..0.839 rows=15000 loops=1)
+         Index Cond: ((("TournamentId")::text = 'lab-sel-trn'::text) AND ("Round" = 0))
+         Buffers: shared hit=16
+ Planning:
+   Buffers: shared hit=149
+ Planning Time: 0.622 ms
+ Execution Time: 10.249 ms
+(11 rows)
+
+--- run 3 ---
+                                                                    QUERY PLAN                                                                    
+--------------------------------------------------------------------------------------------------------------------------------------------------
+ Bitmap Heap Scan on matches  (cost=524.07..9634.35 rows=37819 width=217) (actual time=1.379..11.355 rows=15000 loops=1)
+   Recheck Cond: ((("TournamentId")::text = 'lab-sel-trn'::text) AND ("Round" = 0))
+   Heap Blocks: exact=4000
+   Buffers: shared hit=4016
+   ->  Bitmap Index Scan on "IX_matches_TournamentId_Round"  (cost=0.00..514.62 rows=37819 width=0) (actual time=0.846..0.846 rows=15000 loops=1)
+         Index Cond: ((("TournamentId")::text = 'lab-sel-trn'::text) AND ("Round" = 0))
+         Buffers: shared hit=16
+ Planning:
+   Buffers: shared hit=149
+ Planning Time: 0.640 ms
+ Execution Time: 11.855 ms
+(11 rows)
+
+--- run 4 ---
+                                                                    QUERY PLAN                                                                    
+--------------------------------------------------------------------------------------------------------------------------------------------------
+ Bitmap Heap Scan on matches  (cost=524.07..9634.35 rows=37819 width=217) (actual time=1.190..11.012 rows=15000 loops=1)
+   Recheck Cond: ((("TournamentId")::text = 'lab-sel-trn'::text) AND ("Round" = 0))
+   Heap Blocks: exact=4000
+   Buffers: shared hit=4016
+   ->  Bitmap Index Scan on "IX_matches_TournamentId_Round"  (cost=0.00..514.62 rows=37819 width=0) (actual time=0.764..0.764 rows=15000 loops=1)
+         Index Cond: ((("TournamentId")::text = 'lab-sel-trn'::text) AND ("Round" = 0))
+         Buffers: shared hit=16
+ Planning:
+   Buffers: shared hit=149
+ Planning Time: 0.577 ms
+ Execution Time: 11.446 ms
+(11 rows)
+
+--- run 5 ---
+                                                                    QUERY PLAN                                                                    
+--------------------------------------------------------------------------------------------------------------------------------------------------
+ Bitmap Heap Scan on matches  (cost=524.07..9634.35 rows=37819 width=217) (actual time=1.018..9.187 rows=15000 loops=1)
+   Recheck Cond: ((("TournamentId")::text = 'lab-sel-trn'::text) AND ("Round" = 0))
+   Heap Blocks: exact=4000
+   Buffers: shared hit=4016
+   ->  Bitmap Index Scan on "IX_matches_TournamentId_Round"  (cost=0.00..514.62 rows=37819 width=0) (actual time=0.616..0.617 rows=15000 loops=1)
+         Index Cond: ((("TournamentId")::text = 'lab-sel-trn'::text) AND ("Round" = 0))
+         Buffers: shared hit=16
+ Planning:
+   Buffers: shared hit=149
+ Planning Time: 0.444 ms
+ Execution Time: 9.657 ms
+(11 rows)
+
+--- run 6 ---
+                                                                    QUERY PLAN                                                                    
+--------------------------------------------------------------------------------------------------------------------------------------------------
+ Bitmap Heap Scan on matches  (cost=524.07..9634.35 rows=37819 width=217) (actual time=1.165..8.497 rows=15000 loops=1)
+   Recheck Cond: ((("TournamentId")::text = 'lab-sel-trn'::text) AND ("Round" = 0))
+   Heap Blocks: exact=4000
+   Buffers: shared hit=4016
+   ->  Bitmap Index Scan on "IX_matches_TournamentId_Round"  (cost=0.00..514.62 rows=37819 width=0) (actual time=0.731..0.731 rows=15000 loops=1)
+         Index Cond: ((("TournamentId")::text = 'lab-sel-trn'::text) AND ("Round" = 0))
+         Buffers: shared hit=16
+ Planning:
+   Buffers: shared hit=149
+ Planning Time: 0.544 ms
+ Execution Time: 8.897 ms
+(11 rows)
+
+--- run 7 ---
+                                                                    QUERY PLAN                                                                    
+--------------------------------------------------------------------------------------------------------------------------------------------------
+ Bitmap Heap Scan on matches  (cost=524.07..9634.35 rows=37819 width=217) (actual time=0.981..7.570 rows=15000 loops=1)
+   Recheck Cond: ((("TournamentId")::text = 'lab-sel-trn'::text) AND ("Round" = 0))
+   Heap Blocks: exact=4000
+   Buffers: shared hit=4016
+   ->  Bitmap Index Scan on "IX_matches_TournamentId_Round"  (cost=0.00..514.62 rows=37819 width=0) (actual time=0.570..0.570 rows=15000 loops=1)
+         Index Cond: ((("TournamentId")::text = 'lab-sel-trn'::text) AND ("Round" = 0))
+         Buffers: shared hit=16
+ Planning:
+   Buffers: shared hit=149
+ Planning Time: 0.367 ms
+ Execution Time: 8.071 ms
+(11 rows)
+

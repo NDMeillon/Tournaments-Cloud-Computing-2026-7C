@@ -10,7 +10,8 @@ spec:
     kind: Deployment
     name: tournaments-api
   minReplicas: 1
-  maxReplicas: 3
+  # Hasta 4 réplicas para ocupar los 2 workers (+ margen en control-plane si hace falta).
+  maxReplicas: 4
   metrics:
     - type: Resource
       resource:

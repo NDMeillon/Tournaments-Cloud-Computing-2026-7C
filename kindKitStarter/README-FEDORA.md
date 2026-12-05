@@ -53,7 +53,7 @@ docker build -f Containerfile -t localhost/tournaments-api:dev .
 kind load docker-image localhost/tournaments-api:dev --name kind
 ```
 
-La imagen compilada contiene el SDK sólo en la fase de construcción. La API sigue necesitando el runtime .NET 9 por ahora. Más adelante hay que migrar a .NET 10.
+La imagen usa SDK y runtime .NET 10 (`aspnet:10.0`).
 
 ## 5. Desplegar la API
 

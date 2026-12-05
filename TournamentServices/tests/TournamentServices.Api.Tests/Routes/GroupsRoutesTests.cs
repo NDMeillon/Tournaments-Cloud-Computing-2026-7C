@@ -22,6 +22,19 @@ public class GroupRoutesTests : IClassFixture<TournamentApiFactory>, IAsyncLifet
     private const string InvalidId = "tour_2026!";
 
     [Fact]
+    public async Task GetGroups_WhenEmpty_ReturnsEmptyArray()
+    {
+        var tournament = await CreateTournamentAsync();
+
+        var response = await _client.GetAsync($"/tournaments/{tournament.Id}/groups");
+
+        Assert.Equal(HttpStatusCode.OK, response.StatusCode);
+        var groups = await response.Content.ReadFromJsonAsync<List<GroupDto>>();
+        Assert.NotNull(groups);
+        Assert.Empty(groups!);
+    }
+
+    [Fact]
     public async Task GetGroups_WhenTournamentHasGroups_ReturnsOk()
     {
         var tournament = await CreateTournamentAsync();
@@ -228,6 +241,27 @@ public class GroupRoutesTests : IClassFixture<TournamentApiFactory>, IAsyncLifet
 
         var get = await _client.GetAsync($"/tournaments/{tournament.Id}/groups/{group.Id}");
         Assert.Equal(HttpStatusCode.NotFound, get.StatusCode);
+    }
+
+    [Fact]
+    public async Task DeleteGroup_UnassignsTeams_TeamStillExists()
+    {
+        var tournament = await CreateTournamentAsync();
+        var group = await CreateGroupAsync(tournament.Id, "Grupo A");
+        var team = await CreateTeamAsync("Tigres");
+        var assign = await _client.PatchAsJsonAsync(
+            $"/tournaments/{tournament.Id}/groups/{group.Id}/teams",
+            new AssignTeamsDto([team.Id]));
+        Assert.Equal(HttpStatusCode.NoContent, assign.StatusCode);
+
+        var response = await _client.DeleteAsync($"/tournaments/{tournament.Id}/groups/{group.Id}");
+        Assert.Equal(HttpStatusCode.NoContent, response.StatusCode);
+
+        var teamResponse = await _client.GetAsync($"/teams/{team.Id}");
+        Assert.Equal(HttpStatusCode.OK, teamResponse.StatusCode);
+        var groups = await _client.GetFromJsonAsync<List<GroupDto>>($"/tournaments/{tournament.Id}/groups");
+        Assert.NotNull(groups);
+        Assert.Empty(groups!);
     }
 
     [Theory]

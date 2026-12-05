@@ -1,0 +1,778 @@
+[2026-12-05 13:52:52,610] Alejandros-MacBook-Air/INFO/locust.main: Starting Locust 2.37.9
+[2026-12-05 13:52:52,623] Alejandros-MacBook-Air/INFO/locust.main: Run time limit set to 90 seconds
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                         0     0(0.00%) |      0       0       0      0 |    0.00        0.00
+
+[2026-12-05 13:52:52,624] Alejandros-MacBook-Air/INFO/locust.runners: Ramping to 3 users at a rate of 1.00 per second
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      GET /health                                                                        2     0(0.00%) |      3       0       6      1 |    0.00        0.00
+GET      GET /metrics                                                                       2     0(0.00%) |      0       0       1      0 |    0.00        0.00
+GET      GET /teams                                                                         2     0(0.00%) |      3       1       5      1 |    0.00        0.00
+GET      GET /teams/{teamId}                                                               16     0(0.00%) |      2       0      22      1 |    0.00        0.00
+GET      GET /tournaments                                                                   2     0(0.00%) |      4       0       8      1 |    0.00        0.00
+GET      GET /tournaments/{tournamentId}/groups                                             2     0(0.00%) |      1       1       1      1 |    0.00        0.00
+GET      GET /tournaments/{tournamentId}/groups/{groupId}                                   4     0(0.00%) |      2       0       7      1 |    0.00        0.00
+PATCH    PATCH /tournaments/{tournamentId}/groups/{groupId}/teams                           2     0(0.00%) |     28       6      50      6 |    0.00        0.00
+POST     POST /teams                                                                       16     0(0.00%) |     12       1     174      1 |    0.00        0.00
+POST     POST /tournaments                                                                  2     0(0.00%) |     10       1      19      2 |    0.00        0.00
+POST     POST /tournaments/{tournamentId}/groups                                            2     0(0.00%) |     14       2      27      2 |    0.00        0.00
+SCENARIO  Tournament lifecycle                                                               2     0(0.00%) |    192      34     351     34 |    0.00        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                        54     0(0.00%) |     14       0     351      1 |    0.00        0.00
+
+[2026-12-05 13:52:54,636] Alejandros-MacBook-Air/INFO/locust.runners: All users spawned: {"TournamentUser": 3} (3 total users)
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      GET /health                                                                        7     0(0.00%) |      1       0       6      1 |    1.00        0.00
+GET      GET /metrics                                                                       7     0(0.00%) |      0       0       1      0 |    1.00        0.00
+GET      GET /teams                                                                         7     0(0.00%) |      1       1       5      1 |    1.00        0.00
+GET      GET /teams/{teamId}                                                               56     0(0.00%) |      1       0      22      1 |    8.00        0.00
+GET      GET /tournaments                                                                   7     0(0.00%) |      1       0       8      1 |    1.00        0.00
+GET      GET /tournaments/{tournamentId}/groups                                             7     0(0.00%) |      1       0       1      1 |    1.00        0.00
+GET      GET /tournaments/{tournamentId}/groups/{groupId}                                  14     0(0.00%) |      1       0       7      1 |    2.00        0.00
+PATCH    PATCH /tournaments/{tournamentId}/groups/{groupId}/teams                           7     0(0.00%) |     12       4      50      6 |    1.00        0.00
+POST     POST /teams                                                                       56     0(0.00%) |      4       0     174      1 |    8.00        0.00
+POST     POST /tournaments                                                                  7     0(0.00%) |      4       1      19      1 |    1.00        0.00
+POST     POST /tournaments/{tournamentId}/groups                                            7     0(0.00%) |      5       1      27      2 |    1.00        0.00
+SCENARIO  Tournament lifecycle                                                               7     0(0.00%) |     79      24     351     32 |    1.00        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                       189     0(0.00%) |      5       0     351      1 |   27.00        0.00
+
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      GET /health                                                                        9     0(0.00%) |      2       0       6      1 |    1.25        0.00
+GET      GET /metrics                                                                       9     0(0.00%) |      0       0       1      0 |    1.25        0.00
+GET      GET /teams                                                                         9     0(0.00%) |      2       1       5      1 |    1.25        0.00
+GET      GET /teams/{teamId}                                                               72     0(0.00%) |      1       0      22      1 |   10.00        0.00
+GET      GET /tournaments                                                                   9     0(0.00%) |      1       0       8      1 |    1.25        0.00
+GET      GET /tournaments/{tournamentId}/groups                                             9     0(0.00%) |      1       0       1      1 |    1.25        0.00
+GET      GET /tournaments/{tournamentId}/groups/{groupId}                                  18     0(0.00%) |      1       0       7      1 |    2.50        0.00
+PATCH    PATCH /tournaments/{tournamentId}/groups/{groupId}/teams                           9     0(0.00%) |     11       4      50      7 |    1.25        0.00
+POST     POST /teams                                                                       72     0(0.00%) |      4       0     174      1 |   10.00        0.00
+POST     POST /tournaments                                                                  9     0(0.00%) |      3       1      19      2 |    1.25        0.00
+POST     POST /tournaments/{tournamentId}/groups                                            9     0(0.00%) |      4       1      27      2 |    1.25        0.00
+SCENARIO  Tournament lifecycle                                                               9     0(0.00%) |     72      24     351     34 |    1.25        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                       243     0(0.00%) |      5       0     351      1 |   33.75        0.00
+
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      GET /health                                                                       12     0(0.00%) |      2       0       6      2 |    1.33        0.00
+GET      GET /metrics                                                                      12     0(0.00%) |      0       0       1      1 |    1.33        0.00
+GET      GET /teams                                                                        12     0(0.00%) |      2       1       5      2 |    1.33        0.00
+GET      GET /teams/{teamId}                                                               96     0(0.00%) |      1       0      22      1 |   10.67        0.00
+GET      GET /tournaments                                                                  12     0(0.00%) |      1       0       8      1 |    1.33        0.00
+GET      GET /tournaments/{tournamentId}/groups                                            12     0(0.00%) |      1       0       1      1 |    1.33        0.00
+GET      GET /tournaments/{tournamentId}/groups/{groupId}                                  24     0(0.00%) |      1       0       7      1 |    2.67        0.00
+PATCH    PATCH /tournaments/{tournamentId}/groups/{groupId}/teams                          12     0(0.00%) |     10       4      50      7 |    1.33        0.00
+POST     POST /teams                                                                       96     0(0.00%) |      3       0     174      1 |   10.67        0.00
+POST     POST /tournaments                                                                 12     0(0.00%) |      3       1      19      1 |    1.33        0.00
+POST     POST /tournaments/{tournamentId}/groups                                           12     0(0.00%) |      4       1      27      2 |    1.33        0.00
+SCENARIO  Tournament lifecycle                                                              12     0(0.00%) |     65      24     351     43 |    1.33        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                       324     0(0.00%) |      4       0     351      1 |   36.00        0.00
+
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      GET /health                                                                       15     0(0.00%) |      2       0       6      2 |    1.38        0.00
+GET      GET /metrics                                                                      15     0(0.00%) |      0       0       1      1 |    1.38        0.00
+GET      GET /teams                                                                        15     0(0.00%) |      2       1       5      2 |    1.38        0.00
+GET      GET /teams/{teamId}                                                              120     0(0.00%) |      1       0      22      1 |   11.00        0.00
+GET      GET /tournaments                                                                  15     0(0.00%) |      1       0       8      1 |    1.38        0.00
+GET      GET /tournaments/{tournamentId}/groups                                            15     0(0.00%) |      1       0       1      1 |    1.38        0.00
+GET      GET /tournaments/{tournamentId}/groups/{groupId}                                  30     0(0.00%) |      1       0       7      1 |    2.75        0.00
+PATCH    PATCH /tournaments/{tournamentId}/groups/{groupId}/teams                          15     0(0.00%) |      9       4      50      7 |    1.38        0.00
+POST     POST /teams                                                                      120     0(0.00%) |      3       0     174      1 |   11.00        0.00
+POST     POST /tournaments                                                                 15     0(0.00%) |      2       1      19      1 |    1.38        0.00
+POST     POST /tournaments/{tournamentId}/groups                                           15     0(0.00%) |      3       1      27      2 |    1.38        0.00
+SCENARIO  Tournament lifecycle                                                              15     0(0.00%) |     61      24     351     44 |    1.38        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                       405     0(0.00%) |      4       0     351      1 |   37.12        0.00
+
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      GET /health                                                                       18     0(0.00%) |      2       0       6      2 |    1.40        0.00
+GET      GET /metrics                                                                      18     0(0.00%) |      0       0       1      1 |    1.40        0.00
+GET      GET /teams                                                                        18     0(0.00%) |      2       1       5      3 |    1.40        0.00
+GET      GET /teams/{teamId}                                                              144     0(0.00%) |      1       0      22      1 |   11.20        0.00
+GET      GET /tournaments                                                                  18     0(0.00%) |      1       0       8      1 |    1.40        0.00
+GET      GET /tournaments/{tournamentId}/groups                                            18     0(0.00%) |      1       0       1      1 |    1.40        0.00
+GET      GET /tournaments/{tournamentId}/groups/{groupId}                                  36     0(0.00%) |      1       0       7      1 |    2.80        0.00
+PATCH    PATCH /tournaments/{tournamentId}/groups/{groupId}/teams                          18     0(0.00%) |      8       4      50      7 |    1.40        0.00
+POST     POST /teams                                                                      144     0(0.00%) |      2       0     174      1 |   11.20        0.00
+POST     POST /tournaments                                                                 18     0(0.00%) |      2       1      19      1 |    1.40        0.00
+POST     POST /tournaments/{tournamentId}/groups                                           18     0(0.00%) |      3       1      27      2 |    1.40        0.00
+SCENARIO  Tournament lifecycle                                                              18     0(0.00%) |     57      24     351     44 |    1.40        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                       486     0(0.00%) |      4       0     351      1 |   37.80        0.00
+
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      GET /health                                                                       20     0(0.00%) |      2       0       6      2 |    1.50        0.00
+GET      GET /metrics                                                                      20     0(0.00%) |      0       0       1      1 |    1.50        0.00
+GET      GET /teams                                                                        20     0(0.00%) |      2       1       5      3 |    1.50        0.00
+GET      GET /teams/{teamId}                                                              160     0(0.00%) |      1       0      22      1 |   12.00        0.00
+GET      GET /tournaments                                                                  20     0(0.00%) |      1       0       8      1 |    1.50        0.00
+GET      GET /tournaments/{tournamentId}/groups                                            20     0(0.00%) |      1       0       1      1 |    1.50        0.00
+GET      GET /tournaments/{tournamentId}/groups/{groupId}                                  40     0(0.00%) |      1       0       7      1 |    3.00        0.00
+PATCH    PATCH /tournaments/{tournamentId}/groups/{groupId}/teams                          20     0(0.00%) |      8       4      50      7 |    1.50        0.00
+POST     POST /teams                                                                      160     0(0.00%) |      2       0     174      1 |   12.00        0.00
+POST     POST /tournaments                                                                 20     0(0.00%) |      2       1      19      2 |    1.50        0.00
+POST     POST /tournaments/{tournamentId}/groups                                           20     0(0.00%) |      3       1      27      2 |    1.50        0.00
+SCENARIO  Tournament lifecycle                                                              20     0(0.00%) |     56      24     351     44 |    1.50        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                       540     0(0.00%) |      4       0     351      1 |   40.50        0.00
+
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      GET /health                                                                       23     0(0.00%) |      2       0       6      2 |    1.40        0.00
+GET      GET /metrics                                                                      23     0(0.00%) |      0       0       1      1 |    1.40        0.00
+GET      GET /teams                                                                        23     0(0.00%) |      2       1       5      3 |    1.40        0.00
+GET      GET /teams/{teamId}                                                              184     0(0.00%) |      1       0      22      1 |   11.20        0.00
+GET      GET /tournaments                                                                  23     0(0.00%) |      1       0       8      1 |    1.40        0.00
+GET      GET /tournaments/{tournamentId}/groups                                            23     0(0.00%) |      1       0       1      1 |    1.40        0.00
+GET      GET /tournaments/{tournamentId}/groups/{groupId}                                  46     0(0.00%) |      1       0       7      1 |    2.80        0.00
+PATCH    PATCH /tournaments/{tournamentId}/groups/{groupId}/teams                          23     0(0.00%) |      8       4      50      7 |    1.40        0.00
+POST     POST /teams                                                                      184     0(0.00%) |      2       0     174      2 |   11.20        0.00
+POST     POST /tournaments                                                                 23     0(0.00%) |      2       1      19      2 |    1.40        0.00
+POST     POST /tournaments/{tournamentId}/groups                                           23     0(0.00%) |      3       1      27      2 |    1.40        0.00
+SCENARIO  Tournament lifecycle                                                              23     0(0.00%) |     55      24     351     45 |    1.40        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                       621     0(0.00%) |      4       0     351      1 |   37.80        0.00
+
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      GET /health                                                                       26     0(0.00%) |      2       0       6      2 |    1.50        0.00
+GET      GET /metrics                                                                      26     0(0.00%) |      0       0       1      1 |    1.50        0.00
+GET      GET /teams                                                                        26     0(0.00%) |      2       1       5      3 |    1.50        0.00
+GET      GET /teams/{teamId}                                                              208     0(0.00%) |      1       0      22      1 |   12.00        0.00
+GET      GET /tournaments                                                                  26     0(0.00%) |      1       0       8      1 |    1.50        0.00
+GET      GET /tournaments/{tournamentId}/groups                                            26     0(0.00%) |      1       0       1      1 |    1.50        0.00
+GET      GET /tournaments/{tournamentId}/groups/{groupId}                                  52     0(0.00%) |      1       0       7      1 |    3.00        0.00
+PATCH    PATCH /tournaments/{tournamentId}/groups/{groupId}/teams                          26     0(0.00%) |      8       4      50      7 |    1.50        0.00
+POST     POST /teams                                                                      208     0(0.00%) |      2       0     174      2 |   12.00        0.00
+POST     POST /tournaments                                                                 26     0(0.00%) |      2       1      19      2 |    1.50        0.00
+POST     POST /tournaments/{tournamentId}/groups                                           26     0(0.00%) |      3       1      27      2 |    1.50        0.00
+SCENARIO  Tournament lifecycle                                                              26     0(0.00%) |     54      24     351     45 |    1.50        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                       702     0(0.00%) |      4       0     351      1 |   40.50        0.00
+
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      GET /health                                                                       30     0(0.00%) |      2       0       6      2 |    1.40        0.00
+GET      GET /metrics                                                                      30     0(0.00%) |      0       0       1      1 |    1.40        0.00
+GET      GET /teams                                                                        30     0(0.00%) |      2       1       5      3 |    1.40        0.00
+GET      GET /teams/{teamId}                                                              240     0(0.00%) |      1       0      22      1 |   11.20        0.00
+GET      GET /tournaments                                                                  30     0(0.00%) |      1       0       8      1 |    1.40        0.00
+GET      GET /tournaments/{tournamentId}/groups                                            30     0(0.00%) |      1       0       1      1 |    1.40        0.00
+GET      GET /tournaments/{tournamentId}/groups/{groupId}                                  60     0(0.00%) |      1       0       7      1 |    2.80        0.00
+PATCH    PATCH /tournaments/{tournamentId}/groups/{groupId}/teams                          30     0(0.00%) |      8       4      50      7 |    1.40        0.00
+POST     POST /teams                                                                      240     0(0.00%) |      2       0     174      2 |   11.20        0.00
+POST     POST /tournaments                                                                 30     0(0.00%) |      2       1      19      2 |    1.40        0.00
+POST     POST /tournaments/{tournamentId}/groups                                           30     0(0.00%) |      3       1      27      2 |    1.40        0.00
+SCENARIO  Tournament lifecycle                                                              30     0(0.00%) |     53      24     351     45 |    1.40        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                       810     0(0.00%) |      3       0     351      1 |   37.80        0.00
+
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      GET /health                                                                       35     0(0.00%) |      2       0       6      2 |    1.50        0.00
+GET      GET /metrics                                                                      35     0(0.00%) |      0       0       1      1 |    1.50        0.00
+GET      GET /teams                                                                        35     0(0.00%) |      2       1       5      3 |    1.50        0.00
+GET      GET /teams/{teamId}                                                              280     0(0.00%) |      1       0      22      1 |   12.00        0.00
+GET      GET /tournaments                                                                  35     0(0.00%) |      1       0       8      1 |    1.50        0.00
+GET      GET /tournaments/{tournamentId}/groups                                            35     0(0.00%) |      1       0       1      1 |    1.50        0.00
+GET      GET /tournaments/{tournamentId}/groups/{groupId}                                  70     0(0.00%) |      1       0       7      1 |    3.00        0.00
+PATCH    PATCH /tournaments/{tournamentId}/groups/{groupId}/teams                          35     0(0.00%) |      7       4      50      7 |    1.50        0.00
+POST     POST /teams                                                                      280     0(0.00%) |      2       0     174      2 |   12.00        0.00
+POST     POST /tournaments                                                                 35     0(0.00%) |      2       0      19      2 |    1.50        0.00
+POST     POST /tournaments/{tournamentId}/groups                                           35     0(0.00%) |      2       1      27      2 |    1.50        0.00
+SCENARIO  Tournament lifecycle                                                              35     0(0.00%) |     52      24     351     45 |    1.50        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                       945     0(0.00%) |      3       0     351      1 |   40.50        0.00
+
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      GET /health                                                                       36     0(0.00%) |      2       0       6      2 |    1.50        0.00
+GET      GET /metrics                                                                      36     0(0.00%) |      0       0       1      1 |    1.50        0.00
+GET      GET /teams                                                                        36     0(0.00%) |      3       1       5      3 |    1.50        0.00
+GET      GET /teams/{teamId}                                                              288     0(0.00%) |      1       0      22      1 |   12.00        0.00
+GET      GET /tournaments                                                                  36     0(0.00%) |      1       0       8      1 |    1.50        0.00
+GET      GET /tournaments/{tournamentId}/groups                                            36     0(0.00%) |      1       0       1      1 |    1.50        0.00
+GET      GET /tournaments/{tournamentId}/groups/{groupId}                                  72     0(0.00%) |      1       0       7      1 |    3.00        0.00
+PATCH    PATCH /tournaments/{tournamentId}/groups/{groupId}/teams                          36     0(0.00%) |      7       4      50      7 |    1.50        0.00
+POST     POST /teams                                                                      288     0(0.00%) |      2       0     174      2 |   12.00        0.00
+POST     POST /tournaments                                                                 36     0(0.00%) |      2       0      19      2 |    1.50        0.00
+POST     POST /tournaments/{tournamentId}/groups                                           36     0(0.00%) |      2       1      27      2 |    1.50        0.00
+SCENARIO  Tournament lifecycle                                                              36     0(0.00%) |     52      24     351     45 |    1.50        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                       972     0(0.00%) |      3       0     351      1 |   40.50        0.00
+
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      GET /health                                                                       40     0(0.00%) |      2       0       6      2 |    1.50        0.00
+GET      GET /metrics                                                                      40     0(0.00%) |      0       0       1      1 |    1.50        0.00
+GET      GET /teams                                                                        40     0(0.00%) |      3       1       6      3 |    1.50        0.00
+GET      GET /teams/{teamId}                                                              320     0(0.00%) |      1       0      22      1 |   12.00        0.00
+GET      GET /tournaments                                                                  40     0(0.00%) |      1       0       8      1 |    1.50        0.00
+GET      GET /tournaments/{tournamentId}/groups                                            40     0(0.00%) |      1       0       1      1 |    1.50        0.00
+GET      GET /tournaments/{tournamentId}/groups/{groupId}                                  80     0(0.00%) |      1       0       7      1 |    3.00        0.00
+PATCH    PATCH /tournaments/{tournamentId}/groups/{groupId}/teams                          40     0(0.00%) |      7       4      50      7 |    1.50        0.00
+POST     POST /teams                                                                      320     0(0.00%) |      2       0     174      2 |   12.00        0.00
+POST     POST /tournaments                                                                 40     0(0.00%) |      2       0      19      2 |    1.50        0.00
+POST     POST /tournaments/{tournamentId}/groups                                           40     0(0.00%) |      2       1      27      2 |    1.50        0.00
+SCENARIO  Tournament lifecycle                                                              40     0(0.00%) |     51      24     351     46 |    1.50        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                      1080     0(0.00%) |      3       0     351      1 |   40.50        0.00
+
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      GET /health                                                                       42     0(0.00%) |      2       0       6      2 |    1.50        0.00
+GET      GET /metrics                                                                      42     0(0.00%) |      0       0       1      1 |    1.50        0.00
+GET      GET /teams                                                                        42     0(0.00%) |      3       1       6      3 |    1.50        0.00
+GET      GET /teams/{teamId}                                                              336     0(0.00%) |      1       0      22      1 |   12.00        0.00
+GET      GET /tournaments                                                                  42     0(0.00%) |      1       0       8      1 |    1.50        0.00
+GET      GET /tournaments/{tournamentId}/groups                                            42     0(0.00%) |      1       0       1      1 |    1.50        0.00
+GET      GET /tournaments/{tournamentId}/groups/{groupId}                                  84     0(0.00%) |      1       0       7      1 |    3.00        0.00
+PATCH    PATCH /tournaments/{tournamentId}/groups/{groupId}/teams                          42     0(0.00%) |      7       4      50      7 |    1.50        0.00
+POST     POST /teams                                                                      336     0(0.00%) |      2       0     174      2 |   12.00        0.00
+POST     POST /tournaments                                                                 42     0(0.00%) |      2       0      19      2 |    1.50        0.00
+POST     POST /tournaments/{tournamentId}/groups                                           42     0(0.00%) |      2       1      27      2 |    1.50        0.00
+SCENARIO  Tournament lifecycle                                                              42     0(0.00%) |     51      24     351     46 |    1.50        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                      1134     0(0.00%) |      3       0     351      1 |   40.50        0.00
+
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      GET /health                                                                       44     0(0.00%) |      2       0       6      2 |    1.60        0.00
+GET      GET /metrics                                                                      44     0(0.00%) |      0       0       1      1 |    1.60        0.00
+GET      GET /teams                                                                        44     0(0.00%) |      3       1       6      3 |    1.60        0.00
+GET      GET /teams/{teamId}                                                              352     0(0.00%) |      1       0      22      1 |   12.80        0.00
+GET      GET /tournaments                                                                  44     0(0.00%) |      1       0       8      1 |    1.60        0.00
+GET      GET /tournaments/{tournamentId}/groups                                            44     0(0.00%) |      1       0       1      1 |    1.60        0.00
+GET      GET /tournaments/{tournamentId}/groups/{groupId}                                  88     0(0.00%) |      1       0       7      1 |    3.20        0.00
+PATCH    PATCH /tournaments/{tournamentId}/groups/{groupId}/teams                          44     0(0.00%) |      7       4      50      6 |    1.60        0.00
+POST     POST /teams                                                                      352     0(0.00%) |      2       0     174      2 |   12.80        0.00
+POST     POST /tournaments                                                                 44     0(0.00%) |      1       0      19      2 |    1.60        0.00
+POST     POST /tournaments/{tournamentId}/groups                                           44     0(0.00%) |      2       1      27      2 |    1.60        0.00
+SCENARIO  Tournament lifecycle                                                              44     0(0.00%) |     51      24     351     46 |    1.60        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                      1188     0(0.00%) |      3       0     351      1 |   43.20        0.00
+
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      GET /health                                                                       47     0(0.00%) |      2       0       6      2 |    1.60        0.00
+GET      GET /metrics                                                                      47     0(0.00%) |      0       0       1      1 |    1.60        0.00
+GET      GET /teams                                                                        47     0(0.00%) |      3       1       7      3 |    1.60        0.00
+GET      GET /teams/{teamId}                                                              376     0(0.00%) |      1       0      22      1 |   12.80        0.00
+GET      GET /tournaments                                                                  47     0(0.00%) |      1       0       8      1 |    1.60        0.00
+GET      GET /tournaments/{tournamentId}/groups                                            47     0(0.00%) |      1       0       1      1 |    1.60        0.00
+GET      GET /tournaments/{tournamentId}/groups/{groupId}                                  94     0(0.00%) |      1       0       7      1 |    3.20        0.00
+PATCH    PATCH /tournaments/{tournamentId}/groups/{groupId}/teams                          47     0(0.00%) |      7       4      50      7 |    1.60        0.00
+POST     POST /teams                                                                      376     0(0.00%) |      2       0     174      2 |   12.80        0.00
+POST     POST /tournaments                                                                 47     0(0.00%) |      1       0      19      2 |    1.60        0.00
+POST     POST /tournaments/{tournamentId}/groups                                           47     0(0.00%) |      2       1      27      2 |    1.60        0.00
+SCENARIO  Tournament lifecycle                                                              47     0(0.00%) |     51      24     351     46 |    1.60        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                      1269     0(0.00%) |      3       0     351      1 |   43.20        0.00
+
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      GET /health                                                                       50     0(0.00%) |      2       0       6      2 |    1.50        0.00
+GET      GET /metrics                                                                      50     0(0.00%) |      0       0       1      1 |    1.50        0.00
+GET      GET /teams                                                                        50     0(0.00%) |      3       1       7      3 |    1.50        0.00
+GET      GET /teams/{teamId}                                                              400     0(0.00%) |      1       0      22      1 |   12.00        0.00
+GET      GET /tournaments                                                                  50     0(0.00%) |      1       0       8      1 |    1.50        0.00
+GET      GET /tournaments/{tournamentId}/groups                                            50     0(0.00%) |      1       0       1      1 |    1.50        0.00
+GET      GET /tournaments/{tournamentId}/groups/{groupId}                                 100     0(0.00%) |      1       0       7      1 |    3.00        0.00
+PATCH    PATCH /tournaments/{tournamentId}/groups/{groupId}/teams                          50     0(0.00%) |      7       3      50      6 |    1.50        0.00
+POST     POST /teams                                                                      400     0(0.00%) |      2       0     174      2 |   12.00        0.00
+POST     POST /tournaments                                                                 50     0(0.00%) |      1       0      19      2 |    1.50        0.00
+POST     POST /tournaments/{tournamentId}/groups                                           50     0(0.00%) |      2       1      27      2 |    1.50        0.00
+SCENARIO  Tournament lifecycle                                                              50     0(0.00%) |     51      24     351     46 |    1.50        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                      1350     0(0.00%) |      3       0     351      1 |   40.50        0.00
+
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      GET /health                                                                       53     0(0.00%) |      2       0       6      2 |    1.40        0.00
+GET      GET /metrics                                                                      53     0(0.00%) |      0       0       1      1 |    1.40        0.00
+GET      GET /teams                                                                        53     0(0.00%) |      3       1       7      3 |    1.40        0.00
+GET      GET /teams/{teamId}                                                              424     0(0.00%) |      1       0      22      1 |   11.20        0.00
+GET      GET /tournaments                                                                  53     0(0.00%) |      1       0       8      1 |    1.40        0.00
+GET      GET /tournaments/{tournamentId}/groups                                            53     0(0.00%) |      1       0       2      1 |    1.40        0.00
+GET      GET /tournaments/{tournamentId}/groups/{groupId}                                 106     0(0.00%) |      1       0       7      1 |    2.80        0.00
+PATCH    PATCH /tournaments/{tournamentId}/groups/{groupId}/teams                          53     0(0.00%) |      7       3      50      6 |    1.40        0.00
+POST     POST /teams                                                                      424     0(0.00%) |      2       0     174      2 |   11.20        0.00
+POST     POST /tournaments                                                                 53     0(0.00%) |      1       0      19      2 |    1.40        0.00
+POST     POST /tournaments/{tournamentId}/groups                                           53     0(0.00%) |      2       1      27      2 |    1.40        0.00
+SCENARIO  Tournament lifecycle                                                              53     0(0.00%) |     50      24     351     46 |    1.40        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                      1431     0(0.00%) |      3       0     351      1 |   37.80        0.00
+
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      GET /health                                                                       57     0(0.00%) |      2       0       6      2 |    1.40        0.00
+GET      GET /metrics                                                                      57     0(0.00%) |      0       0       1      1 |    1.40        0.00
+GET      GET /teams                                                                        57     0(0.00%) |      3       1       7      3 |    1.40        0.00
+GET      GET /teams/{teamId}                                                              456     0(0.00%) |      1       0      22      1 |   11.20        0.00
+GET      GET /tournaments                                                                  57     0(0.00%) |      1       0       8      1 |    1.40        0.00
+GET      GET /tournaments/{tournamentId}/groups                                            57     0(0.00%) |      1       0       2      1 |    1.40        0.00
+GET      GET /tournaments/{tournamentId}/groups/{groupId}                                 114     0(0.00%) |      1       0       7      1 |    2.80        0.00
+PATCH    PATCH /tournaments/{tournamentId}/groups/{groupId}/teams                          57     0(0.00%) |      6       3      50      6 |    1.40        0.00
+POST     POST /teams                                                                      456     0(0.00%) |      2       0     174      2 |   11.20        0.00
+POST     POST /tournaments                                                                 57     0(0.00%) |      1       0      19      2 |    1.40        0.00
+POST     POST /tournaments/{tournamentId}/groups                                           57     0(0.00%) |      2       1      27      2 |    1.40        0.00
+SCENARIO  Tournament lifecycle                                                              57     0(0.00%) |     50      24     351     46 |    1.40        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                      1539     0(0.00%) |      3       0     351      1 |   37.80        0.00
+
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      GET /health                                                                       59     0(0.00%) |      2       0       6      2 |    1.30        0.00
+GET      GET /metrics                                                                      59     0(0.00%) |      0       0       1      1 |    1.30        0.00
+GET      GET /teams                                                                        59     0(0.00%) |      3       1       7      4 |    1.30        0.00
+GET      GET /teams/{teamId}                                                              472     0(0.00%) |      1       0      22      1 |   10.40        0.00
+GET      GET /tournaments                                                                  59     0(0.00%) |      1       0       8      1 |    1.30        0.00
+GET      GET /tournaments/{tournamentId}/groups                                            59     0(0.00%) |      1       0       2      1 |    1.30        0.00
+GET      GET /tournaments/{tournamentId}/groups/{groupId}                                 118     0(0.00%) |      1       0       7      1 |    2.60        0.00
+PATCH    PATCH /tournaments/{tournamentId}/groups/{groupId}/teams                          59     0(0.00%) |      6       3      50      6 |    1.30        0.00
+POST     POST /teams                                                                      472     0(0.00%) |      2       0     174      2 |   10.40        0.00
+POST     POST /tournaments                                                                 59     0(0.00%) |      1       0      19      2 |    1.30        0.00
+POST     POST /tournaments/{tournamentId}/groups                                           59     0(0.00%) |      2       1      27      2 |    1.30        0.00
+SCENARIO  Tournament lifecycle                                                              59     0(0.00%) |     50      24     351     46 |    1.30        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                      1593     0(0.00%) |      3       0     351      1 |   35.10        0.00
+
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      GET /health                                                                       62     0(0.00%) |      2       0       6      2 |    1.50        0.00
+GET      GET /metrics                                                                      62     0(0.00%) |      0       0       1      1 |    1.50        0.00
+GET      GET /teams                                                                        62     0(0.00%) |      3       1       8      4 |    1.50        0.00
+GET      GET /teams/{teamId}                                                              496     0(0.00%) |      1       0      22      1 |   12.00        0.00
+GET      GET /tournaments                                                                  62     0(0.00%) |      1       0       8      1 |    1.50        0.00
+GET      GET /tournaments/{tournamentId}/groups                                            62     0(0.00%) |      1       0       2      1 |    1.50        0.00
+GET      GET /tournaments/{tournamentId}/groups/{groupId}                                 124     0(0.00%) |      1       0       7      1 |    3.00        0.00
+PATCH    PATCH /tournaments/{tournamentId}/groups/{groupId}/teams                          62     0(0.00%) |      6       3      50      6 |    1.50        0.00
+POST     POST /teams                                                                      496     0(0.00%) |      2       0     174      2 |   12.00        0.00
+POST     POST /tournaments                                                                 62     0(0.00%) |      1       0      19      2 |    1.50        0.00
+POST     POST /tournaments/{tournamentId}/groups                                           62     0(0.00%) |      2       1      27      2 |    1.50        0.00
+SCENARIO  Tournament lifecycle                                                              62     0(0.00%) |     50      24     351     46 |    1.50        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                      1674     0(0.00%) |      3       0     351      1 |   40.50        0.00
+
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      GET /health                                                                       65     0(0.00%) |      2       0       6      2 |    1.60        0.00
+GET      GET /metrics                                                                      65     0(0.00%) |      0       0       1      1 |    1.60        0.00
+GET      GET /teams                                                                        65     0(0.00%) |      3       1       8      4 |    1.60        0.00
+GET      GET /teams/{teamId}                                                              520     0(0.00%) |      1       0      22      1 |   12.80        0.00
+GET      GET /tournaments                                                                  65     0(0.00%) |      1       0       8      1 |    1.60        0.00
+GET      GET /tournaments/{tournamentId}/groups                                            65     0(0.00%) |      1       0       2      1 |    1.60        0.00
+GET      GET /tournaments/{tournamentId}/groups/{groupId}                                 130     0(0.00%) |      1       0       7      1 |    3.20        0.00
+PATCH    PATCH /tournaments/{tournamentId}/groups/{groupId}/teams                          65     0(0.00%) |      6       3      50      6 |    1.60        0.00
+POST     POST /teams                                                                      520     0(0.00%) |      2       0     174      2 |   12.80        0.00
+POST     POST /tournaments                                                                 65     0(0.00%) |      1       0      19      2 |    1.60        0.00
+POST     POST /tournaments/{tournamentId}/groups                                           65     0(0.00%) |      2       1      27      2 |    1.60        0.00
+SCENARIO  Tournament lifecycle                                                              65     0(0.00%) |     50      24     351     46 |    1.60        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                      1755     0(0.00%) |      3       0     351      1 |   43.20        0.00
+
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      GET /health                                                                       68     0(0.00%) |      2       0       6      2 |    1.60        0.00
+GET      GET /metrics                                                                      68     0(0.00%) |      0       0       1      1 |    1.60        0.00
+GET      GET /teams                                                                        68     0(0.00%) |      3       1       8      4 |    1.60        0.00
+GET      GET /teams/{teamId}                                                              544     0(0.00%) |      1       0      22      1 |   12.80        0.00
+GET      GET /tournaments                                                                  68     0(0.00%) |      1       0       8      1 |    1.60        0.00
+GET      GET /tournaments/{tournamentId}/groups                                            68     0(0.00%) |      1       0       2      1 |    1.60        0.00
+GET      GET /tournaments/{tournamentId}/groups/{groupId}                                 136     0(0.00%) |      1       0       7      1 |    3.20        0.00
+PATCH    PATCH /tournaments/{tournamentId}/groups/{groupId}/teams                          68     0(0.00%) |      6       3      50      6 |    1.60        0.00
+POST     POST /teams                                                                      544     0(0.00%) |      2       0     174      2 |   12.80        0.00
+POST     POST /tournaments                                                                 68     0(0.00%) |      1       0      19      2 |    1.60        0.00
+POST     POST /tournaments/{tournamentId}/groups                                           68     0(0.00%) |      2       1      27      2 |    1.60        0.00
+SCENARIO  Tournament lifecycle                                                              68     0(0.00%) |     49      24     351     46 |    1.60        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                      1836     0(0.00%) |      3       0     351      1 |   43.20        0.00
+
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      GET /health                                                                       71     0(0.00%) |      2       0       6      2 |    1.50        0.00
+GET      GET /metrics                                                                      71     0(0.00%) |      0       0       1      1 |    1.50        0.00
+GET      GET /teams                                                                        71     0(0.00%) |      3       1       8      4 |    1.50        0.00
+GET      GET /teams/{teamId}                                                              568     0(0.00%) |      1       0      22      1 |   12.00        0.00
+GET      GET /tournaments                                                                  71     0(0.00%) |      1       0       8      1 |    1.50        0.00
+GET      GET /tournaments/{tournamentId}/groups                                            71     0(0.00%) |      1       0       2      1 |    1.50        0.00
+GET      GET /tournaments/{tournamentId}/groups/{groupId}                                 142     0(0.00%) |      1       0       7      1 |    3.00        0.00
+PATCH    PATCH /tournaments/{tournamentId}/groups/{groupId}/teams                          71     0(0.00%) |      6       3      50      6 |    1.50        0.00
+POST     POST /teams                                                                      568     0(0.00%) |      2       0     174      2 |   12.00        0.00
+POST     POST /tournaments                                                                 71     0(0.00%) |      1       0      19      2 |    1.50        0.00
+POST     POST /tournaments/{tournamentId}/groups                                           71     0(0.00%) |      2       1      27      2 |    1.50        0.00
+SCENARIO  Tournament lifecycle                                                              71     0(0.00%) |     49      24     351     46 |    1.50        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                      1917     0(0.00%) |      3       0     351      1 |   40.50        0.00
+
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      GET /health                                                                       74     0(0.00%) |      2       0       6      2 |    1.60        0.00
+GET      GET /metrics                                                                      74     0(0.00%) |      0       0       1      1 |    1.60        0.00
+GET      GET /teams                                                                        74     0(0.00%) |      4       1       8      4 |    1.60        0.00
+GET      GET /teams/{teamId}                                                              592     0(0.00%) |      1       0      22      1 |   12.80        0.00
+GET      GET /tournaments                                                                  74     0(0.00%) |      1       0       8      1 |    1.60        0.00
+GET      GET /tournaments/{tournamentId}/groups                                            74     0(0.00%) |      1       0       2      1 |    1.60        0.00
+GET      GET /tournaments/{tournamentId}/groups/{groupId}                                 148     0(0.00%) |      1       0       7      1 |    3.20        0.00
+PATCH    PATCH /tournaments/{tournamentId}/groups/{groupId}/teams                          74     0(0.00%) |      6       3      50      6 |    1.60        0.00
+POST     POST /teams                                                                      592     0(0.00%) |      2       0     174      2 |   12.80        0.00
+POST     POST /tournaments                                                                 74     0(0.00%) |      1       0      19      2 |    1.60        0.00
+POST     POST /tournaments/{tournamentId}/groups                                           74     0(0.00%) |      2       1      27      2 |    1.60        0.00
+SCENARIO  Tournament lifecycle                                                              74     0(0.00%) |     49      24     351     46 |    1.60        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                      1998     0(0.00%) |      3       0     351      1 |   43.20        0.00
+
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      GET /health                                                                       77     0(0.00%) |      2       0       6      2 |    1.40        0.00
+GET      GET /metrics                                                                      77     0(0.00%) |      0       0       1      1 |    1.40        0.00
+GET      GET /teams                                                                        77     0(0.00%) |      4       1      11      4 |    1.40        0.00
+GET      GET /teams/{teamId}                                                              616     0(0.00%) |      1       0      22      1 |   11.20        0.00
+GET      GET /tournaments                                                                  77     0(0.00%) |      1       0       8      1 |    1.40        0.00
+GET      GET /tournaments/{tournamentId}/groups                                            77     0(0.00%) |      1       0       2      1 |    1.40        0.00
+GET      GET /tournaments/{tournamentId}/groups/{groupId}                                 154     0(0.00%) |      1       0       7      1 |    2.80        0.00
+PATCH    PATCH /tournaments/{tournamentId}/groups/{groupId}/teams                          77     0(0.00%) |      6       3      50      6 |    1.40        0.00
+POST     POST /teams                                                                      616     0(0.00%) |      2       0     174      2 |   11.20        0.00
+POST     POST /tournaments                                                                 77     0(0.00%) |      1       0      19      2 |    1.40        0.00
+POST     POST /tournaments/{tournamentId}/groups                                           77     0(0.00%) |      2       1      27      2 |    1.40        0.00
+SCENARIO  Tournament lifecycle                                                              77     0(0.00%) |     49      24     351     47 |    1.40        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                      2079     0(0.00%) |      3       0     351      1 |   37.80        0.00
+
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      GET /health                                                                       80     0(0.00%) |      2       0       6      2 |    1.50        0.00
+GET      GET /metrics                                                                      80     0(0.00%) |      0       0       1      1 |    1.50        0.00
+GET      GET /teams                                                                        80     0(0.00%) |      4       1      11      4 |    1.50        0.00
+GET      GET /teams/{teamId}                                                              640     0(0.00%) |      1       0      22      1 |   12.00        0.00
+GET      GET /tournaments                                                                  80     0(0.00%) |      1       0       8      1 |    1.50        0.00
+GET      GET /tournaments/{tournamentId}/groups                                            80     0(0.00%) |      1       0       2      1 |    1.50        0.00
+GET      GET /tournaments/{tournamentId}/groups/{groupId}                                 160     0(0.00%) |      1       0       7      1 |    3.00        0.00
+PATCH    PATCH /tournaments/{tournamentId}/groups/{groupId}/teams                          80     0(0.00%) |      6       3      50      6 |    1.50        0.00
+POST     POST /teams                                                                      640     0(0.00%) |      2       0     174      2 |   12.00        0.00
+POST     POST /tournaments                                                                 80     0(0.00%) |      1       0      19      2 |    1.50        0.00
+POST     POST /tournaments/{tournamentId}/groups                                           80     0(0.00%) |      2       1      27      2 |    1.50        0.00
+SCENARIO  Tournament lifecycle                                                              80     0(0.00%) |     49      24     351     47 |    1.50        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                      2160     0(0.00%) |      3       0     351      1 |   40.50        0.00
+
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      GET /health                                                                       83     0(0.00%) |      2       0       6      2 |    1.40        0.00
+GET      GET /metrics                                                                      83     0(0.00%) |      0       0       1      1 |    1.40        0.00
+GET      GET /teams                                                                        83     0(0.00%) |      4       1      11      4 |    1.40        0.00
+GET      GET /teams/{teamId}                                                              664     0(0.00%) |      1       0      22      1 |   11.20        0.00
+GET      GET /tournaments                                                                  83     0(0.00%) |      1       0       8      1 |    1.40        0.00
+GET      GET /tournaments/{tournamentId}/groups                                            83     0(0.00%) |      1       0       2      1 |    1.40        0.00
+GET      GET /tournaments/{tournamentId}/groups/{groupId}                                 166     0(0.00%) |      1       0       7      1 |    2.80        0.00
+PATCH    PATCH /tournaments/{tournamentId}/groups/{groupId}/teams                          83     0(0.00%) |      6       3      50      6 |    1.40        0.00
+POST     POST /teams                                                                      664     0(0.00%) |      2       0     174      2 |   11.20        0.00
+POST     POST /tournaments                                                                 83     0(0.00%) |      1       0      19      2 |    1.40        0.00
+POST     POST /tournaments/{tournamentId}/groups                                           83     0(0.00%) |      2       1      27      2 |    1.40        0.00
+SCENARIO  Tournament lifecycle                                                              83     0(0.00%) |     49      24     351     47 |    1.40        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                      2241     0(0.00%) |      3       0     351      1 |   37.80        0.00
+
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      GET /health                                                                       85     0(0.00%) |      2       0       6      2 |    1.20        0.00
+GET      GET /metrics                                                                      85     0(0.00%) |      0       0       1      1 |    1.20        0.00
+GET      GET /teams                                                                        85     0(0.00%) |      4       1      11      4 |    1.20        0.00
+GET      GET /teams/{teamId}                                                              680     0(0.00%) |      1       0      22      1 |    9.60        0.00
+GET      GET /tournaments                                                                  85     0(0.00%) |      1       0       8      1 |    1.20        0.00
+GET      GET /tournaments/{tournamentId}/groups                                            85     0(0.00%) |      1       0       2      1 |    1.20        0.00
+GET      GET /tournaments/{tournamentId}/groups/{groupId}                                 170     0(0.00%) |      1       0       7      1 |    2.40        0.00
+PATCH    PATCH /tournaments/{tournamentId}/groups/{groupId}/teams                          85     0(0.00%) |      6       3      50      6 |    1.20        0.00
+POST     POST /teams                                                                      680     0(0.00%) |      2       0     174      2 |    9.60        0.00
+POST     POST /tournaments                                                                 85     0(0.00%) |      1       0      19      2 |    1.20        0.00
+POST     POST /tournaments/{tournamentId}/groups                                           85     0(0.00%) |      2       1      27      2 |    1.20        0.00
+SCENARIO  Tournament lifecycle                                                              85     0(0.00%) |     49      24     351     47 |    1.20        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                      2295     0(0.00%) |      3       0     351      1 |   32.40        0.00
+
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      GET /health                                                                       87     0(0.00%) |      2       0       6      2 |    1.20        0.00
+GET      GET /metrics                                                                      87     0(0.00%) |      0       0       1      1 |    1.20        0.00
+GET      GET /teams                                                                        87     0(0.00%) |      4       1      11      4 |    1.20        0.00
+GET      GET /teams/{teamId}                                                              696     0(0.00%) |      1       0      22      1 |    9.60        0.00
+GET      GET /tournaments                                                                  87     0(0.00%) |      1       0       8      1 |    1.20        0.00
+GET      GET /tournaments/{tournamentId}/groups                                            87     0(0.00%) |      1       0       2      1 |    1.20        0.00
+GET      GET /tournaments/{tournamentId}/groups/{groupId}                                 174     0(0.00%) |      1       0       7      1 |    2.40        0.00
+PATCH    PATCH /tournaments/{tournamentId}/groups/{groupId}/teams                          87     0(0.00%) |      6       3      50      6 |    1.20        0.00
+POST     POST /teams                                                                      696     0(0.00%) |      2       0     174      2 |    9.60        0.00
+POST     POST /tournaments                                                                 87     0(0.00%) |      1       0      19      2 |    1.20        0.00
+POST     POST /tournaments/{tournamentId}/groups                                           87     0(0.00%) |      2       1      27      2 |    1.20        0.00
+SCENARIO  Tournament lifecycle                                                              87     0(0.00%) |     49      24     351     47 |    1.20        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                      2349     0(0.00%) |      3       0     351      1 |   32.40        0.00
+
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      GET /health                                                                       90     0(0.00%) |      2       0       6      2 |    1.30        0.00
+GET      GET /metrics                                                                      90     0(0.00%) |      0       0       1      1 |    1.30        0.00
+GET      GET /teams                                                                        90     0(0.00%) |      4       1      11      4 |    1.30        0.00
+GET      GET /teams/{teamId}                                                              720     0(0.00%) |      1       0      22      1 |   10.40        0.00
+GET      GET /tournaments                                                                  90     0(0.00%) |      1       0       8      1 |    1.30        0.00
+GET      GET /tournaments/{tournamentId}/groups                                            90     0(0.00%) |      1       0       2      1 |    1.30        0.00
+GET      GET /tournaments/{tournamentId}/groups/{groupId}                                 180     0(0.00%) |      1       0       7      1 |    2.60        0.00
+PATCH    PATCH /tournaments/{tournamentId}/groups/{groupId}/teams                          90     0(0.00%) |      6       3      50      5 |    1.30        0.00
+POST     POST /teams                                                                      720     0(0.00%) |      2       0     174      2 |   10.40        0.00
+POST     POST /tournaments                                                                 90     0(0.00%) |      1       0      19      2 |    1.30        0.00
+POST     POST /tournaments/{tournamentId}/groups                                           90     0(0.00%) |      2       1      27      2 |    1.30        0.00
+SCENARIO  Tournament lifecycle                                                              90     0(0.00%) |     49      24     351     47 |    1.30        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                      2430     0(0.00%) |      3       0     351      1 |   35.10        0.00
+
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      GET /health                                                                       93     0(0.00%) |      2       0       6      2 |    1.30        0.00
+GET      GET /metrics                                                                      93     0(0.00%) |      0       0       1      1 |    1.20        0.00
+GET      GET /teams                                                                        93     0(0.00%) |      4       1      11      4 |    1.30        0.00
+GET      GET /teams/{teamId}                                                              744     0(0.00%) |      1       0      22      1 |   10.40        0.00
+GET      GET /tournaments                                                                  93     0(0.00%) |      1       0       8      1 |    1.20        0.00
+GET      GET /tournaments/{tournamentId}/groups                                            93     0(0.00%) |      1       0       2      1 |    1.20        0.00
+GET      GET /tournaments/{tournamentId}/groups/{groupId}                                 186     0(0.00%) |      1       0       7      1 |    2.40        0.00
+PATCH    PATCH /tournaments/{tournamentId}/groups/{groupId}/teams                          93     0(0.00%) |      6       3      50      5 |    1.20        0.00
+POST     POST /teams                                                                      744     0(0.00%) |      2       0     174      2 |   10.40        0.00
+POST     POST /tournaments                                                                 93     0(0.00%) |      1       0      19      2 |    1.30        0.00
+POST     POST /tournaments/{tournamentId}/groups                                           93     0(0.00%) |      2       1      27      2 |    1.20        0.00
+SCENARIO  Tournament lifecycle                                                              93     0(0.00%) |     49      24     351     47 |    1.20        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                      2511     0(0.00%) |      3       0     351      1 |   34.30        0.00
+
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      GET /health                                                                       96     0(0.00%) |      2       0       6      2 |    1.30        0.00
+GET      GET /metrics                                                                      96     0(0.00%) |      0       0       1      1 |    1.30        0.00
+GET      GET /teams                                                                        96     0(0.00%) |      4       1      11      4 |    1.30        0.00
+GET      GET /teams/{teamId}                                                              768     0(0.00%) |      1       0      22      1 |   10.40        0.00
+GET      GET /tournaments                                                                  96     0(0.00%) |      1       0       8      1 |    1.30        0.00
+GET      GET /tournaments/{tournamentId}/groups                                            96     0(0.00%) |      1       0       2      1 |    1.30        0.00
+GET      GET /tournaments/{tournamentId}/groups/{groupId}                                 192     0(0.00%) |      1       0       7      1 |    2.60        0.00
+PATCH    PATCH /tournaments/{tournamentId}/groups/{groupId}/teams                          96     0(0.00%) |      6       3      50      5 |    1.30        0.00
+POST     POST /teams                                                                      768     0(0.00%) |      2       0     174      2 |   10.40        0.00
+POST     POST /tournaments                                                                 96     0(0.00%) |      1       0      19      2 |    1.30        0.00
+POST     POST /tournaments/{tournamentId}/groups                                           96     0(0.00%) |      2       1      27      2 |    1.30        0.00
+SCENARIO  Tournament lifecycle                                                              96     0(0.00%) |     50      24     351     47 |    1.30        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                      2592     0(0.00%) |      3       0     351      1 |   35.10        0.00
+
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      GET /health                                                                       97     0(0.00%) |      2       0       6      2 |    1.40        0.00
+GET      GET /metrics                                                                      97     0(0.00%) |      0       0       1      1 |    1.30        0.00
+GET      GET /teams                                                                        97     0(0.00%) |      5       1      12      5 |    1.30        0.00
+GET      GET /teams/{teamId}                                                              776     0(0.00%) |      1       0      22      1 |   10.90        0.00
+GET      GET /tournaments                                                                  97     0(0.00%) |      1       0       8      1 |    1.30        0.00
+GET      GET /tournaments/{tournamentId}/groups                                            97     0(0.00%) |      1       0       2      1 |    1.30        0.00
+GET      GET /tournaments/{tournamentId}/groups/{groupId}                                 194     0(0.00%) |      1       0       7      1 |    2.60        0.00
+PATCH    PATCH /tournaments/{tournamentId}/groups/{groupId}/teams                          97     0(0.00%) |      6       3      50      5 |    1.30        0.00
+POST     POST /teams                                                                      776     0(0.00%) |      2       0     174      2 |   10.90        0.00
+POST     POST /tournaments                                                                 97     0(0.00%) |      1       0      19      2 |    1.30        0.00
+POST     POST /tournaments/{tournamentId}/groups                                           97     0(0.00%) |      2       1      27      2 |    1.30        0.00
+SCENARIO  Tournament lifecycle                                                              97     0(0.00%) |     50      24     351     47 |    1.30        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                      2619     0(0.00%) |      3       0     351      1 |   36.20        0.00
+
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      GET /health                                                                      101     0(0.00%) |      2       0       6      2 |    1.40        0.00
+GET      GET /metrics                                                                     101     0(0.00%) |      0       0       1      1 |    1.30        0.00
+GET      GET /teams                                                                       101     0(0.00%) |      5       1      12      5 |    1.30        0.00
+GET      GET /teams/{teamId}                                                              808     0(0.00%) |      1       0      22      1 |   11.20        0.00
+GET      GET /tournaments                                                                 101     0(0.00%) |      1       0       8      1 |    1.30        0.00
+GET      GET /tournaments/{tournamentId}/groups                                           101     0(0.00%) |      1       0       2      1 |    1.30        0.00
+GET      GET /tournaments/{tournamentId}/groups/{groupId}                                 202     0(0.00%) |      1       0       7      1 |    2.60        0.00
+PATCH    PATCH /tournaments/{tournamentId}/groups/{groupId}/teams                         101     0(0.00%) |      5       3      50      5 |    1.30        0.00
+POST     POST /teams                                                                      808     0(0.00%) |      2       0     174      2 |   11.20        0.00
+POST     POST /tournaments                                                                101     0(0.00%) |      1       0      19      2 |    1.30        0.00
+POST     POST /tournaments/{tournamentId}/groups                                          101     0(0.00%) |      2       1      27      2 |    1.30        0.00
+SCENARIO  Tournament lifecycle                                                             101     0(0.00%) |     51      24     351     47 |    1.30        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                      2727     0(0.00%) |      3       0     351      1 |   36.80        0.00
+
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      GET /health                                                                      103     0(0.00%) |      2       0       6      2 |    1.10        0.00
+GET      GET /metrics                                                                     103     0(0.00%) |      0       0       1      1 |    1.20        0.00
+GET      GET /teams                                                                       103     0(0.00%) |      5       1      12      5 |    1.20        0.00
+GET      GET /teams/{teamId}                                                              824     0(0.00%) |      1       0      22      1 |    9.00        0.00
+GET      GET /tournaments                                                                 103     0(0.00%) |      1       0       8      1 |    1.20        0.00
+GET      GET /tournaments/{tournamentId}/groups                                           103     0(0.00%) |      1       0       2      1 |    1.20        0.00
+GET      GET /tournaments/{tournamentId}/groups/{groupId}                                 206     0(0.00%) |      1       0       7      1 |    2.40        0.00
+PATCH    PATCH /tournaments/{tournamentId}/groups/{groupId}/teams                         103     0(0.00%) |      5       3      50      5 |    1.20        0.00
+POST     POST /teams                                                                      824     0(0.00%) |      2       0     174      2 |    9.00        0.00
+POST     POST /tournaments                                                                103     0(0.00%) |      1       0      19      2 |    1.20        0.00
+POST     POST /tournaments/{tournamentId}/groups                                          103     0(0.00%) |      2       1      27      2 |    1.20        0.00
+SCENARIO  Tournament lifecycle                                                             103     0(0.00%) |     51      24     351     47 |    1.20        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                      2781     0(0.00%) |      3       0     351      1 |   31.10        0.00
+
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      GET /health                                                                      107     0(0.00%) |      2       0       6      2 |    1.30        0.00
+GET      GET /metrics                                                                     107     0(0.00%) |      0       0       1      1 |    1.40        0.00
+GET      GET /teams                                                                       107     0(0.00%) |      5       1      12      5 |    1.30        0.00
+GET      GET /teams/{teamId}                                                              856     0(0.00%) |      1       0      22      1 |   10.40        0.00
+GET      GET /tournaments                                                                 107     0(0.00%) |      1       0       8      1 |    1.40        0.00
+GET      GET /tournaments/{tournamentId}/groups                                           107     0(0.00%) |      1       0       2      1 |    1.40        0.00
+GET      GET /tournaments/{tournamentId}/groups/{groupId}                                 214     0(0.00%) |      1       0       7      1 |    2.80        0.00
+PATCH    PATCH /tournaments/{tournamentId}/groups/{groupId}/teams                         107     0(0.00%) |      5       3      50      5 |    1.40        0.00
+POST     POST /teams                                                                      856     0(0.00%) |      2       0     174      2 |   10.40        0.00
+POST     POST /tournaments                                                                107     0(0.00%) |      1       0      19      2 |    1.30        0.00
+POST     POST /tournaments/{tournamentId}/groups                                          107     0(0.00%) |      2       1      27      2 |    1.40        0.00
+SCENARIO  Tournament lifecycle                                                             107     0(0.00%) |     51      24     351     48 |    1.40        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                      2889     0(0.00%) |      3       0     351      1 |   35.90        0.00
+
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      GET /health                                                                      110     0(0.00%) |      2       0       6      2 |    1.40        0.00
+GET      GET /metrics                                                                     110     0(0.00%) |      0       0       1      1 |    1.40        0.00
+GET      GET /teams                                                                       110     0(0.00%) |      5       1      12      5 |    1.40        0.00
+GET      GET /teams/{teamId}                                                              880     0(0.00%) |      1       0      22      1 |   11.20        0.00
+GET      GET /tournaments                                                                 110     0(0.00%) |      1       0       8      1 |    1.40        0.00
+GET      GET /tournaments/{tournamentId}/groups                                           110     0(0.00%) |      1       0       2      1 |    1.40        0.00
+GET      GET /tournaments/{tournamentId}/groups/{groupId}                                 220     0(0.00%) |      1       0       7      1 |    2.80        0.00
+PATCH    PATCH /tournaments/{tournamentId}/groups/{groupId}/teams                         110     0(0.00%) |      5       3      50      5 |    1.40        0.00
+POST     POST /teams                                                                      880     0(0.00%) |      2       0     174      2 |   11.20        0.00
+POST     POST /tournaments                                                                110     0(0.00%) |      1       0      19      2 |    1.40        0.00
+POST     POST /tournaments/{tournamentId}/groups                                          110     0(0.00%) |      2       1      27      2 |    1.40        0.00
+SCENARIO  Tournament lifecycle                                                             110     0(0.00%) |     51      24     351     48 |    1.40        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                      2970     0(0.00%) |      3       0     351      1 |   37.80        0.00
+
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      GET /health                                                                      112     0(0.00%) |      2       0       6      2 |    1.40        0.00
+GET      GET /metrics                                                                     112     0(0.00%) |      0       0       1      1 |    1.50        0.00
+GET      GET /teams                                                                       112     0(0.00%) |      5       1      12      5 |    1.50        0.00
+GET      GET /teams/{teamId}                                                              896     0(0.00%) |      1       0      22      1 |   11.50        0.00
+GET      GET /tournaments                                                                 112     0(0.00%) |      1       0       8      1 |    1.50        0.00
+GET      GET /tournaments/{tournamentId}/groups                                           112     0(0.00%) |      1       0       2      1 |    1.50        0.00
+GET      GET /tournaments/{tournamentId}/groups/{groupId}                                 224     0(0.00%) |      1       0       7      1 |    3.00        0.00
+PATCH    PATCH /tournaments/{tournamentId}/groups/{groupId}/teams                         112     0(0.00%) |      5       3      50      5 |    1.50        0.00
+POST     POST /teams                                                                      896     0(0.00%) |      2       0     174      2 |   11.50        0.00
+POST     POST /tournaments                                                                112     0(0.00%) |      1       0      19      2 |    1.50        0.00
+POST     POST /tournaments/{tournamentId}/groups                                          112     0(0.00%) |      2       1      27      2 |    1.50        0.00
+SCENARIO  Tournament lifecycle                                                             112     0(0.00%) |     52      24     351     48 |    1.50        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                      3024     0(0.00%) |      3       0     351      1 |   39.40        0.00
+
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      GET /health                                                                      115     0(0.00%) |      2       0       6      2 |    1.40        0.00
+GET      GET /metrics                                                                     115     0(0.00%) |      0       0       1      1 |    1.50        0.00
+GET      GET /teams                                                                       115     0(0.00%) |      5       1      13      5 |    1.50        0.00
+GET      GET /teams/{teamId}                                                              920     0(0.00%) |      1       0      22      1 |   11.20        0.00
+GET      GET /tournaments                                                                 115     0(0.00%) |      1       0       8      1 |    1.50        0.00
+GET      GET /tournaments/{tournamentId}/groups                                           115     0(0.00%) |      1       0       2      1 |    1.50        0.00
+GET      GET /tournaments/{tournamentId}/groups/{groupId}                                 230     0(0.00%) |      1       0       7      1 |    3.00        0.00
+PATCH    PATCH /tournaments/{tournamentId}/groups/{groupId}/teams                         115     0(0.00%) |      5       3      50      5 |    1.50        0.00
+POST     POST /teams                                                                      920     0(0.00%) |      2       0     174      2 |   11.20        0.00
+POST     POST /tournaments                                                                115     0(0.00%) |      1       0      19      2 |    1.50        0.00
+POST     POST /tournaments/{tournamentId}/groups                                          115     0(0.00%) |      2       1      27      2 |    1.50        0.00
+SCENARIO  Tournament lifecycle                                                             115     0(0.00%) |     52      24     351     48 |    1.50        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                      3105     0(0.00%) |      3       0     351      1 |   38.80        0.00
+
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      GET /health                                                                      118     0(0.00%) |      2       0       6      2 |    1.50        0.00
+GET      GET /metrics                                                                     118     0(0.00%) |      0       0       1      1 |    1.40        0.00
+GET      GET /teams                                                                       118     0(0.00%) |      5       1      13      5 |    1.40        0.00
+GET      GET /teams/{teamId}                                                              944     0(0.00%) |      1       0      22      1 |   12.00        0.00
+GET      GET /tournaments                                                                 118     0(0.00%) |      1       0       8      1 |    1.40        0.00
+GET      GET /tournaments/{tournamentId}/groups                                           118     0(0.00%) |      1       0       2      1 |    1.40        0.00
+GET      GET /tournaments/{tournamentId}/groups/{groupId}                                 236     0(0.00%) |      1       0       7      1 |    2.80        0.00
+PATCH    PATCH /tournaments/{tournamentId}/groups/{groupId}/teams                         118     0(0.00%) |      5       3      50      5 |    1.40        0.00
+POST     POST /teams                                                                      944     0(0.00%) |      2       0     174      2 |   12.00        0.00
+POST     POST /tournaments                                                                118     0(0.00%) |      1       0      19      2 |    1.40        0.00
+POST     POST /tournaments/{tournamentId}/groups                                          118     0(0.00%) |      2       1      27      2 |    1.40        0.00
+SCENARIO  Tournament lifecycle                                                             118     0(0.00%) |     52      24     351     48 |    1.40        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                      3186     0(0.00%) |      3       0     351      1 |   39.50        0.00
+
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      GET /health                                                                      121     0(0.00%) |      2       0       6      2 |    1.30        0.00
+GET      GET /metrics                                                                     121     0(0.00%) |      0       0       1      1 |    1.30        0.00
+GET      GET /teams                                                                       121     0(0.00%) |      5       1      13      6 |    1.30        0.00
+GET      GET /teams/{teamId}                                                              968     0(0.00%) |      1       0      22      1 |   10.40        0.00
+GET      GET /tournaments                                                                 121     0(0.00%) |      1       0       8      1 |    1.30        0.00
+GET      GET /tournaments/{tournamentId}/groups                                           121     0(0.00%) |      1       0       2      1 |    1.30        0.00
+GET      GET /tournaments/{tournamentId}/groups/{groupId}                                 242     0(0.00%) |      1       0       7      1 |    2.60        0.00
+PATCH    PATCH /tournaments/{tournamentId}/groups/{groupId}/teams                         121     0(0.00%) |      5       3      50      5 |    1.30        0.00
+POST     POST /teams                                                                      968     0(0.00%) |      2       0     174      2 |   10.40        0.00
+POST     POST /tournaments                                                                121     0(0.00%) |      1       0      19      2 |    1.30        0.00
+POST     POST /tournaments/{tournamentId}/groups                                          121     0(0.00%) |      2       1      27      2 |    1.30        0.00
+SCENARIO  Tournament lifecycle                                                             121     0(0.00%) |     52      24     351     48 |    1.30        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                      3267     0(0.00%) |      3       0     351      1 |   35.10        0.00
+
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      GET /health                                                                      125     0(0.00%) |      2       0       6      2 |    1.50        0.00
+GET      GET /metrics                                                                     125     0(0.00%) |      0       0       1      1 |    1.50        0.00
+GET      GET /teams                                                                       125     0(0.00%) |      5       1      13      6 |    1.50        0.00
+GET      GET /teams/{teamId}                                                             1000     0(0.00%) |      1       0      22      1 |   12.00        0.00
+GET      GET /tournaments                                                                 125     0(0.00%) |      1       0       8      1 |    1.50        0.00
+GET      GET /tournaments/{tournamentId}/groups                                           125     0(0.00%) |      1       0       2      1 |    1.50        0.00
+GET      GET /tournaments/{tournamentId}/groups/{groupId}                                 250     0(0.00%) |      1       0       7      1 |    3.00        0.00
+PATCH    PATCH /tournaments/{tournamentId}/groups/{groupId}/teams                         125     0(0.00%) |      5       3      50      5 |    1.50        0.00
+POST     POST /teams                                                                     1000     0(0.00%) |      2       0     174      2 |   12.00        0.00
+POST     POST /tournaments                                                                125     0(0.00%) |      1       0      19      2 |    1.50        0.00
+POST     POST /tournaments/{tournamentId}/groups                                          125     0(0.00%) |      2       1      27      2 |    1.50        0.00
+SCENARIO  Tournament lifecycle                                                             125     0(0.00%) |     52      24     351     48 |    1.50        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                      3375     0(0.00%) |      3       0     351      1 |   40.50        0.00
+
+[2026-12-05 13:54:20,204] Alejandros-MacBook-Air/INFO/locust.main: --run-time limit reached, shutting down
+[2026-12-05 13:54:20,284] Alejandros-MacBook-Air/INFO/locust.main: writing html report to file: /Users/alejandroapodaca/Downloads/Tournaments-Cloud-Computing-2026-7C/evidencias/metricas/fase5-locust-baseline.html
+[2026-12-05 13:54:20,285] Alejandros-MacBook-Air/INFO/locust.main: Shutting down (exit code 0)
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      GET /health                                                                      127     0(0.00%) |      2       0       6      2 |    1.46        0.00
+GET      GET /metrics                                                                     127     0(0.00%) |      0       0       1      1 |    1.46        0.00
+GET      GET /teams                                                                       127     0(0.00%) |      6       1      13      6 |    1.46        0.00
+GET      GET /teams/{teamId}                                                             1016     0(0.00%) |      1       0      22      1 |   11.68        0.00
+GET      GET /tournaments                                                                 127     0(0.00%) |      1       0       8      1 |    1.46        0.00
+GET      GET /tournaments/{tournamentId}/groups                                           127     0(0.00%) |      1       0       2      1 |    1.46        0.00
+GET      GET /tournaments/{tournamentId}/groups/{groupId}                                 254     0(0.00%) |      1       0       7      1 |    2.92        0.00
+PATCH    PATCH /tournaments/{tournamentId}/groups/{groupId}/teams                         127     0(0.00%) |      5       3      50      5 |    1.46        0.00
+POST     POST /teams                                                                     1016     0(0.00%) |      2       0     174      2 |   11.68        0.00
+POST     POST /tournaments                                                                127     0(0.00%) |      1       0      19      2 |    1.46        0.00
+POST     POST /tournaments/{tournamentId}/groups                                          127     0(0.00%) |      2       1      27      2 |    1.46        0.00
+SCENARIO  Tournament lifecycle                                                             127     0(0.00%) |     52      24     351     48 |    1.46        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                      3429     0(0.00%) |      3       0     351      1 |   39.41        0.00
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+GET      GET /health                                                                             2      3      3      3      3      3      4      4      7      7      7    127
+GET      GET /metrics                                                                            1      1      1      1      1      1      1      1      1      1      1    127
+GET      GET /teams                                                                              6      7      8      9     10     11     12     13     14     14     14    127
+GET      GET /teams/{teamId}                                                                     1      1      1      1      1      2      2      2     18     22     22   1016
+GET      GET /tournaments                                                                        1      2      2      2      2      2      2      3      8      8      8    127
+GET      GET /tournaments/{tournamentId}/groups                                                  1      1      2      2      2      2      2      2      3      3      3    127
+GET      GET /tournaments/{tournamentId}/groups/{groupId}                                        1      1      1      1      2      2      2      2      8      8      8    254
+PATCH    PATCH /tournaments/{tournamentId}/groups/{groupId}/teams                                5      6      7      7      7      8      9      9     50     50     50    127
+POST     POST /teams                                                                             2      2      2      2      3      4      5      6    100    170    170   1016
+POST     POST /tournaments                                                                       2      2      2      2      2      2      2      4     20     20     20    127
+POST     POST /tournaments/{tournamentId}/groups                                                 2      2      2      3      3      3      3      6     28     28     28    127
+SCENARIO Tournament lifecycle                                                                   48     51     54     55     60     64     81    160    350    350    350    127
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                              1      2      2      2      5      8     48     53    100    350    350   3429
+

@@ -1,4 +1,6 @@
+using Microsoft.Extensions.Options;
 using TournamentServices.Api.Dtos;
+using TournamentServices.Api.Options;
 using TournamentServices.Api.Repositories;
 
 namespace TournamentServices.Api.Delegates;
@@ -8,8 +10,11 @@ public class MatchDelegate(
     ITournamentRepository tournaments,
     IGroupRepository groups,
     ITeamRepository teams,
-    IUnitOfWork uow) : IMatchDelegate
+    IUnitOfWork uow,
+    IOptions<QueryOptimizationOptions> optimization) : IMatchDelegate
 {
+    private bool Optimized => optimization.Value.Enabled;
+
     public async Task<OperationResult<List<MatchDto>>> GetByTournamentAsync(string tournamentId, CancellationToken ct = default)
     {
         if (await tournaments.GetByIdAsync(tournamentId, ct) is null)
@@ -117,8 +122,7 @@ public class MatchDelegate(
             if (await tournaments.GetByIdAsync(tournamentId, ct) is null)
                 return OperationResult<List<MatchDto>>.NotFound($"Tournament '{tournamentId}' not found.");
 
-            var already = await matches.GetByTournamentAsync(tournamentId, ct);
-            var existingGroupMatches = already.Where(m => m.Round == 0).ToList();
+            var existingGroupMatches = await LoadGroupMatchesAsync(tournamentId, ct);
             if (existingGroupMatches.Count > 0)
                 return OperationResult<List<MatchDto>>.Ok(existingGroupMatches);
 
@@ -126,25 +130,33 @@ public class MatchDelegate(
             if (tournamentGroups.Count == 0)
                 return OperationResult<List<MatchDto>>.Conflict("Tournament has no groups to generate matches for.");
 
-            var generated = new List<MatchDto>();
+            var pending = new List<MatchDto>();
 
             foreach (var group in tournamentGroups)
             {
                 var roster = group.Teams;
 
-                // Todos contra todos dentro del grupo.
                 for (var i = 0; i < roster.Count; i++)
                 {
                     for (var j = i + 1; j < roster.Count; j++)
-                    {
-                        var match = BuildMatch(tournamentId, group.Id, roster[i].Id, roster[j].Id);
-                        generated.Add(await matches.AddAsync(match, ct));
-                    }
+                        pending.Add(BuildMatch(tournamentId, group.Id, roster[i].Id, roster[j].Id));
                 }
             }
 
-            if (generated.Count == 0)
+            if (pending.Count == 0)
                 return OperationResult<List<MatchDto>>.Conflict("Each group needs at least two teams.");
+
+            List<MatchDto> generated;
+            if (Optimized)
+            {
+                generated = await matches.AddRangeAsync(pending, ct);
+            }
+            else
+            {
+                generated = new List<MatchDto>(pending.Count);
+                foreach (var match in pending)
+                    generated.Add(await matches.AddAsync(match, ct));
+            }
 
             await uow.CommitAsync(ct);
             return OperationResult<List<MatchDto>>.Ok(generated);
@@ -163,8 +175,7 @@ public class MatchDelegate(
         if (await tournaments.GetByIdAsync(tournamentId, ct) is null)
             return OperationResult<List<MatchDto>>.NotFound($"Tournament '{tournamentId}' not found.");
 
-        var all = await matches.GetByTournamentAsync(tournamentId, ct);
-        var groupMatches = all.Where(m => m.Round == 0).ToList();
+        var groupMatches = await LoadGroupMatchesAsync(tournamentId, ct);
         if (groupMatches.Count == 0)
             return OperationResult<List<MatchDto>>.Conflict("Create the group matches first.");
 
@@ -185,8 +196,7 @@ public class MatchDelegate(
         }
 
         await uow.CommitAsync(ct);
-        var fresh = await matches.GetByTournamentAsync(tournamentId, ct);
-        return OperationResult<List<MatchDto>>.Ok(fresh.Where(m => m.Round == 0).ToList());
+        return OperationResult<List<MatchDto>>.Ok(await LoadGroupMatchesAsync(tournamentId, ct));
     }
 
     public async Task<OperationResult<List<GroupStandingDto>>> GetStandingsAsync(string tournamentId, CancellationToken ct = default)
@@ -195,8 +205,8 @@ public class MatchDelegate(
             return OperationResult<List<GroupStandingDto>>.NotFound($"Tournament '{tournamentId}' not found.");
 
         var tournamentGroups = await groups.GetByTournamentAsync(tournamentId, ct);
-        var all = await matches.GetByTournamentAsync(tournamentId, ct);
-        return OperationResult<List<GroupStandingDto>>.Ok(BuildStandings(tournamentGroups, all));
+        var groupMatches = await LoadGroupMatchesAsync(tournamentId, ct);
+        return OperationResult<List<GroupStandingDto>>.Ok(BuildStandings(tournamentGroups, groupMatches));
     }
 
     public async Task<OperationResult<ChampionDto>> PlayKnockoutAsync(string tournamentId, CancellationToken ct = default)
@@ -208,12 +218,11 @@ public class MatchDelegate(
             if (await tournaments.GetByIdAsync(tournamentId, ct) is null)
                 return OperationResult<ChampionDto>.NotFound($"Tournament '{tournamentId}' not found.");
 
-            var all = await matches.GetByTournamentAsync(tournamentId, ct);
-            var knockout = all.Where(m => m.Round > 0).ToList();
+            var knockout = await LoadKnockoutMatchesAsync(tournamentId, ct);
             if (knockout.Count > 0)
                 return FinishedChampion(knockout);
 
-            var groupMatches = all.Where(m => m.Round == 0).ToList();
+            var groupMatches = await LoadGroupMatchesAsync(tournamentId, ct);
             if (groupMatches.Count == 0)
                 return OperationResult<ChampionDto>.Conflict("Create the group matches first.");
             if (groupMatches.Any(m => !m.IsCompleted))
@@ -240,6 +249,7 @@ public class MatchDelegate(
             var seeds = qualifiers.Select(row => row.TeamId).ToList();
             var rounds = new List<KnockoutRoundDto>();
             var round = 1;
+            var pendingKnockout = new List<MatchDto>();
 
             while (seeds.Count > 1)
             {
@@ -270,8 +280,17 @@ public class MatchDelegate(
                         true,
                         round);
 
-                    var saved = await matches.AddAsync(match, ct);
-                    roundMatches.Add(saved);
+                    if (Optimized)
+                    {
+                        pendingKnockout.Add(match);
+                        roundMatches.Add(match);
+                    }
+                    else
+                    {
+                        var saved = await matches.AddAsync(match, ct);
+                        roundMatches.Add(saved);
+                    }
+
                     next.Add(winner == MatchWinner.HOME ? homeId : awayId);
                 }
 
@@ -285,6 +304,17 @@ public class MatchDelegate(
                 round++;
             }
 
+            if (Optimized && pendingKnockout.Count > 0)
+            {
+                var saved = await matches.AddRangeAsync(pendingKnockout, ct);
+                var byId = saved.ToDictionary(m => m.Id);
+                for (var i = 0; i < rounds.Count; i++)
+                {
+                    var filled = rounds[i].Matches.Select(m => byId[m.Id]).ToList();
+                    rounds[i] = new KnockoutRoundDto(rounds[i].Round, filled);
+                }
+            }
+
             await uow.CommitAsync(ct);
             return OperationResult<ChampionDto>.Ok(new ChampionDto(seeds[0], names[seeds[0]], rounds));
         }
@@ -293,6 +323,24 @@ public class MatchDelegate(
             await uow.RollbackAsync(ct);
             throw;
         }
+    }
+
+    private async Task<List<MatchDto>> LoadGroupMatchesAsync(string tournamentId, CancellationToken ct)
+    {
+        if (Optimized)
+            return await matches.GetByTournamentRoundAsync(tournamentId, 0, ct);
+
+        var all = await matches.GetByTournamentAsync(tournamentId, ct);
+        return all.Where(m => m.Round == 0).ToList();
+    }
+
+    private async Task<List<MatchDto>> LoadKnockoutMatchesAsync(string tournamentId, CancellationToken ct)
+    {
+        if (Optimized)
+            return await matches.GetByTournamentRoundGreaterThanAsync(tournamentId, 0, ct);
+
+        var all = await matches.GetByTournamentAsync(tournamentId, ct);
+        return all.Where(m => m.Round > 0).ToList();
     }
 
     private static OperationResult<ChampionDto> FinishedChampion(List<MatchDto> knockout)

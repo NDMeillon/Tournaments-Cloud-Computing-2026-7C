@@ -13,6 +13,14 @@ spec:
       labels:
         app: tournaments-api
     spec:
+      # Con kind de 1 control-plane + 2 workers, reparte réplicas entre nodos.
+      topologySpreadConstraints:
+        - maxSkew: 1
+          topologyKey: kubernetes.io/hostname
+          whenUnsatisfiable: ScheduleAnyway
+          labelSelector:
+            matchLabels:
+              app: tournaments-api
       containers:
         - name: api
           image: localhost/tournaments-api:dev

@@ -133,6 +133,18 @@ public class MatchRoutesTests : IClassFixture<TournamentApiFactory>, IAsyncLifet
     }
 
     [Fact]
+    public async Task GetMatches_WhenEmpty_ReturnsEmptyArray()
+    {
+        var tournament = await CreateTournamentAsync();
+
+        var response = await _client.GetAsync($"/tournaments/{tournament.Id}/matches");
+
+        response.StatusCode.Should().Be(HttpStatusCode.OK);
+        var matches = await response.Content.ReadFromJsonAsync<List<MatchDto>>();
+        matches.Should().NotBeNull().And.BeEmpty();
+    }
+
+    [Fact]
     public async Task GetMatches_ReturnsCreatedMatch()
     {
         var (tournament, group, home, away) = await SeedGroupAsync();
@@ -145,6 +157,60 @@ public class MatchRoutesTests : IClassFixture<TournamentApiFactory>, IAsyncLifet
         response.StatusCode.Should().Be(HttpStatusCode.OK);
         var matches = await response.Content.ReadFromJsonAsync<List<MatchDto>>();
         matches.Should().ContainSingle();
+    }
+
+    [Fact]
+    public async Task GetMatchById_WhenExists_Returns200()
+    {
+        var (tournament, group, home, away) = await SeedGroupAsync();
+        var created = await _client.PostAsJsonAsync(
+            $"/tournaments/{tournament.Id}/matches",
+            new CreateMatchDto(group.Id, home.Id, away.Id));
+        var match = await created.Content.ReadFromJsonAsync<MatchDto>();
+
+        var response = await _client.GetAsync($"/tournaments/{tournament.Id}/matches/{match!.Id}");
+
+        response.StatusCode.Should().Be(HttpStatusCode.OK);
+        var body = await response.Content.ReadFromJsonAsync<MatchDto>();
+        body!.Id.Should().Be(match.Id);
+        body.HomeTeam!.Name.Should().Be("Tigres");
+        body.VisitorTeam!.Name.Should().Be("Rayados");
+    }
+
+    [Fact]
+    public async Task GetMatchById_WhenMissing_Returns404()
+    {
+        var tournament = await CreateTournamentAsync();
+
+        var response = await _client.GetAsync($"/tournaments/{tournament.Id}/matches/missing-match");
+
+        response.StatusCode.Should().Be(HttpStatusCode.NotFound);
+    }
+
+    [Fact]
+    public async Task GetMatchById_WithInvalidId_Returns400()
+    {
+        var tournament = await CreateTournamentAsync();
+
+        var response = await _client.GetAsync($"/tournaments/{tournament.Id}/matches/hola_mundo");
+
+        response.StatusCode.Should().Be(HttpStatusCode.BadRequest);
+    }
+
+    [Fact]
+    public async Task DeleteMatch_WhenExists_Returns204()
+    {
+        var (tournament, group, home, away) = await SeedGroupAsync();
+        var created = await _client.PostAsJsonAsync(
+            $"/tournaments/{tournament.Id}/matches",
+            new CreateMatchDto(group.Id, home.Id, away.Id));
+        var match = await created.Content.ReadFromJsonAsync<MatchDto>();
+
+        var response = await _client.DeleteAsync($"/tournaments/{tournament.Id}/matches/{match!.Id}");
+
+        response.StatusCode.Should().Be(HttpStatusCode.NoContent);
+        var check = await _client.GetAsync($"/tournaments/{tournament.Id}/matches/{match.Id}");
+        check.StatusCode.Should().Be(HttpStatusCode.NotFound);
     }
 
     private async Task<(TournamentDto Tournament, GroupDto Group, TeamDto Home, TeamDto Away)> SeedGroupAsync()

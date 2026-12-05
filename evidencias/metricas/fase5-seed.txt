@@ -1,0 +1,14 @@
+BEGIN
+DELETE 0
+DELETE 0
+DELETE 0
+INSERT 0 1
+INSERT 0 19
+INSERT 0 32
+INSERT 0 300000
+COMMIT
+ target_rows | lab_match_rows 
+-------------+----------------
+       15000 |         300000
+(1 row)
+

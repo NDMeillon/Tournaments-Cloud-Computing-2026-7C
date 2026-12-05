@@ -90,9 +90,10 @@ namespace TournamentServices.Infrastructure.Migrations
 
                     b.HasIndex("HomeTeamId");
 
-                    b.HasIndex("TournamentId");
-
                     b.HasIndex("VisitorTeamId");
+
+                    b.HasIndex("TournamentId", "Round")
+                        .HasDatabaseName("IX_matches_TournamentId_Round");
 
                     b.ToTable("matches", (string)null);
                 });
