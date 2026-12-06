@@ -1,0 +1,19 @@
+{
+  "label": "02-baseline-80",
+  "timestamp_utc": "2026-12-06T05:59:00.819300+00:00",
+  "host": "http://localhost:8080",
+  "users": 16,
+  "duration": "180s",
+  "scenario": "full",
+  "spawn_rate": 2,
+  "request_timeout_s": 240.0,
+  "requested_mode": "baseline",
+  "query_optimization_enabled": "false",
+  "composite_index_present": false,
+  "replicas": 1,
+  "api_phases": "Running",
+  "image": "localhost/tournaments-api:dev",
+  "git_commit": "c79f4de",
+  "api_node": "kind-worker2",
+  "db_node": "kind-worker2"
+}
