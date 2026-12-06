@@ -1,0 +1,22 @@
+{
+  "label": "05-hpa-40u-120s",
+  "timestamp_utc": "2026-12-06T07:04:09.583587+00:00",
+  "host": "http://localhost:8080",
+  "users": 40,
+  "duration": "120s",
+  "scenario": "full",
+  "spawn_rate": 4,
+  "request_timeout_s": 240.0,
+  "requested_mode": "optimized",
+  "query_optimization_enabled": "true",
+  "composite_index_present": true,
+  "replicas": 1,
+  "api_phases": "Running",
+  "api_node": "kind-worker",
+  "api_nodes": [
+    "kind-worker"
+  ],
+  "db_node": "kind-worker2",
+  "image": "localhost/tournaments-api:dev",
+  "git_commit": "c79f4de"
+}

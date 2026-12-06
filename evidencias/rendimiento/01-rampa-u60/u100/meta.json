@@ -1,0 +1,16 @@
+{
+  "label": "u100",
+  "timestamp_utc": "2026-12-06T05:51:10.639146+00:00",
+  "host": "http://localhost:8080",
+  "users": 100,
+  "duration": "90s",
+  "scenario": "setup",
+  "spawn_rate": 10,
+  "requested_mode": "baseline",
+  "query_optimization_enabled": "false",
+  "composite_index_present": false,
+  "replicas": 1,
+  "api_phases": "Running",
+  "image": "localhost/tournaments-api:dev",
+  "git_commit": "c79f4de"
+}

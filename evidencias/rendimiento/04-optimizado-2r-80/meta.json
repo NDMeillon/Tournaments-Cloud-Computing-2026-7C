@@ -1,0 +1,23 @@
+{
+  "label": "04-optimizado-2r-80",
+  "timestamp_utc": "2026-12-06T06:38:29.006190+00:00",
+  "host": "http://localhost:8080",
+  "users": 16,
+  "duration": "180s",
+  "scenario": "full",
+  "spawn_rate": 2,
+  "request_timeout_s": 240.0,
+  "requested_mode": "optimized",
+  "query_optimization_enabled": "true",
+  "composite_index_present": true,
+  "replicas": 2,
+  "api_phases": "Running Running",
+  "api_node": "kind-worker2",
+  "api_nodes": [
+    "kind-worker2",
+    "kind-worker"
+  ],
+  "db_node": "kind-worker2",
+  "image": "localhost/tournaments-api:dev",
+  "git_commit": "c79f4de"
+}

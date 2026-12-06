@@ -1,0 +1,17 @@
+=== estado final 2026-12-06T07:08:41Z ===
+NAME                               READY   STATUS    RESTARTS   AGE     IP            NODE           NOMINATED NODE   READINESS GATES
+tournament-db-0                    1/1     Running   0          101m    10.244.2.4    kind-worker2   <none>           <none>
+tournaments-api-69bdf7f9cd-44hkj   1/1     Running   0          21m     10.244.1.12   kind-worker    <none>           <none>
+tournaments-api-69bdf7f9cd-8jqfj   1/1     Running   0          3m57s   10.244.2.13   kind-worker2   <none>           <none>
+tournaments-api-69bdf7f9cd-g8nvk   1/1     Running   0          3m57s   10.244.2.12   kind-worker2   <none>           <none>
+tournaments-api-69bdf7f9cd-mrbhs   1/1     Running   0          3m57s   10.244.1.13   kind-worker    <none>           <none>
+NAME                               CPU(cores)   MEMORY(bytes)   
+tournament-db-0                    484m         150Mi           
+tournaments-api-69bdf7f9cd-44hkj   499m         102Mi           
+tournaments-api-69bdf7f9cd-8jqfj   3m           53Mi            
+tournaments-api-69bdf7f9cd-g8nvk   3m           53Mi            
+tournaments-api-69bdf7f9cd-mrbhs   2m           49Mi            
+NAME              REFERENCE                    TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+tournaments-api   Deployment/tournaments-api   cpu: 154%/40%   1         4         4          4m42s
+NAME              TYPE       CLUSTER-IP      EXTERNAL-IP   PORT(S)          AGE
+tournaments-api   NodePort   10.96.155.246   <none>        8080:30080/TCP   101m

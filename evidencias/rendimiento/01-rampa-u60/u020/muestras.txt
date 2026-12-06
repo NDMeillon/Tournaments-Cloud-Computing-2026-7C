@@ -1,0 +1,800 @@
+=== 2026-12-06T05:44:13Z ===
+NAME                               CPU(cores)   MEMORY(bytes)   
+tournament-db-0                    304m         52Mi            
+tournaments-api-6c875d44c8-4cvqn   406m         89Mi            
+No resources found in tournaments namespace.
+NAME                               READY   STATUS    RESTARTS   AGE     IP           NODE           NOMINATED NODE   READINESS GATES
+tournament-db-0                    1/1     Running   0          17m     10.244.2.4   kind-worker2   <none>           <none>
+tournaments-api-6c875d44c8-4cvqn   1/1     Running   0          5m32s   10.244.2.6   kind-worker2   <none>           <none>
+# HELP http_requests_total Total number of HTTP requests handled.
+# TYPE http_requests_total counter
+http_requests_total{method="GET",route="/tournaments/{tournamentId}/groups",status="200"} 585
+http_requests_total{method="GET",route="/teams/{teamId}",status="200"} 4680
+http_requests_total{method="POST",route="/teams",status="201"} 4680
+http_requests_total{method="GET",route="/teams",status="200"} 585
+http_requests_total{method="POST",route="/tournaments",status="201"} 585
+http_requests_total{method="GET",route="/metrics",status="200"} 625
+http_requests_total{method="GET",route="/tournaments",status="200"} 585
+http_requests_total{method="PATCH",route="/tournaments/{tournamentId}/groups/{groupId}/teams",status="204"} 585
+http_requests_total{method="POST",route="/tournaments/{tournamentId}/groups",status="201"} 585
+http_requests_total{method="GET",route="/tournaments/{tournamentId}/groups/{groupId}",status="200"} 1170
+http_requests_total{method="GET",route="/health",status="200"} 689
+# HELP http_request_duration_seconds_sum Total time spent handling HTTP requests.
+# TYPE http_request_duration_seconds_sum counter
+http_request_duration_seconds_sum{method="GET",route="/tournaments/{tournamentId}/groups",status="200"} 5.638428
+http_request_duration_seconds_sum{method="GET",route="/teams/{teamId}",status="200"} 20.376128
+http_request_duration_seconds_sum{method="POST",route="/teams",status="201"} 83.95684
+http_request_duration_seconds_sum{method="GET",route="/teams",status="200"} 6.506726
+http_request_duration_seconds_sum{method="POST",route="/tournaments",status="201"} 8.412976
+http_request_duration_seconds_sum{method="GET",route="/metrics",status="200"} 0.117566
+http_request_duration_seconds_sum{method="GET",route="/tournaments",status="200"} 3.358729
+http_request_duration_seconds_sum{method="PATCH",route="/tournaments/{tournamentId}/groups/{groupId}/teams",status="204"} 41.919564
+http_request_duration_seconds_sum{method="POST",route="/tournaments/{tournamentId}/groups",status="201"} 14.273238
+http_request_duration_seconds_sum{method="GET",route="/tournaments/{tournamentId}/groups/{groupId}",status="200"} 7.253099
+http_request_duration_seconds_sum{method="GET",route="/health",status="200"} 0.167515
+# HELP http_request_duration_seconds_count Number of timed HTTP requests.
+# TYPE http_request_duration_seconds_count counter
+http_request_duration_seconds_count{method="GET",route="/tournaments/{tournamentId}/groups",status="200"} 585
+http_request_duration_seconds_count{method="GET",route="/teams/{teamId}",status="200"} 4680
+http_request_duration_seconds_count{method="POST",route="/teams",status="201"} 4680
+http_request_duration_seconds_count{method="GET",route="/teams",status="200"} 585
+http_request_duration_seconds_count{method="POST",route="/tournaments",status="201"} 585
+http_request_duration_seconds_count{method="GET",route="/metrics",status="200"} 625
+http_request_duration_seconds_count{method="GET",route="/tournaments",status="200"} 585
+http_request_duration_seconds_count{method="PATCH",route="/tournaments/{tournamentId}/groups/{groupId}/teams",status="204"} 585
+http_request_duration_seconds_count{method="POST",route="/tournaments/{tournamentId}/groups",status="201"} 585
+http_request_duration_seconds_count{method="GET",route="/tournaments/{tournamentId}/groups/{groupId}",status="200"} 1170
+http_request_duration_seconds_count{method="GET",route="/health",status="200"} 689
+# HELP http_requests_in_flight Current number of in-flight HTTP requests.
+# TYPE http_requests_in_flight gauge
+http_requests_in_flight 1
+=== 2026-12-06T05:44:19Z ===
+NAME                               CPU(cores)   MEMORY(bytes)   
+tournament-db-0                    85m          52Mi            
+tournaments-api-6c875d44c8-4cvqn   277m         86Mi            
+No resources found in tournaments namespace.
+NAME                               READY   STATUS    RESTARTS   AGE     IP           NODE           NOMINATED NODE   READINESS GATES
+tournament-db-0                    1/1     Running   0          17m     10.244.2.4   kind-worker2   <none>           <none>
+tournaments-api-6c875d44c8-4cvqn   1/1     Running   0          5m38s   10.244.2.6   kind-worker2   <none>           <none>
+# HELP http_requests_total Total number of HTTP requests handled.
+# TYPE http_requests_total counter
+http_requests_total{method="GET",route="/tournaments/{tournamentId}/groups",status="200"} 608
+http_requests_total{method="GET",route="/teams/{teamId}",status="200"} 4870
+http_requests_total{method="POST",route="/teams",status="201"} 4871
+http_requests_total{method="GET",route="/teams",status="200"} 608
+http_requests_total{method="POST",route="/tournaments",status="201"} 608
+http_requests_total{method="GET",route="/metrics",status="200"} 649
+http_requests_total{method="GET",route="/tournaments",status="200"} 608
+http_requests_total{method="PATCH",route="/tournaments/{tournamentId}/groups/{groupId}/teams",status="204"} 608
+http_requests_total{method="POST",route="/tournaments/{tournamentId}/groups",status="201"} 608
+http_requests_total{method="GET",route="/tournaments/{tournamentId}/groups/{groupId}",status="200"} 1216
+http_requests_total{method="GET",route="/health",status="200"} 715
+# HELP http_request_duration_seconds_sum Total time spent handling HTTP requests.
+# TYPE http_request_duration_seconds_sum counter
+http_request_duration_seconds_sum{method="GET",route="/tournaments/{tournamentId}/groups",status="200"} 5.877421
+http_request_duration_seconds_sum{method="GET",route="/teams/{teamId}",status="200"} 20.982234
+http_request_duration_seconds_sum{method="POST",route="/teams",status="201"} 86.343311
+http_request_duration_seconds_sum{method="GET",route="/teams",status="200"} 6.587682
+http_request_duration_seconds_sum{method="POST",route="/tournaments",status="201"} 8.792139
+http_request_duration_seconds_sum{method="GET",route="/metrics",status="200"} 0.122543
+http_request_duration_seconds_sum{method="GET",route="/tournaments",status="200"} 3.481037
+http_request_duration_seconds_sum{method="PATCH",route="/tournaments/{tournamentId}/groups/{groupId}/teams",status="204"} 43.098992
+http_request_duration_seconds_sum{method="POST",route="/tournaments/{tournamentId}/groups",status="201"} 14.729893
+http_request_duration_seconds_sum{method="GET",route="/tournaments/{tournamentId}/groups/{groupId}",status="200"} 7.516842
+http_request_duration_seconds_sum{method="GET",route="/health",status="200"} 0.168459
+# HELP http_request_duration_seconds_count Number of timed HTTP requests.
+# TYPE http_request_duration_seconds_count counter
+http_request_duration_seconds_count{method="GET",route="/tournaments/{tournamentId}/groups",status="200"} 608
+http_request_duration_seconds_count{method="GET",route="/teams/{teamId}",status="200"} 4870
+http_request_duration_seconds_count{method="POST",route="/teams",status="201"} 4871
+http_request_duration_seconds_count{method="GET",route="/teams",status="200"} 608
+http_request_duration_seconds_count{method="POST",route="/tournaments",status="201"} 608
+http_request_duration_seconds_count{method="GET",route="/metrics",status="200"} 649
+http_request_duration_seconds_count{method="GET",route="/tournaments",status="200"} 608
+http_request_duration_seconds_count{method="PATCH",route="/tournaments/{tournamentId}/groups/{groupId}/teams",status="204"} 608
+http_request_duration_seconds_count{method="POST",route="/tournaments/{tournamentId}/groups",status="201"} 608
+http_request_duration_seconds_count{method="GET",route="/tournaments/{tournamentId}/groups/{groupId}",status="200"} 1216
+http_request_duration_seconds_count{method="GET",route="/health",status="200"} 715
+# HELP http_requests_in_flight Current number of in-flight HTTP requests.
+# TYPE http_requests_in_flight gauge
+http_requests_in_flight 2
+=== 2026-12-06T05:44:25Z ===
+NAME                               CPU(cores)   MEMORY(bytes)   
+tournament-db-0                    85m          52Mi            
+tournaments-api-6c875d44c8-4cvqn   277m         86Mi            
+No resources found in tournaments namespace.
+NAME                               READY   STATUS    RESTARTS   AGE     IP           NODE           NOMINATED NODE   READINESS GATES
+tournament-db-0                    1/1     Running   0          17m     10.244.2.4   kind-worker2   <none>           <none>
+tournaments-api-6c875d44c8-4cvqn   1/1     Running   0          5m45s   10.244.2.6   kind-worker2   <none>           <none>
+# HELP http_requests_total Total number of HTTP requests handled.
+# TYPE http_requests_total counter
+http_requests_total{method="GET",route="/tournaments/{tournamentId}/groups",status="200"} 643
+http_requests_total{method="GET",route="/teams/{teamId}",status="200"} 5199
+http_requests_total{method="POST",route="/teams",status="201"} 5202
+http_requests_total{method="GET",route="/teams",status="200"} 649
+http_requests_total{method="POST",route="/tournaments",status="201"} 649
+http_requests_total{method="GET",route="/metrics",status="200"} 685
+http_requests_total{method="GET",route="/tournaments",status="200"} 649
+http_requests_total{method="PATCH",route="/tournaments/{tournamentId}/groups/{groupId}/teams",status="204"} 644
+http_requests_total{method="POST",route="/tournaments/{tournamentId}/groups",status="201"} 646
+http_requests_total{method="GET",route="/tournaments/{tournamentId}/groups/{groupId}",status="200"} 1290
+http_requests_total{method="GET",route="/health",status="200"} 759
+# HELP http_request_duration_seconds_sum Total time spent handling HTTP requests.
+# TYPE http_request_duration_seconds_sum counter
+http_request_duration_seconds_sum{method="GET",route="/tournaments/{tournamentId}/groups",status="200"} 6.30706
+http_request_duration_seconds_sum{method="GET",route="/teams/{teamId}",status="200"} 23.049153
+http_request_duration_seconds_sum{method="POST",route="/teams",status="201"} 94.398921
+http_request_duration_seconds_sum{method="GET",route="/teams",status="200"} 6.913534
+http_request_duration_seconds_sum{method="POST",route="/tournaments",status="201"} 9.499412
+http_request_duration_seconds_sum{method="GET",route="/metrics",status="200"} 0.129119
+http_request_duration_seconds_sum{method="GET",route="/tournaments",status="200"} 3.689793
+http_request_duration_seconds_sum{method="PATCH",route="/tournaments/{tournamentId}/groups/{groupId}/teams",status="204"} 46.221758
+http_request_duration_seconds_sum{method="POST",route="/tournaments/{tournamentId}/groups",status="201"} 16.008883
+http_request_duration_seconds_sum{method="GET",route="/tournaments/{tournamentId}/groups/{groupId}",status="200"} 8.27664
+http_request_duration_seconds_sum{method="GET",route="/health",status="200"} 0.170658
+# HELP http_request_duration_seconds_count Number of timed HTTP requests.
+# TYPE http_request_duration_seconds_count counter
+http_request_duration_seconds_count{method="GET",route="/tournaments/{tournamentId}/groups",status="200"} 643
+http_request_duration_seconds_count{method="GET",route="/teams/{teamId}",status="200"} 5199
+http_request_duration_seconds_count{method="POST",route="/teams",status="201"} 5202
+http_request_duration_seconds_count{method="GET",route="/teams",status="200"} 649
+http_request_duration_seconds_count{method="POST",route="/tournaments",status="201"} 649
+http_request_duration_seconds_count{method="GET",route="/metrics",status="200"} 685
+http_request_duration_seconds_count{method="GET",route="/tournaments",status="200"} 649
+http_request_duration_seconds_count{method="PATCH",route="/tournaments/{tournamentId}/groups/{groupId}/teams",status="204"} 644
+http_request_duration_seconds_count{method="POST",route="/tournaments/{tournamentId}/groups",status="201"} 646
+http_request_duration_seconds_count{method="GET",route="/tournaments/{tournamentId}/groups/{groupId}",status="200"} 1290
+http_request_duration_seconds_count{method="GET",route="/health",status="200"} 759
+# HELP http_requests_in_flight Current number of in-flight HTTP requests.
+# TYPE http_requests_in_flight gauge
+http_requests_in_flight 10
+=== 2026-12-06T05:44:32Z ===
+NAME                               CPU(cores)   MEMORY(bytes)   
+tournament-db-0                    85m          52Mi            
+tournaments-api-6c875d44c8-4cvqn   277m         86Mi            
+No resources found in tournaments namespace.
+NAME                               READY   STATUS    RESTARTS   AGE     IP           NODE           NOMINATED NODE   READINESS GATES
+tournament-db-0                    1/1     Running   0          17m     10.244.2.4   kind-worker2   <none>           <none>
+tournaments-api-6c875d44c8-4cvqn   1/1     Running   0          5m51s   10.244.2.6   kind-worker2   <none>           <none>
+# HELP http_requests_total Total number of HTTP requests handled.
+# TYPE http_requests_total counter
+http_requests_total{method="GET",route="/tournaments/{tournamentId}/groups",status="200"} 685
+http_requests_total{method="GET",route="/teams/{teamId}",status="200"} 5515
+http_requests_total{method="POST",route="/teams",status="201"} 5515
+http_requests_total{method="GET",route="/teams",status="200"} 687
+http_requests_total{method="POST",route="/tournaments",status="201"} 687
+http_requests_total{method="GET",route="/metrics",status="200"} 728
+http_requests_total{method="GET",route="/tournaments",status="200"} 686
+http_requests_total{method="PATCH",route="/tournaments/{tournamentId}/groups/{groupId}/teams",status="204"} 685
+http_requests_total{method="POST",route="/tournaments/{tournamentId}/groups",status="201"} 686
+http_requests_total{method="GET",route="/tournaments/{tournamentId}/groups/{groupId}",status="200"} 1371
+http_requests_total{method="GET",route="/health",status="200"} 800
+# HELP http_request_duration_seconds_sum Total time spent handling HTTP requests.
+# TYPE http_request_duration_seconds_sum counter
+http_request_duration_seconds_sum{method="GET",route="/tournaments/{tournamentId}/groups",status="200"} 7.180895
+http_request_duration_seconds_sum{method="GET",route="/teams/{teamId}",status="200"} 25.240394
+http_request_duration_seconds_sum{method="POST",route="/teams",status="201"} 103.942422
+http_request_duration_seconds_sum{method="GET",route="/teams",status="200"} 7.334884
+http_request_duration_seconds_sum{method="POST",route="/tournaments",status="201"} 10.24387
+http_request_duration_seconds_sum{method="GET",route="/metrics",status="200"} 0.135366
+http_request_duration_seconds_sum{method="GET",route="/tournaments",status="200"} 3.881859
+http_request_duration_seconds_sum{method="PATCH",route="/tournaments/{tournamentId}/groups/{groupId}/teams",status="204"} 50.706298
+http_request_duration_seconds_sum{method="POST",route="/tournaments/{tournamentId}/groups",status="201"} 17.804806
+http_request_duration_seconds_sum{method="GET",route="/tournaments/{tournamentId}/groups/{groupId}",status="200"} 8.903775
+http_request_duration_seconds_sum{method="GET",route="/health",status="200"} 0.173223
+# HELP http_request_duration_seconds_count Number of timed HTTP requests.
+# TYPE http_request_duration_seconds_count counter
+http_request_duration_seconds_count{method="GET",route="/tournaments/{tournamentId}/groups",status="200"} 685
+http_request_duration_seconds_count{method="GET",route="/teams/{teamId}",status="200"} 5515
+http_request_duration_seconds_count{method="POST",route="/teams",status="201"} 5515
+http_request_duration_seconds_count{method="GET",route="/teams",status="200"} 687
+http_request_duration_seconds_count{method="POST",route="/tournaments",status="201"} 687
+http_request_duration_seconds_count{method="GET",route="/metrics",status="200"} 728
+http_request_duration_seconds_count{method="GET",route="/tournaments",status="200"} 686
+http_request_duration_seconds_count{method="PATCH",route="/tournaments/{tournamentId}/groups/{groupId}/teams",status="204"} 685
+http_request_duration_seconds_count{method="POST",route="/tournaments/{tournamentId}/groups",status="201"} 686
+http_request_duration_seconds_count{method="GET",route="/tournaments/{tournamentId}/groups/{groupId}",status="200"} 1371
+http_request_duration_seconds_count{method="GET",route="/health",status="200"} 800
+# HELP http_requests_in_flight Current number of in-flight HTTP requests.
+# TYPE http_requests_in_flight gauge
+http_requests_in_flight 6
+=== 2026-12-06T05:44:38Z ===
+NAME                               CPU(cores)   MEMORY(bytes)   
+tournament-db-0                    274m         63Mi            
+tournaments-api-6c875d44c8-4cvqn   291m         85Mi            
+No resources found in tournaments namespace.
+NAME                               READY   STATUS    RESTARTS   AGE     IP           NODE           NOMINATED NODE   READINESS GATES
+tournament-db-0                    1/1     Running   0          17m     10.244.2.4   kind-worker2   <none>           <none>
+tournaments-api-6c875d44c8-4cvqn   1/1     Running   0          5m57s   10.244.2.6   kind-worker2   <none>           <none>
+# HELP http_requests_total Total number of HTTP requests handled.
+# TYPE http_requests_total counter
+http_requests_total{method="GET",route="/tournaments/{tournamentId}/groups",status="200"} 722
+http_requests_total{method="GET",route="/teams/{teamId}",status="200"} 5813
+http_requests_total{method="POST",route="/teams",status="201"} 5816
+http_requests_total{method="GET",route="/teams",status="200"} 723
+http_requests_total{method="POST",route="/tournaments",status="201"} 723
+http_requests_total{method="GET",route="/metrics",status="200"} 766
+http_requests_total{method="GET",route="/tournaments",status="200"} 723
+http_requests_total{method="PATCH",route="/tournaments/{tournamentId}/groups/{groupId}/teams",status="204"} 723
+http_requests_total{method="POST",route="/tournaments/{tournamentId}/groups",status="201"} 723
+http_requests_total{method="GET",route="/tournaments/{tournamentId}/groups/{groupId}",status="200"} 1445
+http_requests_total{method="GET",route="/health",status="200"} 842
+# HELP http_request_duration_seconds_sum Total time spent handling HTTP requests.
+# TYPE http_request_duration_seconds_sum counter
+http_request_duration_seconds_sum{method="GET",route="/tournaments/{tournamentId}/groups",status="200"} 7.985377
+http_request_duration_seconds_sum{method="GET",route="/teams/{teamId}",status="200"} 27.94835
+http_request_duration_seconds_sum{method="POST",route="/teams",status="201"} 112.935796
+http_request_duration_seconds_sum{method="GET",route="/teams",status="200"} 8.012407
+http_request_duration_seconds_sum{method="POST",route="/tournaments",status="201"} 11.2961
+http_request_duration_seconds_sum{method="GET",route="/metrics",status="200"} 0.14333
+http_request_duration_seconds_sum{method="GET",route="/tournaments",status="200"} 4.180145
+http_request_duration_seconds_sum{method="PATCH",route="/tournaments/{tournamentId}/groups/{groupId}/teams",status="204"} 55.004903
+http_request_duration_seconds_sum{method="POST",route="/tournaments/{tournamentId}/groups",status="201"} 19.573099
+http_request_duration_seconds_sum{method="GET",route="/tournaments/{tournamentId}/groups/{groupId}",status="200"} 10.051006
+http_request_duration_seconds_sum{method="GET",route="/health",status="200"} 0.174859
+# HELP http_request_duration_seconds_count Number of timed HTTP requests.
+# TYPE http_request_duration_seconds_count counter
+http_request_duration_seconds_count{method="GET",route="/tournaments/{tournamentId}/groups",status="200"} 722
+http_request_duration_seconds_count{method="GET",route="/teams/{teamId}",status="200"} 5813
+http_request_duration_seconds_count{method="POST",route="/teams",status="201"} 5816
+http_request_duration_seconds_count{method="GET",route="/teams",status="200"} 723
+http_request_duration_seconds_count{method="POST",route="/tournaments",status="201"} 723
+http_request_duration_seconds_count{method="GET",route="/metrics",status="200"} 766
+http_request_duration_seconds_count{method="GET",route="/tournaments",status="200"} 723
+http_request_duration_seconds_count{method="PATCH",route="/tournaments/{tournamentId}/groups/{groupId}/teams",status="204"} 723
+http_request_duration_seconds_count{method="POST",route="/tournaments/{tournamentId}/groups",status="201"} 723
+http_request_duration_seconds_count{method="GET",route="/tournaments/{tournamentId}/groups/{groupId}",status="200"} 1445
+http_request_duration_seconds_count{method="GET",route="/health",status="200"} 842
+# HELP http_requests_in_flight Current number of in-flight HTTP requests.
+# TYPE http_requests_in_flight gauge
+http_requests_in_flight 3
+=== 2026-12-06T05:44:44Z ===
+NAME                               CPU(cores)   MEMORY(bytes)   
+tournament-db-0                    274m         63Mi            
+tournaments-api-6c875d44c8-4cvqn   291m         85Mi            
+No resources found in tournaments namespace.
+NAME                               READY   STATUS    RESTARTS   AGE    IP           NODE           NOMINATED NODE   READINESS GATES
+tournament-db-0                    1/1     Running   0          17m    10.244.2.4   kind-worker2   <none>           <none>
+tournaments-api-6c875d44c8-4cvqn   1/1     Running   0          6m3s   10.244.2.6   kind-worker2   <none>           <none>
+# HELP http_requests_total Total number of HTTP requests handled.
+# TYPE http_requests_total counter
+http_requests_total{method="GET",route="/tournaments/{tournamentId}/groups",status="200"} 762
+http_requests_total{method="GET",route="/teams/{teamId}",status="200"} 6132
+http_requests_total{method="POST",route="/teams",status="201"} 6137
+http_requests_total{method="GET",route="/teams",status="200"} 762
+http_requests_total{method="POST",route="/tournaments",status="201"} 762
+http_requests_total{method="GET",route="/metrics",status="200"} 807
+http_requests_total{method="GET",route="/tournaments",status="200"} 762
+http_requests_total{method="PATCH",route="/tournaments/{tournamentId}/groups/{groupId}/teams",status="204"} 762
+http_requests_total{method="POST",route="/tournaments/{tournamentId}/groups",status="201"} 762
+http_requests_total{method="GET",route="/tournaments/{tournamentId}/groups/{groupId}",status="200"} 1524
+http_requests_total{method="GET",route="/health",status="200"} 883
+# HELP http_request_duration_seconds_sum Total time spent handling HTTP requests.
+# TYPE http_request_duration_seconds_sum counter
+http_request_duration_seconds_sum{method="GET",route="/tournaments/{tournamentId}/groups",status="200"} 8.764708
+http_request_duration_seconds_sum{method="GET",route="/teams/{teamId}",status="200"} 30.039288
+http_request_duration_seconds_sum{method="POST",route="/teams",status="201"} 123.210092
+http_request_duration_seconds_sum{method="GET",route="/teams",status="200"} 8.906197
+http_request_duration_seconds_sum{method="POST",route="/tournaments",status="201"} 12.2703
+http_request_duration_seconds_sum{method="GET",route="/metrics",status="200"} 0.149665
+http_request_duration_seconds_sum{method="GET",route="/tournaments",status="200"} 4.517436
+http_request_duration_seconds_sum{method="PATCH",route="/tournaments/{tournamentId}/groups/{groupId}/teams",status="204"} 59.030229
+http_request_duration_seconds_sum{method="POST",route="/tournaments/{tournamentId}/groups",status="201"} 21.026683
+http_request_duration_seconds_sum{method="GET",route="/tournaments/{tournamentId}/groups/{groupId}",status="200"} 10.821571
+http_request_duration_seconds_sum{method="GET",route="/health",status="200"} 0.177235
+# HELP http_request_duration_seconds_count Number of timed HTTP requests.
+# TYPE http_request_duration_seconds_count counter
+http_request_duration_seconds_count{method="GET",route="/tournaments/{tournamentId}/groups",status="200"} 762
+http_request_duration_seconds_count{method="GET",route="/teams/{teamId}",status="200"} 6132
+http_request_duration_seconds_count{method="POST",route="/teams",status="201"} 6137
+http_request_duration_seconds_count{method="GET",route="/teams",status="200"} 762
+http_request_duration_seconds_count{method="POST",route="/tournaments",status="201"} 762
+http_request_duration_seconds_count{method="GET",route="/metrics",status="200"} 807
+http_request_duration_seconds_count{method="GET",route="/tournaments",status="200"} 762
+http_request_duration_seconds_count{method="PATCH",route="/tournaments/{tournamentId}/groups/{groupId}/teams",status="204"} 762
+http_request_duration_seconds_count{method="POST",route="/tournaments/{tournamentId}/groups",status="201"} 762
+http_request_duration_seconds_count{method="GET",route="/tournaments/{tournamentId}/groups/{groupId}",status="200"} 1524
+http_request_duration_seconds_count{method="GET",route="/health",status="200"} 883
+# HELP http_requests_in_flight Current number of in-flight HTTP requests.
+# TYPE http_requests_in_flight gauge
+http_requests_in_flight 1
+=== 2026-12-06T05:44:50Z ===
+NAME                               CPU(cores)   MEMORY(bytes)   
+tournament-db-0                    386m         72Mi            
+tournaments-api-6c875d44c8-4cvqn   494m         86Mi            
+No resources found in tournaments namespace.
+NAME                               READY   STATUS    RESTARTS   AGE    IP           NODE           NOMINATED NODE   READINESS GATES
+tournament-db-0                    1/1     Running   0          17m    10.244.2.4   kind-worker2   <none>           <none>
+tournaments-api-6c875d44c8-4cvqn   1/1     Running   0          6m9s   10.244.2.6   kind-worker2   <none>           <none>
+# HELP http_requests_total Total number of HTTP requests handled.
+# TYPE http_requests_total counter
+http_requests_total{method="GET",route="/tournaments/{tournamentId}/groups",status="200"} 801
+http_requests_total{method="GET",route="/teams/{teamId}",status="200"} 6450
+http_requests_total{method="POST",route="/teams",status="201"} 6450
+http_requests_total{method="GET",route="/teams",status="200"} 801
+http_requests_total{method="POST",route="/tournaments",status="201"} 801
+http_requests_total{method="GET",route="/metrics",status="200"} 847
+http_requests_total{method="GET",route="/tournaments",status="200"} 801
+http_requests_total{method="PATCH",route="/tournaments/{tournamentId}/groups/{groupId}/teams",status="204"} 801
+http_requests_total{method="POST",route="/tournaments/{tournamentId}/groups",status="201"} 801
+http_requests_total{method="GET",route="/tournaments/{tournamentId}/groups/{groupId}",status="200"} 1602
+http_requests_total{method="GET",route="/health",status="200"} 925
+# HELP http_request_duration_seconds_sum Total time spent handling HTTP requests.
+# TYPE http_request_duration_seconds_sum counter
+http_request_duration_seconds_sum{method="GET",route="/tournaments/{tournamentId}/groups",status="200"} 9.491559
+http_request_duration_seconds_sum{method="GET",route="/teams/{teamId}",status="200"} 32.221032
+http_request_duration_seconds_sum{method="POST",route="/teams",status="201"} 132.465491
+http_request_duration_seconds_sum{method="GET",route="/teams",status="200"} 9.864328
+http_request_duration_seconds_sum{method="POST",route="/tournaments",status="201"} 12.984659
+http_request_duration_seconds_sum{method="GET",route="/metrics",status="200"} 0.156727
+http_request_duration_seconds_sum{method="GET",route="/tournaments",status="200"} 4.999863
+http_request_duration_seconds_sum{method="PATCH",route="/tournaments/{tournamentId}/groups/{groupId}/teams",status="204"} 62.77832
+http_request_duration_seconds_sum{method="POST",route="/tournaments/{tournamentId}/groups",status="201"} 22.444825
+http_request_duration_seconds_sum{method="GET",route="/tournaments/{tournamentId}/groups/{groupId}",status="200"} 11.521559
+http_request_duration_seconds_sum{method="GET",route="/health",status="200"} 0.1812
+# HELP http_request_duration_seconds_count Number of timed HTTP requests.
+# TYPE http_request_duration_seconds_count counter
+http_request_duration_seconds_count{method="GET",route="/tournaments/{tournamentId}/groups",status="200"} 801
+http_request_duration_seconds_count{method="GET",route="/teams/{teamId}",status="200"} 6450
+http_request_duration_seconds_count{method="POST",route="/teams",status="201"} 6450
+http_request_duration_seconds_count{method="GET",route="/teams",status="200"} 801
+http_request_duration_seconds_count{method="POST",route="/tournaments",status="201"} 801
+http_request_duration_seconds_count{method="GET",route="/metrics",status="200"} 847
+http_request_duration_seconds_count{method="GET",route="/tournaments",status="200"} 801
+http_request_duration_seconds_count{method="PATCH",route="/tournaments/{tournamentId}/groups/{groupId}/teams",status="204"} 801
+http_request_duration_seconds_count{method="POST",route="/tournaments/{tournamentId}/groups",status="201"} 801
+http_request_duration_seconds_count{method="GET",route="/tournaments/{tournamentId}/groups/{groupId}",status="200"} 1602
+http_request_duration_seconds_count{method="GET",route="/health",status="200"} 925
+# HELP http_requests_in_flight Current number of in-flight HTTP requests.
+# TYPE http_requests_in_flight gauge
+http_requests_in_flight 8
+=== 2026-12-06T05:44:56Z ===
+NAME                               CPU(cores)   MEMORY(bytes)   
+tournament-db-0                    386m         72Mi            
+tournaments-api-6c875d44c8-4cvqn   494m         86Mi            
+No resources found in tournaments namespace.
+NAME                               READY   STATUS    RESTARTS   AGE     IP           NODE           NOMINATED NODE   READINESS GATES
+tournament-db-0                    1/1     Running   0          17m     10.244.2.4   kind-worker2   <none>           <none>
+tournaments-api-6c875d44c8-4cvqn   1/1     Running   0          6m15s   10.244.2.6   kind-worker2   <none>           <none>
+# HELP http_requests_total Total number of HTTP requests handled.
+# TYPE http_requests_total counter
+http_requests_total{method="GET",route="/tournaments/{tournamentId}/groups",status="200"} 839
+http_requests_total{method="GET",route="/teams/{teamId}",status="200"} 6745
+http_requests_total{method="POST",route="/teams",status="201"} 6747
+http_requests_total{method="GET",route="/teams",status="200"} 842
+http_requests_total{method="POST",route="/tournaments",status="201"} 842
+http_requests_total{method="GET",route="/metrics",status="200"} 886
+http_requests_total{method="GET",route="/tournaments",status="200"} 842
+http_requests_total{method="PATCH",route="/tournaments/{tournamentId}/groups/{groupId}/teams",status="204"} 842
+http_requests_total{method="POST",route="/tournaments/{tournamentId}/groups",status="201"} 842
+http_requests_total{method="GET",route="/tournaments/{tournamentId}/groups/{groupId}",status="200"} 1683
+http_requests_total{method="GET",route="/health",status="200"} 966
+# HELP http_request_duration_seconds_sum Total time spent handling HTTP requests.
+# TYPE http_request_duration_seconds_sum counter
+http_request_duration_seconds_sum{method="GET",route="/tournaments/{tournamentId}/groups",status="200"} 10.249344
+http_request_duration_seconds_sum{method="GET",route="/teams/{teamId}",status="200"} 34.571002
+http_request_duration_seconds_sum{method="POST",route="/teams",status="201"} 142.872664
+http_request_duration_seconds_sum{method="GET",route="/teams",status="200"} 11.254367
+http_request_duration_seconds_sum{method="POST",route="/tournaments",status="201"} 14.021528
+http_request_duration_seconds_sum{method="GET",route="/metrics",status="200"} 0.161812
+http_request_duration_seconds_sum{method="GET",route="/tournaments",status="200"} 5.539953
+http_request_duration_seconds_sum{method="PATCH",route="/tournaments/{tournamentId}/groups/{groupId}/teams",status="204"} 67.530667
+http_request_duration_seconds_sum{method="POST",route="/tournaments/{tournamentId}/groups",status="201"} 23.909729
+http_request_duration_seconds_sum{method="GET",route="/tournaments/{tournamentId}/groups/{groupId}",status="200"} 12.525695
+http_request_duration_seconds_sum{method="GET",route="/health",status="200"} 0.182949
+# HELP http_request_duration_seconds_count Number of timed HTTP requests.
+# TYPE http_request_duration_seconds_count counter
+http_request_duration_seconds_count{method="GET",route="/tournaments/{tournamentId}/groups",status="200"} 839
+http_request_duration_seconds_count{method="GET",route="/teams/{teamId}",status="200"} 6745
+http_request_duration_seconds_count{method="POST",route="/teams",status="201"} 6747
+http_request_duration_seconds_count{method="GET",route="/teams",status="200"} 842
+http_request_duration_seconds_count{method="POST",route="/tournaments",status="201"} 842
+http_request_duration_seconds_count{method="GET",route="/metrics",status="200"} 886
+http_request_duration_seconds_count{method="GET",route="/tournaments",status="200"} 842
+http_request_duration_seconds_count{method="PATCH",route="/tournaments/{tournamentId}/groups/{groupId}/teams",status="204"} 842
+http_request_duration_seconds_count{method="POST",route="/tournaments/{tournamentId}/groups",status="201"} 842
+http_request_duration_seconds_count{method="GET",route="/tournaments/{tournamentId}/groups/{groupId}",status="200"} 1683
+http_request_duration_seconds_count{method="GET",route="/health",status="200"} 966
+# HELP http_requests_in_flight Current number of in-flight HTTP requests.
+# TYPE http_requests_in_flight gauge
+http_requests_in_flight 10
+=== 2026-12-06T05:45:02Z ===
+NAME                               CPU(cores)   MEMORY(bytes)   
+tournament-db-0                    386m         72Mi            
+tournaments-api-6c875d44c8-4cvqn   494m         86Mi            
+No resources found in tournaments namespace.
+NAME                               READY   STATUS    RESTARTS   AGE     IP           NODE           NOMINATED NODE   READINESS GATES
+tournament-db-0                    1/1     Running   0          17m     10.244.2.4   kind-worker2   <none>           <none>
+tournaments-api-6c875d44c8-4cvqn   1/1     Running   0          6m21s   10.244.2.6   kind-worker2   <none>           <none>
+# HELP http_requests_total Total number of HTTP requests handled.
+# TYPE http_requests_total counter
+http_requests_total{method="GET",route="/tournaments/{tournamentId}/groups",status="200"} 879
+http_requests_total{method="GET",route="/teams/{teamId}",status="200"} 7067
+http_requests_total{method="POST",route="/teams",status="201"} 7067
+http_requests_total{method="GET",route="/teams",status="200"} 882
+http_requests_total{method="POST",route="/tournaments",status="201"} 882
+http_requests_total{method="GET",route="/metrics",status="200"} 927
+http_requests_total{method="GET",route="/tournaments",status="200"} 881
+http_requests_total{method="PATCH",route="/tournaments/{tournamentId}/groups/{groupId}/teams",status="204"} 880
+http_requests_total{method="POST",route="/tournaments/{tournamentId}/groups",status="201"} 881
+http_requests_total{method="GET",route="/tournaments/{tournamentId}/groups/{groupId}",status="200"} 1759
+http_requests_total{method="GET",route="/health",status="200"} 1004
+# HELP http_request_duration_seconds_sum Total time spent handling HTTP requests.
+# TYPE http_request_duration_seconds_sum counter
+http_request_duration_seconds_sum{method="GET",route="/tournaments/{tournamentId}/groups",status="200"} 10.792691
+http_request_duration_seconds_sum{method="GET",route="/teams/{teamId}",status="200"} 36.810233
+http_request_duration_seconds_sum{method="POST",route="/teams",status="201"} 153.687219
+http_request_duration_seconds_sum{method="GET",route="/teams",status="200"} 12.655933
+http_request_duration_seconds_sum{method="POST",route="/tournaments",status="201"} 14.851439
+http_request_duration_seconds_sum{method="GET",route="/metrics",status="200"} 0.16874
+http_request_duration_seconds_sum{method="GET",route="/tournaments",status="200"} 5.910188
+http_request_duration_seconds_sum{method="PATCH",route="/tournaments/{tournamentId}/groups/{groupId}/teams",status="204"} 71.311615
+http_request_duration_seconds_sum{method="POST",route="/tournaments/{tournamentId}/groups",status="201"} 25.238317
+http_request_duration_seconds_sum{method="GET",route="/tournaments/{tournamentId}/groups/{groupId}",status="200"} 13.436108
+http_request_duration_seconds_sum{method="GET",route="/health",status="200"} 0.201034
+# HELP http_request_duration_seconds_count Number of timed HTTP requests.
+# TYPE http_request_duration_seconds_count counter
+http_request_duration_seconds_count{method="GET",route="/tournaments/{tournamentId}/groups",status="200"} 879
+http_request_duration_seconds_count{method="GET",route="/teams/{teamId}",status="200"} 7067
+http_request_duration_seconds_count{method="POST",route="/teams",status="201"} 7067
+http_request_duration_seconds_count{method="GET",route="/teams",status="200"} 882
+http_request_duration_seconds_count{method="POST",route="/tournaments",status="201"} 882
+http_request_duration_seconds_count{method="GET",route="/metrics",status="200"} 927
+http_request_duration_seconds_count{method="GET",route="/tournaments",status="200"} 881
+http_request_duration_seconds_count{method="PATCH",route="/tournaments/{tournamentId}/groups/{groupId}/teams",status="204"} 880
+http_request_duration_seconds_count{method="POST",route="/tournaments/{tournamentId}/groups",status="201"} 881
+http_request_duration_seconds_count{method="GET",route="/tournaments/{tournamentId}/groups/{groupId}",status="200"} 1759
+http_request_duration_seconds_count{method="GET",route="/health",status="200"} 1004
+# HELP http_requests_in_flight Current number of in-flight HTTP requests.
+# TYPE http_requests_in_flight gauge
+http_requests_in_flight 3
+=== 2026-12-06T05:45:08Z ===
+NAME                               CPU(cores)   MEMORY(bytes)   
+tournament-db-0                    429m         72Mi            
+tournaments-api-6c875d44c8-4cvqn   495m         89Mi            
+No resources found in tournaments namespace.
+NAME                               READY   STATUS    RESTARTS   AGE     IP           NODE           NOMINATED NODE   READINESS GATES
+tournament-db-0                    1/1     Running   0          18m     10.244.2.4   kind-worker2   <none>           <none>
+tournaments-api-6c875d44c8-4cvqn   1/1     Running   0          6m28s   10.244.2.6   kind-worker2   <none>           <none>
+# HELP http_requests_total Total number of HTTP requests handled.
+# TYPE http_requests_total counter
+http_requests_total{method="GET",route="/tournaments/{tournamentId}/groups",status="200"} 917
+http_requests_total{method="GET",route="/teams/{teamId}",status="200"} 7376
+http_requests_total{method="POST",route="/teams",status="201"} 7379
+http_requests_total{method="GET",route="/teams",status="200"} 920
+http_requests_total{method="POST",route="/tournaments",status="201"} 920
+http_requests_total{method="GET",route="/metrics",status="200"} 966
+http_requests_total{method="GET",route="/tournaments",status="200"} 920
+http_requests_total{method="PATCH",route="/tournaments/{tournamentId}/groups/{groupId}/teams",status="204"} 917
+http_requests_total{method="POST",route="/tournaments/{tournamentId}/groups",status="201"} 920
+http_requests_total{method="GET",route="/tournaments/{tournamentId}/groups/{groupId}",status="200"} 1837
+http_requests_total{method="GET",route="/health",status="200"} 1045
+# HELP http_request_duration_seconds_sum Total time spent handling HTTP requests.
+# TYPE http_request_duration_seconds_sum counter
+http_request_duration_seconds_sum{method="GET",route="/tournaments/{tournamentId}/groups",status="200"} 11.387852
+http_request_duration_seconds_sum{method="GET",route="/teams/{teamId}",status="200"} 38.812868
+http_request_duration_seconds_sum{method="POST",route="/teams",status="201"} 164.043023
+http_request_duration_seconds_sum{method="GET",route="/teams",status="200"} 14.014123
+http_request_duration_seconds_sum{method="POST",route="/tournaments",status="201"} 15.858691
+http_request_duration_seconds_sum{method="GET",route="/metrics",status="200"} 0.173057
+http_request_duration_seconds_sum{method="GET",route="/tournaments",status="200"} 6.30145
+http_request_duration_seconds_sum{method="PATCH",route="/tournaments/{tournamentId}/groups/{groupId}/teams",status="204"} 75.055222
+http_request_duration_seconds_sum{method="POST",route="/tournaments/{tournamentId}/groups",status="201"} 26.669024
+http_request_duration_seconds_sum{method="GET",route="/tournaments/{tournamentId}/groups/{groupId}",status="200"} 14.468166
+http_request_duration_seconds_sum{method="GET",route="/health",status="200"} 0.206609
+# HELP http_request_duration_seconds_count Number of timed HTTP requests.
+# TYPE http_request_duration_seconds_count counter
+http_request_duration_seconds_count{method="GET",route="/tournaments/{tournamentId}/groups",status="200"} 917
+http_request_duration_seconds_count{method="GET",route="/teams/{teamId}",status="200"} 7376
+http_request_duration_seconds_count{method="POST",route="/teams",status="201"} 7379
+http_request_duration_seconds_count{method="GET",route="/teams",status="200"} 920
+http_request_duration_seconds_count{method="POST",route="/tournaments",status="201"} 920
+http_request_duration_seconds_count{method="GET",route="/metrics",status="200"} 966
+http_request_duration_seconds_count{method="GET",route="/tournaments",status="200"} 920
+http_request_duration_seconds_count{method="PATCH",route="/tournaments/{tournamentId}/groups/{groupId}/teams",status="204"} 917
+http_request_duration_seconds_count{method="POST",route="/tournaments/{tournamentId}/groups",status="201"} 920
+http_request_duration_seconds_count{method="GET",route="/tournaments/{tournamentId}/groups/{groupId}",status="200"} 1837
+http_request_duration_seconds_count{method="GET",route="/health",status="200"} 1045
+# HELP http_requests_in_flight Current number of in-flight HTTP requests.
+# TYPE http_requests_in_flight gauge
+http_requests_in_flight 8
+=== 2026-12-06T05:45:15Z ===
+NAME                               CPU(cores)   MEMORY(bytes)   
+tournament-db-0                    429m         72Mi            
+tournaments-api-6c875d44c8-4cvqn   495m         89Mi            
+No resources found in tournaments namespace.
+NAME                               READY   STATUS    RESTARTS   AGE     IP           NODE           NOMINATED NODE   READINESS GATES
+tournament-db-0                    1/1     Running   0          18m     10.244.2.4   kind-worker2   <none>           <none>
+tournaments-api-6c875d44c8-4cvqn   1/1     Running   0          6m34s   10.244.2.6   kind-worker2   <none>           <none>
+# HELP http_requests_total Total number of HTTP requests handled.
+# TYPE http_requests_total counter
+http_requests_total{method="GET",route="/tournaments/{tournamentId}/groups",status="200"} 955
+http_requests_total{method="GET",route="/teams/{teamId}",status="200"} 7694
+http_requests_total{method="POST",route="/teams",status="201"} 7700
+http_requests_total{method="GET",route="/teams",status="200"} 959
+http_requests_total{method="POST",route="/tournaments",status="201"} 959
+http_requests_total{method="GET",route="/metrics",status="200"} 1005
+http_requests_total{method="GET",route="/tournaments",status="200"} 959
+http_requests_total{method="PATCH",route="/tournaments/{tournamentId}/groups/{groupId}/teams",status="204"} 957
+http_requests_total{method="POST",route="/tournaments/{tournamentId}/groups",status="201"} 958
+http_requests_total{method="GET",route="/tournaments/{tournamentId}/groups/{groupId}",status="200"} 1913
+http_requests_total{method="GET",route="/health",status="200"} 1088
+# HELP http_request_duration_seconds_sum Total time spent handling HTTP requests.
+# TYPE http_request_duration_seconds_sum counter
+http_request_duration_seconds_sum{method="GET",route="/tournaments/{tournamentId}/groups",status="200"} 11.941455
+http_request_duration_seconds_sum{method="GET",route="/teams/{teamId}",status="200"} 41.121466
+http_request_duration_seconds_sum{method="POST",route="/teams",status="201"} 175.222696
+http_request_duration_seconds_sum{method="GET",route="/teams",status="200"} 15.652434
+http_request_duration_seconds_sum{method="POST",route="/tournaments",status="201"} 16.882777
+http_request_duration_seconds_sum{method="GET",route="/metrics",status="200"} 0.177603
+http_request_duration_seconds_sum{method="GET",route="/tournaments",status="200"} 6.864383
+http_request_duration_seconds_sum{method="PATCH",route="/tournaments/{tournamentId}/groups/{groupId}/teams",status="204"} 79.245067
+http_request_duration_seconds_sum{method="POST",route="/tournaments/{tournamentId}/groups",status="201"} 28.158789
+http_request_duration_seconds_sum{method="GET",route="/tournaments/{tournamentId}/groups/{groupId}",status="200"} 15.350321
+http_request_duration_seconds_sum{method="GET",route="/health",status="200"} 0.238366
+# HELP http_request_duration_seconds_count Number of timed HTTP requests.
+# TYPE http_request_duration_seconds_count counter
+http_request_duration_seconds_count{method="GET",route="/tournaments/{tournamentId}/groups",status="200"} 955
+http_request_duration_seconds_count{method="GET",route="/teams/{teamId}",status="200"} 7694
+http_request_duration_seconds_count{method="POST",route="/teams",status="201"} 7700
+http_request_duration_seconds_count{method="GET",route="/teams",status="200"} 959
+http_request_duration_seconds_count{method="POST",route="/tournaments",status="201"} 959
+http_request_duration_seconds_count{method="GET",route="/metrics",status="200"} 1005
+http_request_duration_seconds_count{method="GET",route="/tournaments",status="200"} 959
+http_request_duration_seconds_count{method="PATCH",route="/tournaments/{tournamentId}/groups/{groupId}/teams",status="204"} 957
+http_request_duration_seconds_count{method="POST",route="/tournaments/{tournamentId}/groups",status="201"} 958
+http_request_duration_seconds_count{method="GET",route="/tournaments/{tournamentId}/groups/{groupId}",status="200"} 1913
+http_request_duration_seconds_count{method="GET",route="/health",status="200"} 1088
+# HELP http_requests_in_flight Current number of in-flight HTTP requests.
+# TYPE http_requests_in_flight gauge
+http_requests_in_flight 3
+=== 2026-12-06T05:45:21Z ===
+NAME                               CPU(cores)   MEMORY(bytes)   
+tournament-db-0                    488m         72Mi            
+tournaments-api-6c875d44c8-4cvqn   497m         89Mi            
+No resources found in tournaments namespace.
+NAME                               READY   STATUS    RESTARTS   AGE     IP           NODE           NOMINATED NODE   READINESS GATES
+tournament-db-0                    1/1     Running   0          18m     10.244.2.4   kind-worker2   <none>           <none>
+tournaments-api-6c875d44c8-4cvqn   1/1     Running   0          6m40s   10.244.2.6   kind-worker2   <none>           <none>
+# HELP http_requests_total Total number of HTTP requests handled.
+# TYPE http_requests_total counter
+http_requests_total{method="GET",route="/tournaments/{tournamentId}/groups",status="200"} 993
+http_requests_total{method="GET",route="/teams/{teamId}",status="200"} 7990
+http_requests_total{method="POST",route="/teams",status="201"} 7991
+http_requests_total{method="GET",route="/teams",status="200"} 996
+http_requests_total{method="POST",route="/tournaments",status="201"} 996
+http_requests_total{method="GET",route="/metrics",status="200"} 1044
+http_requests_total{method="GET",route="/tournaments",status="200"} 996
+http_requests_total{method="PATCH",route="/tournaments/{tournamentId}/groups/{groupId}/teams",status="204"} 994
+http_requests_total{method="POST",route="/tournaments/{tournamentId}/groups",status="201"} 995
+http_requests_total{method="GET",route="/tournaments/{tournamentId}/groups/{groupId}",status="200"} 1988
+http_requests_total{method="GET",route="/health",status="200"} 1124
+# HELP http_request_duration_seconds_sum Total time spent handling HTTP requests.
+# TYPE http_request_duration_seconds_sum counter
+http_request_duration_seconds_sum{method="GET",route="/tournaments/{tournamentId}/groups",status="200"} 12.537169
+http_request_duration_seconds_sum{method="GET",route="/teams/{teamId}",status="200"} 43.405328
+http_request_duration_seconds_sum{method="POST",route="/teams",status="201"} 185.207756
+http_request_duration_seconds_sum{method="GET",route="/teams",status="200"} 17.805612
+http_request_duration_seconds_sum{method="POST",route="/tournaments",status="201"} 17.732095
+http_request_duration_seconds_sum{method="GET",route="/metrics",status="200"} 0.184989
+http_request_duration_seconds_sum{method="GET",route="/tournaments",status="200"} 7.324305
+http_request_duration_seconds_sum{method="PATCH",route="/tournaments/{tournamentId}/groups/{groupId}/teams",status="204"} 83.128027
+http_request_duration_seconds_sum{method="POST",route="/tournaments/{tournamentId}/groups",status="201"} 29.558362
+http_request_duration_seconds_sum{method="GET",route="/tournaments/{tournamentId}/groups/{groupId}",status="200"} 16.146108
+http_request_duration_seconds_sum{method="GET",route="/health",status="200"} 0.242046
+# HELP http_request_duration_seconds_count Number of timed HTTP requests.
+# TYPE http_request_duration_seconds_count counter
+http_request_duration_seconds_count{method="GET",route="/tournaments/{tournamentId}/groups",status="200"} 993
+http_request_duration_seconds_count{method="GET",route="/teams/{teamId}",status="200"} 7990
+http_request_duration_seconds_count{method="POST",route="/teams",status="201"} 7991
+http_request_duration_seconds_count{method="GET",route="/teams",status="200"} 996
+http_request_duration_seconds_count{method="POST",route="/tournaments",status="201"} 996
+http_request_duration_seconds_count{method="GET",route="/metrics",status="200"} 1044
+http_request_duration_seconds_count{method="GET",route="/tournaments",status="200"} 996
+http_request_duration_seconds_count{method="PATCH",route="/tournaments/{tournamentId}/groups/{groupId}/teams",status="204"} 994
+http_request_duration_seconds_count{method="POST",route="/tournaments/{tournamentId}/groups",status="201"} 995
+http_request_duration_seconds_count{method="GET",route="/tournaments/{tournamentId}/groups/{groupId}",status="200"} 1988
+http_request_duration_seconds_count{method="GET",route="/health",status="200"} 1124
+# HELP http_requests_in_flight Current number of in-flight HTTP requests.
+# TYPE http_requests_in_flight gauge
+http_requests_in_flight 8
+=== 2026-12-06T05:45:27Z ===
+NAME                               CPU(cores)   MEMORY(bytes)   
+tournament-db-0                    488m         72Mi            
+tournaments-api-6c875d44c8-4cvqn   497m         89Mi            
+No resources found in tournaments namespace.
+NAME                               READY   STATUS    RESTARTS   AGE     IP           NODE           NOMINATED NODE   READINESS GATES
+tournament-db-0                    1/1     Running   0          18m     10.244.2.4   kind-worker2   <none>           <none>
+tournaments-api-6c875d44c8-4cvqn   1/1     Running   0          6m46s   10.244.2.6   kind-worker2   <none>           <none>
+# HELP http_requests_total Total number of HTTP requests handled.
+# TYPE http_requests_total counter
+http_requests_total{method="GET",route="/tournaments/{tournamentId}/groups",status="200"} 1031
+http_requests_total{method="GET",route="/teams/{teamId}",status="200"} 8296
+http_requests_total{method="POST",route="/teams",status="201"} 8300
+http_requests_total{method="GET",route="/teams",status="200"} 1031
+http_requests_total{method="POST",route="/tournaments",status="201"} 1031
+http_requests_total{method="GET",route="/metrics",status="200"} 1083
+http_requests_total{method="GET",route="/tournaments",status="200"} 1031
+http_requests_total{method="PATCH",route="/tournaments/{tournamentId}/groups/{groupId}/teams",status="204"} 1031
+http_requests_total{method="POST",route="/tournaments/{tournamentId}/groups",status="201"} 1031
+http_requests_total{method="GET",route="/tournaments/{tournamentId}/groups/{groupId}",status="200"} 2062
+http_requests_total{method="GET",route="/health",status="200"} 1167
+# HELP http_request_duration_seconds_sum Total time spent handling HTTP requests.
+# TYPE http_request_duration_seconds_sum counter
+http_request_duration_seconds_sum{method="GET",route="/tournaments/{tournamentId}/groups",status="200"} 13.174571
+http_request_duration_seconds_sum{method="GET",route="/teams/{teamId}",status="200"} 45.855694
+http_request_duration_seconds_sum{method="POST",route="/teams",status="201"} 197.465215
+http_request_duration_seconds_sum{method="GET",route="/teams",status="200"} 19.522871
+http_request_duration_seconds_sum{method="POST",route="/tournaments",status="201"} 18.568084
+http_request_duration_seconds_sum{method="GET",route="/metrics",status="200"} 0.198565
+http_request_duration_seconds_sum{method="GET",route="/tournaments",status="200"} 7.817711
+http_request_duration_seconds_sum{method="PATCH",route="/tournaments/{tournamentId}/groups/{groupId}/teams",status="204"} 87.200932
+http_request_duration_seconds_sum{method="POST",route="/tournaments/{tournamentId}/groups",status="201"} 30.936506
+http_request_duration_seconds_sum{method="GET",route="/tournaments/{tournamentId}/groups/{groupId}",status="200"} 16.84634
+http_request_duration_seconds_sum{method="GET",route="/health",status="200"} 0.249813
+# HELP http_request_duration_seconds_count Number of timed HTTP requests.
+# TYPE http_request_duration_seconds_count counter
+http_request_duration_seconds_count{method="GET",route="/tournaments/{tournamentId}/groups",status="200"} 1031
+http_request_duration_seconds_count{method="GET",route="/teams/{teamId}",status="200"} 8296
+http_request_duration_seconds_count{method="POST",route="/teams",status="201"} 8300
+http_request_duration_seconds_count{method="GET",route="/teams",status="200"} 1031
+http_request_duration_seconds_count{method="POST",route="/tournaments",status="201"} 1031
+http_request_duration_seconds_count{method="GET",route="/metrics",status="200"} 1083
+http_request_duration_seconds_count{method="GET",route="/tournaments",status="200"} 1031
+http_request_duration_seconds_count{method="PATCH",route="/tournaments/{tournamentId}/groups/{groupId}/teams",status="204"} 1031
+http_request_duration_seconds_count{method="POST",route="/tournaments/{tournamentId}/groups",status="201"} 1031
+http_request_duration_seconds_count{method="GET",route="/tournaments/{tournamentId}/groups/{groupId}",status="200"} 2062
+http_request_duration_seconds_count{method="GET",route="/health",status="200"} 1167
+# HELP http_requests_in_flight Current number of in-flight HTTP requests.
+# TYPE http_requests_in_flight gauge
+http_requests_in_flight 1
+=== 2026-12-06T05:45:33Z ===
+NAME                               CPU(cores)   MEMORY(bytes)   
+tournament-db-0                    518m         73Mi            
+tournaments-api-6c875d44c8-4cvqn   496m         89Mi            
+No resources found in tournaments namespace.
+NAME                               READY   STATUS    RESTARTS   AGE     IP           NODE           NOMINATED NODE   READINESS GATES
+tournament-db-0                    1/1     Running   0          18m     10.244.2.4   kind-worker2   <none>           <none>
+tournaments-api-6c875d44c8-4cvqn   1/1     Running   0          6m53s   10.244.2.6   kind-worker2   <none>           <none>
+# HELP http_requests_total Total number of HTTP requests handled.
+# TYPE http_requests_total counter
+http_requests_total{method="GET",route="/tournaments/{tournamentId}/groups",status="200"} 1063
+http_requests_total{method="GET",route="/teams/{teamId}",status="200"} 8562
+http_requests_total{method="POST",route="/teams",status="201"} 8562
+http_requests_total{method="GET",route="/teams",status="200"} 1065
+http_requests_total{method="POST",route="/tournaments",status="201"} 1065
+http_requests_total{method="GET",route="/metrics",status="200"} 1116
+http_requests_total{method="GET",route="/tournaments",status="200"} 1065
+http_requests_total{method="PATCH",route="/tournaments/{tournamentId}/groups/{groupId}/teams",status="204"} 1063
+http_requests_total{method="POST",route="/tournaments/{tournamentId}/groups",status="201"} 1065
+http_requests_total{method="GET",route="/tournaments/{tournamentId}/groups/{groupId}",status="200"} 2128
+http_requests_total{method="GET",route="/health",status="200"} 1202
+# HELP http_request_duration_seconds_sum Total time spent handling HTTP requests.
+# TYPE http_request_duration_seconds_sum counter
+http_request_duration_seconds_sum{method="GET",route="/tournaments/{tournamentId}/groups",status="200"} 14.257371
+http_request_duration_seconds_sum{method="GET",route="/teams/{teamId}",status="200"} 48.871674
+http_request_duration_seconds_sum{method="POST",route="/teams",status="201"} 213.907853
+http_request_duration_seconds_sum{method="GET",route="/teams",status="200"} 22.377009
+http_request_duration_seconds_sum{method="POST",route="/tournaments",status="201"} 19.906187
+http_request_duration_seconds_sum{method="GET",route="/metrics",status="200"} 0.208523
+http_request_duration_seconds_sum{method="GET",route="/tournaments",status="200"} 8.756681
+http_request_duration_seconds_sum{method="PATCH",route="/tournaments/{tournamentId}/groups/{groupId}/teams",status="204"} 92.75777
+http_request_duration_seconds_sum{method="POST",route="/tournaments/{tournamentId}/groups",status="201"} 32.97639
+http_request_duration_seconds_sum{method="GET",route="/tournaments/{tournamentId}/groups/{groupId}",status="200"} 18.324065
+http_request_duration_seconds_sum{method="GET",route="/health",status="200"} 0.253554
+# HELP http_request_duration_seconds_count Number of timed HTTP requests.
+# TYPE http_request_duration_seconds_count counter
+http_request_duration_seconds_count{method="GET",route="/tournaments/{tournamentId}/groups",status="200"} 1063
+http_request_duration_seconds_count{method="GET",route="/teams/{teamId}",status="200"} 8562
+http_request_duration_seconds_count{method="POST",route="/teams",status="201"} 8562
+http_request_duration_seconds_count{method="GET",route="/teams",status="200"} 1065
+http_request_duration_seconds_count{method="POST",route="/tournaments",status="201"} 1065
+http_request_duration_seconds_count{method="GET",route="/metrics",status="200"} 1116
+http_request_duration_seconds_count{method="GET",route="/tournaments",status="200"} 1065
+http_request_duration_seconds_count{method="PATCH",route="/tournaments/{tournamentId}/groups/{groupId}/teams",status="204"} 1063
+http_request_duration_seconds_count{method="POST",route="/tournaments/{tournamentId}/groups",status="201"} 1065
+http_request_duration_seconds_count{method="GET",route="/tournaments/{tournamentId}/groups/{groupId}",status="200"} 2128
+http_request_duration_seconds_count{method="GET",route="/health",status="200"} 1202
+# HELP http_requests_in_flight Current number of in-flight HTTP requests.
+# TYPE http_requests_in_flight gauge
+http_requests_in_flight 6
+=== 2026-12-06T05:45:40Z ===
+NAME                               CPU(cores)   MEMORY(bytes)   
+tournament-db-0                    518m         73Mi            
+tournaments-api-6c875d44c8-4cvqn   496m         89Mi            
+No resources found in tournaments namespace.
+NAME                               READY   STATUS    RESTARTS   AGE     IP           NODE           NOMINATED NODE   READINESS GATES
+tournament-db-0                    1/1     Running   0          18m     10.244.2.4   kind-worker2   <none>           <none>
+tournaments-api-6c875d44c8-4cvqn   1/1     Running   0          6m59s   10.244.2.6   kind-worker2   <none>           <none>
+# HELP http_requests_total Total number of HTTP requests handled.
+# TYPE http_requests_total counter
+http_requests_total{method="GET",route="/tournaments/{tournamentId}/groups",status="200"} 1095
+http_requests_total{method="GET",route="/teams/{teamId}",status="200"} 8813
+http_requests_total{method="POST",route="/teams",status="201"} 8817
+http_requests_total{method="GET",route="/teams",status="200"} 1098
+http_requests_total{method="POST",route="/tournaments",status="201"} 1098
+http_requests_total{method="GET",route="/metrics",status="200"} 1149
+http_requests_total{method="GET",route="/tournaments",status="200"} 1098
+http_requests_total{method="PATCH",route="/tournaments/{tournamentId}/groups/{groupId}/teams",status="204"} 1095
+http_requests_total{method="POST",route="/tournaments/{tournamentId}/groups",status="201"} 1097
+http_requests_total{method="GET",route="/tournaments/{tournamentId}/groups/{groupId}",status="200"} 2192
+http_requests_total{method="GET",route="/health",status="200"} 1234
+# HELP http_request_duration_seconds_sum Total time spent handling HTTP requests.
+# TYPE http_request_duration_seconds_sum counter
+http_request_duration_seconds_sum{method="GET",route="/tournaments/{tournamentId}/groups",status="200"} 15.197301
+http_request_duration_seconds_sum{method="GET",route="/teams/{teamId}",status="200"} 51.675904
+http_request_duration_seconds_sum{method="POST",route="/teams",status="201"} 231.222639
+http_request_duration_seconds_sum{method="GET",route="/teams",status="200"} 25.572921
+http_request_duration_seconds_sum{method="POST",route="/tournaments",status="201"} 21.119883
+http_request_duration_seconds_sum{method="GET",route="/metrics",status="200"} 0.217877
+http_request_duration_seconds_sum{method="GET",route="/tournaments",status="200"} 9.816144
+http_request_duration_seconds_sum{method="PATCH",route="/tournaments/{tournamentId}/groups/{groupId}/teams",status="204"} 98.224166
+http_request_duration_seconds_sum{method="POST",route="/tournaments/{tournamentId}/groups",status="201"} 34.749186
+http_request_duration_seconds_sum{method="GET",route="/tournaments/{tournamentId}/groups/{groupId}",status="200"} 19.438611
+http_request_duration_seconds_sum{method="GET",route="/health",status="200"} 0.255018
+# HELP http_request_duration_seconds_count Number of timed HTTP requests.
+# TYPE http_request_duration_seconds_count counter
+http_request_duration_seconds_count{method="GET",route="/tournaments/{tournamentId}/groups",status="200"} 1095
+http_request_duration_seconds_count{method="GET",route="/teams/{teamId}",status="200"} 8813
+http_request_duration_seconds_count{method="POST",route="/teams",status="201"} 8817
+http_request_duration_seconds_count{method="GET",route="/teams",status="200"} 1098
+http_request_duration_seconds_count{method="POST",route="/tournaments",status="201"} 1098
+http_request_duration_seconds_count{method="GET",route="/metrics",status="200"} 1149
+http_request_duration_seconds_count{method="GET",route="/tournaments",status="200"} 1098
+http_request_duration_seconds_count{method="PATCH",route="/tournaments/{tournamentId}/groups/{groupId}/teams",status="204"} 1095
+http_request_duration_seconds_count{method="POST",route="/tournaments/{tournamentId}/groups",status="201"} 1097
+http_request_duration_seconds_count{method="GET",route="/tournaments/{tournamentId}/groups/{groupId}",status="200"} 2192
+http_request_duration_seconds_count{method="GET",route="/health",status="200"} 1234
+# HELP http_requests_in_flight Current number of in-flight HTTP requests.
+# TYPE http_requests_in_flight gauge
+http_requests_in_flight 4
+=== 2026-12-06T05:45:46Z ===
+NAME                               CPU(cores)   MEMORY(bytes)   
+tournament-db-0                    518m         73Mi            
+tournaments-api-6c875d44c8-4cvqn   496m         89Mi            
+No resources found in tournaments namespace.
+NAME                               READY   STATUS    RESTARTS   AGE    IP           NODE           NOMINATED NODE   READINESS GATES
+tournament-db-0                    1/1     Running   0          18m    10.244.2.4   kind-worker2   <none>           <none>
+tournaments-api-6c875d44c8-4cvqn   1/1     Running   0          7m5s   10.244.2.6   kind-worker2   <none>           <none>
+# HELP http_requests_total Total number of HTTP requests handled.
+# TYPE http_requests_total counter
+http_requests_total{method="GET",route="/tournaments/{tournamentId}/groups",status="200"} 1120
+http_requests_total{method="GET",route="/teams/{teamId}",status="200"} 8960
+http_requests_total{method="POST",route="/teams",status="201"} 8960
+http_requests_total{method="GET",route="/teams",status="200"} 1120
+http_requests_total{method="POST",route="/tournaments",status="201"} 1120
+http_requests_total{method="GET",route="/metrics",status="200"} 1175
+http_requests_total{method="GET",route="/tournaments",status="200"} 1120
+http_requests_total{method="PATCH",route="/tournaments/{tournamentId}/groups/{groupId}/teams",status="204"} 1120
+http_requests_total{method="POST",route="/tournaments/{tournamentId}/groups",status="201"} 1120
+http_requests_total{method="GET",route="/tournaments/{tournamentId}/groups/{groupId}",status="200"} 2240
+http_requests_total{method="GET",route="/health",status="200"} 1251
+# HELP http_request_duration_seconds_sum Total time spent handling HTTP requests.
+# TYPE http_request_duration_seconds_sum counter
+http_request_duration_seconds_sum{method="GET",route="/tournaments/{tournamentId}/groups",status="200"} 15.659206
+http_request_duration_seconds_sum{method="GET",route="/teams/{teamId}",status="200"} 53.42225
+http_request_duration_seconds_sum{method="POST",route="/teams",status="201"} 239.409719
+http_request_duration_seconds_sum{method="GET",route="/teams",status="200"} 27.238602
+http_request_duration_seconds_sum{method="POST",route="/tournaments",status="201"} 21.762393
+http_request_duration_seconds_sum{method="GET",route="/metrics",status="200"} 0.220355
+http_request_duration_seconds_sum{method="GET",route="/tournaments",status="200"} 10.383419
+http_request_duration_seconds_sum{method="PATCH",route="/tournaments/{tournamentId}/groups/{groupId}/teams",status="204"} 101.877894
+http_request_duration_seconds_sum{method="POST",route="/tournaments/{tournamentId}/groups",status="201"} 35.595235
+http_request_duration_seconds_sum{method="GET",route="/tournaments/{tournamentId}/groups/{groupId}",status="200"} 20.019959
+http_request_duration_seconds_sum{method="GET",route="/health",status="200"} 0.255609
+# HELP http_request_duration_seconds_count Number of timed HTTP requests.
+# TYPE http_request_duration_seconds_count counter
+http_request_duration_seconds_count{method="GET",route="/tournaments/{tournamentId}/groups",status="200"} 1120
+http_request_duration_seconds_count{method="GET",route="/teams/{teamId}",status="200"} 8960
+http_request_duration_seconds_count{method="POST",route="/teams",status="201"} 8960
+http_request_duration_seconds_count{method="GET",route="/teams",status="200"} 1120
+http_request_duration_seconds_count{method="POST",route="/tournaments",status="201"} 1120
+http_request_duration_seconds_count{method="GET",route="/metrics",status="200"} 1175
+http_request_duration_seconds_count{method="GET",route="/tournaments",status="200"} 1120
+http_request_duration_seconds_count{method="PATCH",route="/tournaments/{tournamentId}/groups/{groupId}/teams",status="204"} 1120
+http_request_duration_seconds_count{method="POST",route="/tournaments/{tournamentId}/groups",status="201"} 1120
+http_request_duration_seconds_count{method="GET",route="/tournaments/{tournamentId}/groups/{groupId}",status="200"} 2240
+http_request_duration_seconds_count{method="GET",route="/health",status="200"} 1251
+# HELP http_requests_in_flight Current number of in-flight HTTP requests.
+# TYPE http_requests_in_flight gauge
+http_requests_in_flight 1

@@ -1,0 +1,148 @@
+{
+  "generated_at_utc": "2026-12-06T05:52:56.248141+00:00",
+  "ramp_dir": "/home/andres/TheLastVibe/Tournaments-Cloud-Computing-2026-7C/evidencias/rendimiento/01-rampa-u60",
+  "criterion": {
+    "throughput_ratio_max": 0.6,
+    "latency_ratio_min": 1.4,
+    "latency_min_p95_ms": 50.0,
+    "error_rate_max": 0.01
+  },
+  "nominal": {
+    "label": "nominal-5u",
+    "users": 5,
+    "rps": 56.528,
+    "rps_per_user": 11.3056,
+    "p50_ms": 9.0,
+    "p95_ms": 79.0
+  },
+  "steps": [
+    {
+      "label": "nominal-5u",
+      "users": 5,
+      "http_requests": 3343,
+      "http_failures": 0,
+      "error_rate": 0.0,
+      "rps": 56.528,
+      "rps_per_user": 11.3056,
+      "throughput_ratio": 1.0,
+      "p50_ms": 9.0,
+      "p95_ms": 79.0,
+      "p99_ms": 400.0,
+      "latency_ratio": 1.0,
+      "degraded": false,
+      "reasons": []
+    },
+    {
+      "label": "u010",
+      "users": 10,
+      "http_requests": 9097,
+      "http_failures": 0,
+      "error_rate": 0.0,
+      "rps": 101.894,
+      "rps_per_user": 10.1894,
+      "throughput_ratio": 0.9013,
+      "p50_ms": 12.0,
+      "p95_ms": 81.0,
+      "p99_ms": 550.0,
+      "latency_ratio": 1.0253,
+      "degraded": false,
+      "reasons": []
+    },
+    {
+      "label": "u020",
+      "users": 20,
+      "http_requests": 13881,
+      "http_failures": 0,
+      "error_rate": 0.0,
+      "rps": 153.383,
+      "rps_per_user": 7.6692,
+      "throughput_ratio": 0.6783,
+      "p50_ms": 40.0,
+      "p95_ms": 170.0,
+      "p99_ms": 1500.0,
+      "latency_ratio": 2.1519,
+      "degraded": true,
+      "reasons": [
+        "latency"
+      ]
+    },
+    {
+      "label": "u040",
+      "users": 40,
+      "http_requests": 16239,
+      "http_failures": 0,
+      "error_rate": 0.0,
+      "rps": 178.861,
+      "rps_per_user": 4.4715,
+      "throughput_ratio": 0.3955,
+      "p50_ms": 120.0,
+      "p95_ms": 420.0,
+      "p99_ms": 4000.0,
+      "latency_ratio": 5.3165,
+      "degraded": true,
+      "reasons": [
+        "throughput",
+        "latency"
+      ]
+    },
+    {
+      "label": "u060",
+      "users": 60,
+      "http_requests": 17127,
+      "http_failures": 0,
+      "error_rate": 0.0,
+      "rps": 184.517,
+      "rps_per_user": 3.0753,
+      "throughput_ratio": 0.272,
+      "p50_ms": 200.0,
+      "p95_ms": 760.0,
+      "p99_ms": 6700.0,
+      "latency_ratio": 9.6203,
+      "degraded": true,
+      "reasons": [
+        "throughput",
+        "latency"
+      ]
+    },
+    {
+      "label": "u080",
+      "users": 80,
+      "http_requests": 17389,
+      "http_failures": 0,
+      "error_rate": 0.0,
+      "rps": 182.003,
+      "rps_per_user": 2.275,
+      "throughput_ratio": 0.2012,
+      "p50_ms": 290.0,
+      "p95_ms": 1200.0,
+      "p99_ms": 9800.0,
+      "latency_ratio": 15.1899,
+      "degraded": true,
+      "reasons": [
+        "throughput",
+        "latency"
+      ]
+    },
+    {
+      "label": "u100",
+      "users": 100,
+      "http_requests": 18110,
+      "http_failures": 0,
+      "error_rate": 0.0,
+      "rps": 186.145,
+      "rps_per_user": 1.8615,
+      "throughput_ratio": 0.1646,
+      "p50_ms": 370.0,
+      "p95_ms": 1500.0,
+      "p99_ms": 13000.0,
+      "latency_ratio": 18.9873,
+      "degraded": true,
+      "reasons": [
+        "throughput",
+        "latency"
+      ]
+    }
+  ],
+  "u60": 20,
+  "ubase80": 16
+}

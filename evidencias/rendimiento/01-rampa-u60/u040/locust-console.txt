@@ -1,0 +1,56 @@
+[2026-12-05 21:45:57,125] DESKTOP-JNEF5OB/INFO/locust.main: Starting Locust 2.47.0
+[2026-12-05 21:45:57,126] DESKTOP-JNEF5OB/INFO/locust.main: Run time limit set to 90 seconds
+[2026-12-05 21:45:57,127] DESKTOP-JNEF5OB/INFO/locust.runners: Ramping to 40 users at a rate of 4.00 per second
+[2026-12-05 21:46:06,163] DESKTOP-JNEF5OB/INFO/locust.runners: All users spawned: {"TournamentUser": 40} (40 total users)
+[2026-12-05 21:47:26,622] DESKTOP-JNEF5OB/INFO/locust.main: --run-time limit reached, shutting down
+[2026-12-05 21:47:29,026] DESKTOP-JNEF5OB/INFO/locust.main: Shutting down (exit code 0)
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      GET /health                                                                      629     0(0.00%) |     65       5     197     63 |    6.85        0.00
+GET      GET /metrics                                                                     629     0(0.00%) |     72       3     230     72 |    6.85        0.00
+GET      GET /teams                                                                       629     0(0.00%) |    171       7     501    170 |    6.85        0.00
+GET      GET /teams/{teamId}                                                             5032     0(0.00%) |     90       3     313     90 |   54.82        0.00
+GET      GET /tournaments                                                                 629     0(0.00%) |    109       6     286    100 |    6.85        0.00
+GET      GET /tournaments/{tournamentId}/groups                                           629     0(0.00%) |    118       9     394    110 |    6.85        0.00
+GET      GET /tournaments/{tournamentId}/groups/{groupId}                                1258     0(0.00%) |     97       6     333     96 |   13.71        0.00
+PATCH    PATCH /tournaments/{tournamentId}/groups/{groupId}/teams                         629     0(0.00%) |    376      94     818    380 |    6.85        0.00
+POST     POST /teams                                                                     5032     0(0.00%) |    171       7     450    170 |   54.82        0.00
+POST     POST /tournaments                                                                629     0(0.00%) |    134      17     370    130 |    6.85        0.00
+POST     POST /tournaments/{tournamentId}/groups                                          629     0(0.00%) |    181      24     514    180 |    6.85        0.00
+SCENARIO  Tournament lifecycle                                                             629     0(0.00%) |   3529     581    4871   3600 |    6.85        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                     16983     0(0.00%) |    260       3    4871    120 |  185.03        0.00
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+GET      GET /health                                                                            63     77     85     89    100    120    140    160    200    200    200    629
+GET      GET /metrics                                                                           72     84     91     96    110    120    140    160    230    230    230    629
+GET      GET /teams                                                                            170    200    220    240    280    310    340    360    500    500    500    629
+GET      GET /teams/{teamId}                                                                    90    100    110    110    130    150    180    190    250    310    310   5032
+GET      GET /tournaments                                                                      100    120    130    150    170    190    220    250    290    290    290    629
+GET      GET /tournaments/{tournamentId}/groups                                                110    130    150    160    180    190    210    240    390    390    390    629
+GET      GET /tournaments/{tournamentId}/groups/{groupId}                                       96    110    120    120    150    170    190    210    320    330    330   1258
+PATCH    PATCH /tournaments/{tournamentId}/groups/{groupId}/teams                              380    420    450    470    530    580    650    690    820    820    820    629
+POST     POST /teams                                                                           170    200    210    220    250    280    310    320    380    450    450   5032
+POST     POST /tournaments                                                                     130    150    170    170    190    210    250    290    370    370    370    629
+POST     POST /tournaments/{tournamentId}/groups                                               180    200    220    230    260    300    330    360    510    510    510    629
+SCENARIO Tournament lifecycle                                                                 3600   3800   4000   4000   4300   4400   4600   4700   4900   4900   4900    629
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                            120    150    180    200    270    420   3500   4000   4500   4800   4900  16983
+
+Traceback (most recent call last):
+  File "src/gevent/greenlet.py", line 912, in gevent._gevent_cgreenlet.Greenlet.run
+  File "/home/andres/.venvs/tournaments-load/lib64/python3.14/site-packages/locust/stats.py", line 1170, in stats_writer
+    self.requests_csv_filehandle.seek(requests_csv_data_start)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: I/O operation on closed file.
+2026-12-06T05:47:29Z <Greenlet at 0x74afcef11e40: <bound method StatsCSVFileWriter.stats_writer of <locust.stats.StatsCSVFileWriter object at 0x74afced497f0>>> failed with ValueError
+
+[2026-12-05 21:47:29,042] DESKTOP-JNEF5OB/CRITICAL/locust.main: Unhandled exception in greenlet: <Greenlet at 0x74afcef11e40: <bound method StatsCSVFileWriter.stats_writer of <locust.stats.StatsCSVFileWriter object at 0x74afced497f0>>>
+Traceback (most recent call last):
+  File "src/gevent/greenlet.py", line 912, in gevent._gevent_cgreenlet.Greenlet.run
+  File "/home/andres/.venvs/tournaments-load/lib64/python3.14/site-packages/locust/stats.py", line 1170, in stats_writer
+    self.requests_csv_filehandle.seek(requests_csv_data_start)
+    ^^^^^^^
+ValueError: I/O operation on closed file.

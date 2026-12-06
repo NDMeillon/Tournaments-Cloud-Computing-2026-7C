@@ -1,0 +1,4 @@
+Method,Name,Error,Occurrences,First Seen,Last Seen
+POST,POST /tournaments/{tournamentId}/matches/generate,"CatchResponseError('Expected HTTP 200, got 500')",1,2026-12-06T07:04:40Z,2026-12-06T07:04:40Z
+SCENARIO,Full tournament lifecycle,"ScenarioFailed('POST /tournaments/{tournamentId}/matches/generate: Expected HTTP 200, got 500')",1,2026-12-06T07:04:40Z,2026-12-06T07:04:40Z
+SCENARIO,Round-robin schedule ready,"ScenarioFailed('POST /tournaments/{tournamentId}/matches/generate: Expected HTTP 200, got 500')",1,2026-12-06T07:04:40Z,2026-12-06T07:04:40Z

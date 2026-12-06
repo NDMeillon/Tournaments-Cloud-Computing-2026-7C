@@ -8,11 +8,30 @@ spec:
   selector:
     matchLabels:
       app: tournaments-api
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxSurge: 0
+      maxUnavailable: 1
   template:
     metadata:
       labels:
         app: tournaments-api
     spec:
+      affinity:
+        nodeAffinity:
+          requiredDuringSchedulingIgnoredDuringExecution:
+            nodeSelectorTerms:
+              - matchExpressions:
+                  - key: node-role.kubernetes.io/control-plane
+                    operator: DoesNotExist
+      topologySpreadConstraints:
+        - maxSkew: 1
+          topologyKey: kubernetes.io/hostname
+          whenUnsatisfiable: DoNotSchedule
+          labelSelector:
+            matchLabels:
+              app: tournaments-api
       containers:
       - name: api
         image: localhost/tournaments-api:dev
@@ -25,8 +44,22 @@ spec:
         resources:
           requests:
             cpu: 100m
+            memory: 128Mi
           limits:
-            cpu: 100m
+            cpu: 500m
+            memory: 512Mi
+        readinessProbe:
+          httpGet:
+            path: /health
+            port: 8080
+          initialDelaySeconds: 8
+          periodSeconds: 5
+        livenessProbe:
+          httpGet:
+            path: /health
+            port: 8080
+          initialDelaySeconds: 25
+          periodSeconds: 10
 ---
 apiVersion: v1
 kind: Service

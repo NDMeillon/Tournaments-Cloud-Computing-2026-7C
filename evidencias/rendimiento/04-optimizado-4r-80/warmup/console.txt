@@ -1,0 +1,51 @@
+[2026-12-05 22:55:15,680] DESKTOP-JNEF5OB/INFO/locust.main: Starting Locust 2.47.0
+[2026-12-05 22:55:15,687] DESKTOP-JNEF5OB/INFO/locust.main: Run time limit set to 120 seconds
+[2026-12-05 22:55:15,689] DESKTOP-JNEF5OB/INFO/locust.runners: Ramping to 16 users at a rate of 4.00 per second
+[2026-12-05 22:55:18,700] DESKTOP-JNEF5OB/INFO/locust.runners: All users spawned: {"TournamentUser": 16} (16 total users)
+[2026-12-05 22:57:15,249] DESKTOP-JNEF5OB/INFO/locust.main: --run-time limit reached, shutting down
+[2026-12-05 22:57:50,842] DESKTOP-JNEF5OB/INFO/locust.main: Shutting down (exit code 0)
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+SCENARIO  Full tournament lifecycle                                                         34     0(0.00%) |  62103   34456  119275  55000 |    0.22        0.00
+GET      GET /health                                                                       34     0(0.00%) |     23       3      82     16 |    0.22        0.00
+GET      GET /metrics                                                                      34     0(0.00%) |     18       4      69     10 |    0.22        0.00
+GET      GET /teams                                                                        34     0(0.00%) |     72      11     587     35 |    0.22        0.00
+GET      GET /teams/{teamId}                                                             1088     0(0.00%) |     29       3     196     22 |    7.02        0.00
+GET      GET /tournaments                                                                  34     0(0.00%) |     63       6     315     27 |    0.22        0.00
+GET      GET /tournaments/{tournamentId}/groups                                            34     0(0.00%) |     52      14     133     48 |    0.22        0.00
+GET      GET /tournaments/{tournamentId}/groups/{groupId}                                  68     0(0.00%) |     45       9     233     36 |    0.44        0.00
+GET      GET /tournaments/{tournamentId}/standings                                         34     0(0.00%) |    126      21     521    110 |    0.22        0.00
+PATCH    PATCH /tournaments/{tournamentId}/groups/{groupId}/teams                          34     0(0.00%) |    737     101    2527    500 |    0.22        0.00
+PATCH    PATCH /tournaments/{tournamentId}/matches/{matchId}/score                      16864     0(0.00%) |    109      13     509     98 |  108.77        0.00
+POST     POST /teams                                                                     1088     0(0.00%) |     86       6    5150     62 |    7.02        0.00
+POST     POST /tournaments                                                                 34     0(0.00%) |    141      18     759     55 |    0.22        0.00
+POST     POST /tournaments/{tournamentId}/groups                                           34     0(0.00%) |    246      28    1228     91 |    0.22        0.00
+POST     POST /tournaments/{tournamentId}/knockout                                         34     0(0.00%) |    190      42     701    160 |    0.22        0.00
+POST     POST /tournaments/{tournamentId}/matches/generate                                 34     0(0.00%) |   2358     590    7784   1700 |    0.22        0.00
+SCENARIO  Round-robin schedule ready                                                        34     0(0.00%) |   2369     607    7792   1700 |    0.22        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                     19550     0(0.00%) |    219       3  119275     93 |  126.09        0.00
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+SCENARIO Full tournament lifecycle                                                           55000  62000  63000  64000 116000 118000 119000 119000 119000 119000 119000     34
+GET      GET /health                                                                            16     20     26     32     63     79     83     83     83     83     83     34
+GET      GET /metrics                                                                           10     15     20     25     52     62     69     69     69     69     69     34
+GET      GET /teams                                                                             35     45     70     78    120    370    590    590    590    590    590     34
+GET      GET /teams/{teamId}                                                                    22     30     35     40     56     77    100    140    190    200    200   1088
+GET      GET /tournaments                                                                       27     39     42     55    300    310    320    320    320    320    320     34
+GET      GET /tournaments/{tournamentId}/groups                                                 48     63     67     76     83    110    130    130    130    130    130     34
+GET      GET /tournaments/{tournamentId}/groups/{groupId}                                       36     43     57     59     87    100    170    230    230    230    230     68
+GET      GET /tournaments/{tournamentId}/standings                                             110    130    140    170    210    290    520    520    520    520    520     34
+PATCH    PATCH /tournaments/{tournamentId}/groups/{groupId}/teams                              500    560    590    690   2500   2500   2500   2500   2500   2500   2500     34
+PATCH    PATCH /tournaments/{tournamentId}/matches/{matchId}/score                              98    120    130    150    180    220    260    280    350    480    510  16864
+POST     POST /teams                                                                            62     78     89     99    130    150    190    230   4100   5200   5200   1088
+POST     POST /tournaments                                                                      55     69     88    130    700    720    760    760    760    760    760     34
+POST     POST /tournaments/{tournamentId}/groups                                                91    110    120    130   1200   1200   1200   1200   1200   1200   1200     34
+POST     POST /tournaments/{tournamentId}/knockout                                             160    190    250    260    310    430    700    700    700    700    700     34
+POST     POST /tournaments/{tournamentId}/matches/generate                                    1700   1900   2000   2100   6700   7400   7800   7800   7800   7800   7800     34
+SCENARIO Round-robin schedule ready                                                           1700   1900   2000   2200   6700   7500   7800   7800   7800   7800   7800     34
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                             93    110    130    140    180    220    270    320  54000 118000 119000  19550
+

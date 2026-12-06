@@ -1,0 +1,14 @@
+=== estado final 2026-12-06T06:54:47Z ===
+NAME                               READY   STATUS    RESTARTS   AGE     IP            NODE           NOMINATED NODE   READINESS GATES
+tournament-db-0                    1/1     Running   0          87m     10.244.2.4    kind-worker2   <none>           <none>
+tournaments-api-69bdf7f9cd-44hkj   1/1     Running   0          7m23s   10.244.1.12   kind-worker    <none>           <none>
+tournaments-api-69bdf7f9cd-qmfkp   1/1     Running   0          7m37s   10.244.2.10   kind-worker2   <none>           <none>
+tournaments-api-69bdf7f9cd-wxd9q   1/1     Running   0          7m51s   10.244.1.11   kind-worker    <none>           <none>
+NAME                               CPU(cores)   MEMORY(bytes)   
+tournament-db-0                    725m         83Mi            
+tournaments-api-69bdf7f9cd-44hkj   442m         106Mi           
+tournaments-api-69bdf7f9cd-qmfkp   463m         129Mi           
+tournaments-api-69bdf7f9cd-wxd9q   277m         127Mi           
+No resources found in tournaments namespace.
+NAME              TYPE       CLUSTER-IP      EXTERNAL-IP   PORT(S)          AGE
+tournaments-api   NodePort   10.96.155.246   <none>        8080:30080/TCP   87m

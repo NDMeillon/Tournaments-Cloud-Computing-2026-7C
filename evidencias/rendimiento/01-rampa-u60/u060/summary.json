@@ -1,0 +1,184 @@
+{
+  "label": "u060",
+  "run_dir": "/home/andres/TheLastVibe/Tournaments-Cloud-Computing-2026-7C/evidencias/rendimiento/01-rampa-u60/u060",
+  "generated_at_utc": "2026-12-06T05:49:19.983122+00:00",
+  "meta": {
+    "label": "u060",
+    "timestamp_utc": "2026-12-06T05:47:38.906625+00:00",
+    "host": "http://localhost:8080",
+    "users": 60,
+    "duration": "90s",
+    "scenario": "setup",
+    "spawn_rate": 6,
+    "requested_mode": "baseline",
+    "query_optimization_enabled": "false",
+    "composite_index_present": false,
+    "replicas": 1,
+    "api_phases": "Running",
+    "image": "localhost/tournaments-api:dev",
+    "git_commit": "c79f4de"
+  },
+  "http": {
+    "request_count": 17127,
+    "failures": 0,
+    "error_rate": 0.0,
+    "rps": 184.517,
+    "p95_max_endpoint_ms": 1000.0
+  },
+  "aggregate": {
+    "name": "Aggregated",
+    "request_count": 17773,
+    "failures": 0,
+    "rps": 191.47620631140296,
+    "p50_ms": 200.0,
+    "p95_ms": 760.0,
+    "p99_ms": 6700.0,
+    "avg_ms": 442.09935633314313,
+    "max_ms": 9000.0
+  },
+  "scenario": [
+    {
+      "name": "Tournament lifecycle",
+      "request_count": 646,
+      "failures": 0,
+      "rps": 6.959637049297603,
+      "p50_ms": 6100.0,
+      "p95_ms": 8000.0,
+      "p99_ms": 8700.0,
+      "avg_ms": 6031.881919193478,
+      "max_ms": 9000.0
+    }
+  ],
+  "endpoints": [
+    {
+      "name": "GET /health",
+      "request_count": 662,
+      "failures": 0,
+      "rps": 7.132011960735315,
+      "p50_ms": 100.0,
+      "p95_ms": 180.0,
+      "p99_ms": 230.0,
+      "avg_ms": 105.48067471147749,
+      "max_ms": 300.0
+    },
+    {
+      "name": "GET /metrics",
+      "request_count": 646,
+      "failures": 0,
+      "rps": 6.959637049297603,
+      "p50_ms": 110.0,
+      "p95_ms": 190.0,
+      "p99_ms": 240.0,
+      "avg_ms": 116.6595290386866,
+      "max_ms": 360.0
+    },
+    {
+      "name": "GET /teams",
+      "request_count": 660,
+      "failures": 0,
+      "rps": 7.110465096805601,
+      "p50_ms": 250.0,
+      "p95_ms": 510.0,
+      "p99_ms": 650.0,
+      "avg_ms": 274.1757088348488,
+      "max_ms": 830.0
+    },
+    {
+      "name": "GET /teams/{teamId}",
+      "request_count": 5296,
+      "failures": 0,
+      "rps": 57.05609568588252,
+      "p50_ms": 150.0,
+      "p95_ms": 250.0,
+      "p99_ms": 320.0,
+      "avg_ms": 154.4116517175169,
+      "max_ms": 540.0
+    },
+    {
+      "name": "GET /tournaments",
+      "request_count": 655,
+      "failures": 0,
+      "rps": 7.0565979369813165,
+      "p50_ms": 180.0,
+      "p95_ms": 320.0,
+      "p99_ms": 420.0,
+      "avg_ms": 186.19018480151516,
+      "max_ms": 480.0
+    },
+    {
+      "name": "GET /tournaments/{tournamentId}/groups",
+      "request_count": 647,
+      "failures": 0,
+      "rps": 6.97041048126246,
+      "p50_ms": 200.0,
+      "p95_ms": 330.0,
+      "p99_ms": 440.0,
+      "avg_ms": 207.19108398144317,
+      "max_ms": 640.0
+    },
+    {
+      "name": "GET /tournaments/{tournamentId}/groups/{groupId}",
+      "request_count": 1303,
+      "failures": 0,
+      "rps": 14.037781850208633,
+      "p50_ms": 160.0,
+      "p95_ms": 270.0,
+      "p99_ms": 340.0,
+      "avg_ms": 166.3082535042202,
+      "max_ms": 570.0
+    },
+    {
+      "name": "PATCH /tournaments/{tournamentId}/groups/{groupId}/teams",
+      "request_count": 650,
+      "failures": 0,
+      "rps": 7.002730777157032,
+      "p50_ms": 690.0,
+      "p95_ms": 1000.0,
+      "p99_ms": 1200.0,
+      "avg_ms": 693.8492450338538,
+      "max_ms": 1600.0
+    },
+    {
+      "name": "POST /teams",
+      "request_count": 5296,
+      "failures": 0,
+      "rps": 57.05609568588252,
+      "p50_ms": 280.0,
+      "p95_ms": 480.0,
+      "p99_ms": 580.0,
+      "avg_ms": 287.5058185896941,
+      "max_ms": 950.0
+    },
+    {
+      "name": "POST /tournaments",
+      "request_count": 658,
+      "failures": 0,
+      "rps": 7.088918232875887,
+      "p50_ms": 240.0,
+      "p95_ms": 390.0,
+      "p99_ms": 470.0,
+      "avg_ms": 239.87651449695724,
+      "max_ms": 680.0
+    },
+    {
+      "name": "POST /tournaments/{tournamentId}/groups",
+      "request_count": 654,
+      "failures": 0,
+      "rps": 7.045824505016459,
+      "p50_ms": 320.0,
+      "p95_ms": 520.0,
+      "p99_ms": 650.0,
+      "avg_ms": 325.301796339445,
+      "max_ms": 910.0
+    }
+  ],
+  "history": {
+    "samples": 93,
+    "duration_s": 93,
+    "max_users": 60,
+    "steady_mean_rps": 194.824,
+    "steady_peak_rps": 219.2,
+    "steady_mean_p95_ms": 681.6,
+    "steady_peak_p95_ms": 760.0
+  }
+}

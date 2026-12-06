@@ -17,6 +17,7 @@ The script matches the API implemented in ``TournamentServices``:
 """
 
 import logging
+import os
 from argparse import ArgumentTypeError
 from time import perf_counter
 from uuid import uuid4
@@ -26,6 +27,7 @@ from locust.exception import StopUser
 
 
 SCENARIOS = ("setup", "full")
+REQUEST_TIMEOUT_SECONDS = float(os.environ.get("LOCUST_REQUEST_TIMEOUT_SECONDS", "30"))
 
 # The API accepts any positive format, but the world-cup flow uses one full group here.
 NUMBER_OF_GROUPS = 1
@@ -83,7 +85,7 @@ class TournamentUser(HttpUser):
 
     def request(self, method, path, name, status=200, payload=None, validate=None):
         with self.client.request(
-            method, path, name=name, json=payload, timeout=30,
+            method, path, name=name, json=payload, timeout=REQUEST_TIMEOUT_SECONDS,
             catch_response=True, allow_redirects=False,
         ) as response:
             try:

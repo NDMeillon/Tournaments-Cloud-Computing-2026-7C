@@ -1,0 +1,41 @@
+[2026-12-05 21:47:39,877] DESKTOP-JNEF5OB/INFO/locust.main: Starting Locust 2.47.0
+[2026-12-05 21:47:39,879] DESKTOP-JNEF5OB/INFO/locust.main: Run time limit set to 90 seconds
+[2026-12-05 21:47:39,880] DESKTOP-JNEF5OB/INFO/locust.runners: Ramping to 60 users at a rate of 6.00 per second
+[2026-12-05 21:47:48,927] DESKTOP-JNEF5OB/INFO/locust.runners: All users spawned: {"TournamentUser": 60} (60 total users)
+[2026-12-05 21:49:09,397] DESKTOP-JNEF5OB/INFO/locust.main: --run-time limit reached, shutting down
+[2026-12-05 21:49:13,573] DESKTOP-JNEF5OB/INFO/locust.main: Shutting down (exit code 0)
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      GET /health                                                                      662     0(0.00%) |    105      13     298    100 |    7.07        0.00
+GET      GET /metrics                                                                     662     0(0.00%) |    114       2     355    110 |    7.07        0.00
+GET      GET /teams                                                                       662     0(0.00%) |    274       9     833    250 |    7.07        0.00
+GET      GET /teams/{teamId}                                                             5296     0(0.00%) |    154       5     543    150 |   56.57        0.00
+GET      GET /tournaments                                                                 662     0(0.00%) |    185       8     480    180 |    7.07        0.00
+GET      GET /tournaments/{tournamentId}/groups                                           662     0(0.00%) |    204       6     642    200 |    7.07        0.00
+GET      GET /tournaments/{tournamentId}/groups/{groupId}                                1324     0(0.00%) |    164       5     569    160 |   14.14        0.00
+PATCH    PATCH /tournaments/{tournamentId}/groups/{groupId}/teams                         662     0(0.00%) |    685     103    1646    690 |    7.07        0.00
+POST     POST /teams                                                                     5296     0(0.00%) |    287      11     954    280 |   56.57        0.00
+POST     POST /tournaments                                                                662     0(0.00%) |    239      16     681    240 |    7.07        0.00
+POST     POST /tournaments/{tournamentId}/groups                                          662     0(0.00%) |    323      26     913    310 |    7.07        0.00
+SCENARIO  Tournament lifecycle                                                             662     0(0.00%) |   6013     892    9031   6100 |    7.07        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                     17874     0(0.00%) |    444       2    9031    200 |  190.92        0.00
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+GET      GET /health                                                                           100    120    130    140    160    180    200    230    300    300    300    662
+GET      GET /metrics                                                                          110    130    140    150    170    190    210    240    360    360    360    662
+GET      GET /teams                                                                            250    310    350    370    440    510    560    650    830    830    830    662
+GET      GET /teams/{teamId}                                                                   150    180    190    200    230    250    290    320    400    540    540   5296
+GET      GET /tournaments                                                                      180    210    230    240    290    320    370    420    480    480    480    662
+GET      GET /tournaments/{tournamentId}/groups                                                200    230    250    260    300    330    380    440    640    640    640    662
+GET      GET /tournaments/{tournamentId}/groups/{groupId}                                      160    190    200    210    240    270    320    340    440    570    570   1324
+PATCH    PATCH /tournaments/{tournamentId}/groups/{groupId}/teams                              690    770    830    860    950   1000   1100   1200   1600   1600   1600    662
+POST     POST /teams                                                                           280    320    350    370    420    480    540    580    700    950    950   5296
+POST     POST /tournaments                                                                     240    270    300    310    340    390    430    470    680    680    680    662
+POST     POST /tournaments/{tournamentId}/groups                                               310    360    390    410    470    520    610    650    910    910    910    662
+SCENARIO Tournament lifecycle                                                                 6100   6500   6800   7000   7500   8000   8400   8700   9000   9000   9000    662
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                            200    260    300    330    450    770   6000   6700   8300   8900   9000  17874
+
